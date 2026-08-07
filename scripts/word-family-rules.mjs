@@ -172,6 +172,7 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
   if (payload?.policyVersion !== "kice-2022-word-family-v1") errors.push("policyVersion is invalid");
   const expectedStats = { total: payload?.aliases?.length ?? 0, inflection: 0, derivation: 0, "explicit-form": 0, "related-form": 0 };
   const canonicalIds = new Set(words.map((word) => word.id));
+  const canonicalTerms = new Set(words.map((word) => normalizeAlias(word.word)));
   const sourceRefs = (payload?.aliases ?? []).flatMap((entry) => entry.sourceRefs ?? []);
   const sourceValidation = validateSourceRegistry(payload?.sources, { referencedSourceIds: sourceRefs, requireWordApproval: true });
   errors.push(...sourceValidation.errors);
@@ -200,6 +201,7 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
       }
     }
     const key = normalizeAlias(entry?.alias);
+    if (canonicalTerms.has(key)) errors.push(`aliases[${index}] normalized alias ${key} collides with a canonical term`);
     if (entry?.normalizedAlias !== key) errors.push(`aliases[${index}].normalizedAlias is not normalized`);
     if (seen.has(key)) errors.push(`aliases[${index}] duplicates normalized alias ${key}`);
     seen.add(key);

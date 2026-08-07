@@ -153,6 +153,16 @@ test("payload verification and relation stats are tamper-resistant", () => {
   assert(validateAliasPayload(incorrectStats, { words }).errors.some((error) => error.includes("stats.inflection")));
 });
 
+test("payload aliases cannot shadow canonical terms", () => {
+  const words = readJson("data/words.json").words;
+  const payload = structuredClone(readJson("data/word-aliases.json"));
+  payload.aliases[0].alias = "be";
+  payload.aliases[0].normalizedAlias = "be";
+
+  const result = validateAliasPayload(payload, { words });
+  assert(result.errors.some((error) => error.includes("normalized alias be collides with a canonical term")));
+});
+
 test("generation output is deterministic across consecutive writes", async () => {
   const input = {
     words: readJson("data/words.json").words,
