@@ -6,6 +6,20 @@ import path from "node:path";
 import { loadRepositoryData, validateDataSet } from "../scripts/data-validation.mjs";
 import { createDictionary, createExamplePayload, createWord, writeJson } from "./helpers/check-data-fixtures.mjs";
 
+test("strict validation reports null canonical entries without throwing", () => {
+  assert.doesNotThrow(() => {
+    const result = validateDataSet({
+      mode: "strict",
+      base: createDictionary([null], { total: 1, elementary: 1, middle: 0, high: 0, dictUnmatched: 0, missingGlosses: 0 }),
+      supplemental: null,
+      textbookExpressions: null,
+      exampleSentences: null
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => /base: entry #1 must be an object/i.test(error)));
+  });
+});
+
 test("strict mode requires committed supporting datasets to exist", () => {
   const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "check-data-strict-"));
   writeJson(path.join(tempRoot, "data", "words.json"), createDictionary([createWord({ id: 1 })], { total: 3000, elementary: 800, middle: 1200, high: 1000 }));

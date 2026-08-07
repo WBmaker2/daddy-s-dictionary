@@ -6,9 +6,12 @@ function validateTextbook(textbook, words, registry, errors) {
   if (!textbook || typeof textbook !== "object") return { total: 0 };
   if (textbook.schemaVersion !== 1) errors.push("textbook-words schemaVersion must be 1");
   if (!Array.isArray(textbook.words)) errors.push("textbook-words words must be an array");
-  const entries = textbook.words ?? [];
-  const ids = new Set(words.map((word) => word.id));
-  const canonicalTerms = new Set(words.map((word) => normalizeAlias(word.word)).filter(Boolean));
+  const entries = Array.isArray(textbook.words) ? textbook.words : [];
+  const canonicalWords = Array.isArray(words) ? words : [];
+  if (!Array.isArray(words)) errors.push("canonical words must be an array");
+  const validCanonicalWords = canonicalWords.filter((word) => word && typeof word === "object" && !Array.isArray(word));
+  const ids = new Set(validCanonicalWords.map((word) => word.id));
+  const canonicalTerms = new Set(validCanonicalWords.map((word) => normalizeAlias(word.word)).filter(Boolean));
   const terms = new Set();
   const sourceById = new Map((registry?.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
   const requireNonEmptyArray = (entry, field, values) => {
@@ -28,7 +31,11 @@ function validateTextbook(textbook, words, registry, errors) {
       }
     }
   };
-  for (const entry of entries) {
+  for (const [index, entry] of entries.entries()) {
+    if (!entry || typeof entry !== "object" || Array.isArray(entry)) {
+      errors.push(`textbook entry #${index + 1} must be an object`);
+      continue;
+    }
     if (entry.category !== "textbook") errors.push(`textbook entry ${entry.id} category must be textbook`);
     if (!Number.isInteger(entry.id) || entry.id <= 0) errors.push(`textbook entry ${entry.id} id must be positive`);
     if (ids.has(entry.id)) errors.push(`textbook entry ${entry.id} duplicates canonical ID`);
@@ -76,7 +83,12 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
   }
   const textbookSummary = validateTextbook(textbook, words, registry, errors);
   const canonicalTerms = new Set();
-  for (const word of words) {
+  if (!Array.isArray(words)) errors.push("canonical words must be an array");
+  for (const [index, word] of (Array.isArray(words) ? words : []).entries()) {
+    if (!word || typeof word !== "object" || Array.isArray(word)) {
+      errors.push(`canonical word entry #${index + 1} must be an object`);
+      continue;
+    }
     const normalized = normalizeAlias(word.word);
     if (canonicalTerms.has(normalized)) errors.push(`duplicate normalized term ${normalized} in canonical data`);
     canonicalTerms.add(normalized);

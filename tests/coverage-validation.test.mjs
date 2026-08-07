@@ -10,6 +10,19 @@ import { buildReport } from "../scripts/analyze-word-coverage.mjs";
 const ROOT = path.resolve(import.meta.dirname, "..");
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 
+test("coverage validation reports null and non-object entries without throwing", () => {
+  assert.doesNotThrow(() => {
+    const result = validateCoverageData({
+      manifest: { schemaVersion: 1, scopes: [] },
+      textbook: { schemaVersion: 1, stats: { total: 1, textbook: 1 }, words: [null] },
+      words: [null]
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => /textbook entry #1 must be an object/i.test(error)));
+    assert(result.errors.some((error) => /canonical word entry #1 must be an object/i.test(error)));
+  });
+});
+
 test("checked-in unavailable coverage manifest and textbook category shape pass strict validation", () => {
   const result = validateCoverageData({
     rootDir: ROOT,

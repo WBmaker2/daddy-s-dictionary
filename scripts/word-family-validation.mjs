@@ -2,7 +2,9 @@ import { validateRegistry } from "./source-registry-validation.mjs";
 import { buildCanonicalLookup, validateAliasPayload } from "./word-family-rules.mjs";
 
 function snapshotRecords(words) {
-  return (words ?? []).map(({ word, category, id }) => ({ term: word, category, id }));
+  return (Array.isArray(words) ? words : [])
+    .filter((entry) => entry && typeof entry === "object" && !Array.isArray(entry))
+    .map(({ word, category, id }) => ({ term: word, category, id }));
 }
 
 export function validateCanonicalIdSnapshot(words, canonicalSnapshot) {
@@ -78,7 +80,7 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
   const verificationClasses = { official: 0, "dictionary-verified": 0, "product-policy": 0 };
   for (const alias of payload?.aliases ?? []) {
     if (Object.hasOwn(verificationClasses, alias.verificationClass)) verificationClasses[alias.verificationClass] += 1;
-    if (!canonicalLookup.has(String(words.find((word) => word.id === alias.canonicalId)?.word ?? "").toLowerCase())) {
+    if (!canonicalLookup.has(String(words.find((word) => word && typeof word === "object" && word.id === alias.canonicalId)?.word ?? "").toLowerCase())) {
       errors.push(`alias ${alias.alias} canonicalId is unresolved`);
     }
   }
