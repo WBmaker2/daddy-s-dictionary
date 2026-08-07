@@ -4,6 +4,7 @@ import { createHash } from "node:crypto";
 
 const HEX_SHA256 = /^[a-f0-9]{64}$/;
 const PERMISSION_EVIDENCE_TYPES = new Set(["public-url", "repository-record"]);
+const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy"]);
 
 export function sha256(bytes) {
   return createHash("sha256").update(bytes).digest("hex");
@@ -20,11 +21,16 @@ export function validateRegistry(registry, { rootDir = process.cwd() } = {}) {
   const sourceIds = new Set();
   for (const [index, source] of registry.sources.entries()) {
     const label = `sources[${index}]`;
-    const id = source.registryId ?? source.id;
-    requireString(id, `${label}.registryId`);
+    requireString(source.id, `${label}.id`);
+    requireString(source.registryId, `${label}.registryId`);
+    if (source.id !== source.registryId) throw new Error(`${label}.id must match registryId`);
+    const id = source.registryId;
     if (sourceIds.has(id)) throw new Error(`duplicate registryId ${id}`);
     sourceIds.add(id);
     requireString(source.title ?? source.name, `${label}.title`);
+    if (typeof source.sourceClass !== "string" || !SOURCE_CLASSES.has(source.sourceClass)) {
+      throw new Error(`${label}.sourceClass must be one of ${[...SOURCE_CLASSES].join(", ")}`);
+    }
     requireString(source.publisher ?? source.owner, `${label}.publisher/owner`);
     requireString(source.url, `${label}.url`);
     if (!/^https:\/\//.test(source.url)) throw new Error(`${label}.url must be https`);
@@ -62,7 +68,7 @@ export function validateRegistry(registry, { rootDir = process.cwd() } = {}) {
     if (artifactIds.has(artifact.artifactId)) throw new Error(`duplicate artifactId ${artifact.artifactId}`);
     artifactIds.add(artifact.artifactId);
   }
-  return { sourceIds, artifactIds, artifacts, sourceById: new Map(registry.sources.map((source) => [source.registryId ?? source.id, source])) };
+  return { sourceIds, artifactIds, artifacts, sourceById: new Map(registry.sources.map((source) => [source.registryId, source])) };
 }
 
 export function validateArtifactBytes({ artifact, registry, sourceBytes, extractedBytes, rootDir = process.cwd() }) {

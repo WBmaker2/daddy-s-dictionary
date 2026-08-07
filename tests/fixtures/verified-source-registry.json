@@ -8,6 +8,7 @@
       "name": "Synthetic public vocabulary fixture",
       "publisher": "Repository test fixture",
       "owner": "Repository test fixture",
+      "sourceClass": "product-policy",
       "url": "https://example.invalid/fixtures/verified-textbook-artifact.json",
       "retrievalMethod": "checked-in-fixture",
       "retrievedAt": "2026-08-07T00:00:00.000Z",

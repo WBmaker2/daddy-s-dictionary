@@ -78,6 +78,16 @@ test("registry validation rejects a missing repository permission record", () =>
   assert.throws(() => validateRegistry(registry, { rootDir: ROOT }), /repository permission evidence is missing/i);
 });
 
+test("registry validation rejects ID mismatches and invalid source classes", () => {
+  const idMismatch = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+  idMismatch.sources[0].registryId = "different-id";
+  assert.throws(() => validateRegistry(idMismatch), /id must match registryId/i);
+
+  const invalidClass = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+  invalidClass.sources[0].sourceClass = "unverified-web";
+  assert.throws(() => validateRegistry(invalidClass), /sourceClass must be one of/i);
+});
+
 test("import rejects a missing artifact license before hash validation or writing", () => {
   const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
   delete artifact.licenseStatus;
