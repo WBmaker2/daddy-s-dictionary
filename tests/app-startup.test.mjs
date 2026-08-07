@@ -88,6 +88,7 @@ test("loadDictionaryData returns ready alias metadata without changing canonical
   assert.equal(result.dictionary.words[0].searchKeywords.english.includes("am"), false);
   assert.equal(result.metadata.aliasStatus, "ready");
   assert.equal(result.metadata.aliasCount, 1);
+  assert.equal(Object.keys(result.metadata).includes("aliasIndex"), true);
   assert.equal(result.metadata.coverageStatus, "unavailable");
   assert.equal(result.metadata.textbookStatus, "unavailable");
   assert.equal(result.metadata.coverageMetadata, null);

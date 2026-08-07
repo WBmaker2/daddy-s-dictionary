@@ -477,6 +477,13 @@ test("searchWords returns paginated result metadata", () => {
 
   assert.deepEqual(searchWords({ words, rawQuery: "", category: "all", offset: 1, limit: 1 }), {
     items: [words[1]],
+    matchDetails: [{
+      canonicalId: words[1].id,
+      matchedTerm: "",
+      source: "browse",
+      relation: null,
+      score: 0
+    }],
     total: 3,
     shown: 2,
     hasMore: true

@@ -1,4 +1,5 @@
-import { normalizeEnglish, normalizeKorean } from "../lib/dictionary-logic.js";
+import { normalizeKorean } from "../lib/dictionary-logic.js";
+import { normalizeAlias } from "../lib/alias-index.js";
 import { validateAliasPayload } from "../lib/alias-payload-validation.js";
 
 export { validateAliasPayload };
@@ -13,9 +14,7 @@ const SOURCE_CLASS_BY_VERIFICATION = {
   "product-policy": "product-policy"
 };
 
-export function normalizeAlias(value) {
-  return normalizeEnglish(String(value ?? ""));
-}
+export { normalizeAlias };
 
 function compareStrings(left, right) {
   return left < right ? -1 : left > right ? 1 : 0;

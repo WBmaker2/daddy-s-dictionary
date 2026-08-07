@@ -113,6 +113,7 @@ test("searchWords returns one canonical item and alias match details", () => {
 
   assert.equal(result.items.length, 1);
   assert.equal(result.items[0].word, "teach");
+  assert.equal(Object.keys(result).includes("matchDetails"), true);
   assert.deepEqual(result.matchDetails[0], {
     canonicalId: result.items[0].id,
     matchedTerm: "teacher",
@@ -120,6 +121,38 @@ test("searchWords returns one canonical item and alias match details", () => {
     relation: "derivation",
     score: 500
   });
+});
+
+test("searchWords matches alias prefixes and contains without losing relation metadata", () => {
+  const aliasIndex = buildAliasIndex(aliasPayload, { words: committedWords });
+  for (const [query, source] of [["talle", "prefix"], ["ook", "contains"]]) {
+    const result = searchWords({
+      words: committedWords,
+      aliasIndex,
+      rawQuery: query,
+      category: "all"
+    });
+
+    assert.equal(result.items[0].word, query === "talle" ? "tall" : "book", query);
+    assert.deepEqual(result.matchDetails[0], {
+      canonicalId: result.items[0].id,
+      matchedTerm: query === "talle" ? "taller" : "books",
+      source: "alias",
+      relation: "inflection",
+      score: source === "prefix" ? 320 : 180
+    });
+  }
+});
+
+test("canonical and form exact matches still outrank alias partial matches", () => {
+  const aliasIndex = buildAliasIndex(aliasPayload, { words: committedWords });
+  const canonical = searchWords({ words: committedWords, aliasIndex, rawQuery: "tall", category: "all" });
+  const form = searchWords({ words: committedWords, aliasIndex, rawQuery: "data", category: "all" });
+
+  assert.equal(canonical.items[0].word, "tall");
+  assert.equal(canonical.matchDetails[0].source, "canonical");
+  assert.equal(form.items[0].word, "datum");
+  assert.equal(form.matchDetails[0].source, "form");
 });
 
 test("searchWords counts all matches before limiting results", () => {
