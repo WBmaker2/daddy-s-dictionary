@@ -3,6 +3,20 @@ import assert from "node:assert/strict";
 import { DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS, validateDataSet } from "../scripts/data-validation.mjs";
 import { createDictionary, createExamplePayload, createWord } from "./helpers/check-data-fixtures.mjs";
 
+test("validateDataSet returns errors instead of throwing for malformed word payloads", () => {
+  assert.doesNotThrow(() => {
+    const result = validateDataSet({
+      mode: "partial",
+      base: createDictionary({}, { total: 0, elementary: 0, middle: 0, high: 0, dictUnmatched: 0, missingGlosses: 0 }),
+      supplemental: null,
+      textbookExpressions: null,
+      exampleSentences: null
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => error.includes("base words must be an array")));
+  });
+});
+
 test("validateDataSet reports merged word shape, id integrity, and example join issues", () => {
   const result = validateDataSet({
     mode: "strict",

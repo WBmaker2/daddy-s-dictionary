@@ -120,7 +120,11 @@ export function validateBaseDerivedStats(stats, words, errors) {
   }
 }
 export function buildMergedWords({ base, supplemental, textbookExpressions, exampleSentences }) {
-  const words = [...(base?.words ?? []), ...(supplemental?.words ?? []), ...(textbookExpressions?.words ?? [])];
+  const words = [
+    ...(Array.isArray(base?.words) ? base.words : []),
+    ...(Array.isArray(supplemental?.words) ? supplemental.words : []),
+    ...(Array.isArray(textbookExpressions?.words) ? textbookExpressions.words : [])
+  ];
   if (!exampleSentences || !Array.isArray(exampleSentences.items)) return words;
   const examples = new Map(exampleSentences.items.map((item) => [item?.id, item?.exampleSentence]));
   return words.map((word) => ({ ...word, exampleSentence: examples.get(word.id) ?? "" }));
