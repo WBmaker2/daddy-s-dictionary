@@ -8,6 +8,7 @@ function validateTextbook(textbook, words, registry, errors) {
   if (!Array.isArray(textbook.words)) errors.push("textbook-words words must be an array");
   const entries = textbook.words ?? [];
   const ids = new Set(words.map((word) => word.id));
+  const canonicalTerms = new Set(words.map((word) => normalizeAlias(word.word)).filter(Boolean));
   const terms = new Set();
   const sourceById = new Map((registry?.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
   const requireNonEmptyArray = (entry, field, values) => {
@@ -33,6 +34,9 @@ function validateTextbook(textbook, words, registry, errors) {
     if (ids.has(entry.id)) errors.push(`textbook entry ${entry.id} duplicates canonical ID`);
     const normalized = normalizeAlias(entry.word);
     if (!normalized) errors.push(`textbook entry ${entry.id} word is required`);
+    if (normalized && canonicalTerms.has(normalized)) {
+      errors.push(`textbook entry ${entry.id} normalized term ${normalized} collides with canonical word`);
+    }
     if (terms.has(normalized)) errors.push(`duplicate normalized term ${normalized} in textbook words`);
     terms.add(normalized);
     requireNonEmptyArray(entry, "schoolLevels", entry.schoolLevels);
@@ -54,6 +58,7 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
   }
   if (!manifest || manifest.schemaVersion !== 1) errors.push("coverage manifest schema is invalid");
   if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry }).errors);
+  if (manifest && registry) errors.push(...validateManifestSources(manifest.sources, registry, errors));
   if (manifest && registry) {
     const registeredArtifacts = new Map((registry.artifacts ?? []).map((artifact) => [artifact.artifactId, artifact]));
     for (const scope of manifest.scopes ?? []) {
@@ -89,4 +94,47 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
       expectedArtifacts: scopes.reduce((sum, scope) => sum + (scope.expectedArtifacts ?? 0), 0)
     }
   };
+}
+
+function validateManifestSources(manifestSources, registry) {
+  const errors = [];
+  if (!Array.isArray(manifestSources)) return errors;
+  const registrySources = new Map((registry.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
+  const artifacts = new Map((registry.artifacts ?? []).map((artifact) => [artifact.artifactId, artifact]));
+  const comparableFields = ["sourceClass", "url", "licenseStatus", "approvedFor", "permissionEvidence", "name", "title"];
+  const hashFields = ["artifactSha256", "extractedInputSha256", "sha256", "hash"];
+  const sameValue = (left, right) => JSON.stringify(left) === JSON.stringify(right);
+
+  for (const [index, source] of manifestSources.entries()) {
+    const label = `manifest sources[${index}]`;
+    const record = source && typeof source === "object" ? source : {};
+    if (typeof record.registryId !== "string" || !record.registryId.trim()) errors.push(`${label}.registryId is required`);
+    if (record.id && record.registryId && record.id !== record.registryId) {
+      errors.push(`${label}.id must match registryId`);
+    }
+    const sourceId = record.registryId ?? record.id;
+    const registered = registrySources.get(sourceId);
+    if (!registered) {
+      errors.push(`${label} references unknown source ${sourceId ?? "(missing id)"}`);
+      continue;
+    }
+    for (const field of comparableFields) {
+      if (record[field] === undefined) continue;
+      const expected = field === "name" || field === "title" ? (registered.name ?? registered.title) : registered[field];
+      if (!sameValue(record[field], expected)) errors.push(`${label} ${field} does not match registry`);
+    }
+    for (const field of hashFields) {
+      if (record[field] === undefined) continue;
+      const matchingArtifacts = [...artifacts.values()].filter((artifact) => artifact.registryId === sourceId);
+      const artifact = record.artifactId ? artifacts.get(record.artifactId) : matchingArtifacts.length === 1 ? matchingArtifacts[0] : null;
+      const expected = registered[field] ?? artifact?.[field];
+      if (expected === undefined || record[field] !== expected) errors.push(`${label} ${field} does not match registry`);
+    }
+    if (record.artifactId) {
+      const artifact = artifacts.get(record.artifactId);
+      if (!artifact) errors.push(`${label} references unknown artifact ${record.artifactId}`);
+      else if (artifact.registryId !== sourceId) errors.push(`${label} artifact registryId does not match source`);
+    }
+  }
+  return errors;
 }

@@ -23,6 +23,40 @@ test("checked-in unavailable coverage manifest and textbook category shape pass 
   assert.equal(result.summary.textbookTotal, 0);
 });
 
+test("textbook words cannot collide with canonical normalized terms", () => {
+  const result = validateCoverageData({
+    manifest: { schemaVersion: 1, scopes: [] },
+    textbook: {
+      schemaVersion: 1,
+      stats: { total: 1, textbook: 1 },
+      words: [{
+        id: 9001,
+        word: "abandon",
+        category: "textbook",
+        schoolLevels: ["elementary"],
+        gradeRefs: ["grade-5"],
+        sourceRefs: ["source-a"],
+        contentSourceRefs: { meaning: ["source-a"], pronunciation: ["source-a"], example: ["source-a"] }
+      }]
+    },
+    words: [{ id: 1, word: "Abandon" }],
+    registry: { schemaVersion: 1, sources: [{
+      id: "source-a", registryId: "source-a", title: "Fixture", sourceClass: "dictionary",
+      publisher: "Fixture", url: "https://example.invalid/source", retrievalMethod: "fixture",
+      retrievedAt: "2026-08-07", licenseStatus: "verified", approvedFor: ["word", "meaning", "pronunciation", "example"],
+      permissionEvidence: { type: "public-url", ref: "https://example.invalid/permission" }
+    }] }
+  });
+  assert(result.errors.some((error) => /collides with canonical word/i.test(error)));
+});
+
+test("manifest sources must match the authoritative registry", () => {
+  const registry = readJson("data/source-registry.json");
+  const manifest = { schemaVersion: 1, sources: [{ ...registry.sources[0], sourceClass: "dictionary" }], scopes: [] };
+  const result = validateCoverageData({ manifest, registry, textbook: { schemaVersion: 1, stats: { total: 0, textbook: 0 }, words: [] } });
+  assert(result.errors.some((error) => /manifest sources\[0\] sourceClass does not match registry/i.test(error)));
+});
+
 test("coverage validation catches registry hashes, artifact/input hashes, omissions, duplicates, and false coverage", () => {
   const manifest = {
     schemaVersion: 1,
