@@ -2,8 +2,10 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import os from "node:os";
 
 import { validateCoverageData } from "../scripts/coverage-validation.mjs";
+import { buildReport } from "../scripts/analyze-word-coverage.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
@@ -66,4 +68,41 @@ test("termInventory with an uncovered term cannot claim full coverage", () => {
     words: []
   });
   assert(result.errors.some((error) => /termCoverageRatio|stale|coverage/i.test(error)));
+});
+
+test("generatedAt-only changes do not change the baseline fingerprint or report", () => {
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "baseline-generated-at-"));
+  fs.cpSync(path.join(ROOT, "data"), path.join(tempRoot, "data"), { recursive: true });
+  const before = buildReport(tempRoot);
+  const manifestPath = path.join(tempRoot, "data", "coverage-manifest.json");
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, "utf8"));
+  manifest.generatedAt = "2099-12-31T23:59:59.000Z";
+  manifest.scopes[0].generatedAt = "2099-12-31T23:59:59.000Z";
+  fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+  const after = buildReport(tempRoot);
+  assert.equal(after.inputFingerprint, before.inputFingerprint);
+  assert.deepEqual(after.inputs, before.inputs);
+  assert.deepEqual(after, before);
+});
+
+test("textbook validation requires metadata and verified content sources", () => {
+  const textbook = {
+    schemaVersion: 1,
+    stats: { total: 1, textbook: 1 },
+    words: [{ id: 4000, word: "lantern", category: "textbook", schoolLevels: [], gradeRefs: [], sourceRefs: ["source-a"], contentSourceRefs: { meaning: ["source-a"], pronunciation: [], example: ["missing-source"] } }]
+  };
+  const registry = {
+    schemaVersion: 1,
+    sources: [{ id: "source-a", registryId: "source-a", title: "Source", publisher: "Owner", url: "https://example.invalid/source", retrievalMethod: "fixture", retrievedAt: "2026-08-07", licenseStatus: "verified", approvedFor: ["word", "meaning"], permissionEvidence: { type: "public-url", ref: "https://example.invalid/source" } }]
+  };
+  const result = validateCoverageData({
+    manifest: { schemaVersion: 1, scopes: [{ scopeId: "unavailable", status: "unavailable", artifacts: [], termInventory: [], coverage: [], expectedArtifacts: 0, coveredArtifacts: 0, coverageRatio: 0, expectedTermCount: 0, coveredTermCount: 0, termCoverageRatio: 0 }] },
+    registry,
+    textbook,
+    words: []
+  });
+  assert(result.errors.some((error) => /schoolLevels must be non-empty/i.test(error)));
+  assert(result.errors.some((error) => /gradeRefs must be non-empty/i.test(error)));
+  assert(result.errors.some((error) => /contentSourceRefs\.pronunciation/i.test(error)));
+  assert(result.errors.some((error) => /not approved for example|unknown source/i.test(error)));
 });

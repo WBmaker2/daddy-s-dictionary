@@ -1,45 +1,45 @@
 {
-  "inputFingerprint": "2c17fb64b6e73778964c95628b797c774612904e37b03944d351291dde49ab77",
+  "inputFingerprint": "a59978941ac32698ea4db67dc81777b66ebd406d37b3a144bec744e7b713373a",
   "inputs": [
     {
       "path": "data/words.json",
-      "sha256": "71acbffeaeaaa95845307b345a9fd35967b1c0d3a37aa17ea19e25a321a31f41",
-      "bytes": 3069701
+      "sha256": "516d74e5d9152efddf71bb94d1374129d165a119389e9a7d2e1b9123f53974c5",
+      "bytes": 2084472
     },
     {
       "path": "data/supplemental-words.json",
-      "sha256": "df315391534c9f7aab45b4ff9926ab26f71acad02b2e109bef674c1321507720",
-      "bytes": 348517
+      "sha256": "8cb9e9608fd22896327532016aaac963e4bb4b43b266b403f4f82f3491f5b12b",
+      "bytes": 235391
     },
     {
       "path": "data/textbook-expressions.json",
-      "sha256": "32b5e65455a39780f9370e3ace854c713ec46ae28df764f11c7cdbc4d7f72a2a",
-      "bytes": 79887
+      "sha256": "031366866f555d943c082a62f8a1b38f22dd5fd6bf863b72a28e45eecd02b208",
+      "bytes": 57157
     },
     {
       "path": "data/example-sentences.json",
-      "sha256": "b7e249bf9604bec3271b1f42273290015b8e1190f331b36a8fefe4656ac94b85",
-      "bytes": 362309
+      "sha256": "66430151fda0939504834b288baa5a49f0cfb281e083fd07f2c47e368541b057",
+      "bytes": 271492
     },
     {
       "path": "data/word-aliases.json",
-      "sha256": "7663d178e845649e1062712b1d95237be30a1c2ec0d76f3b850b35f283e050f7",
-      "bytes": 8487
+      "sha256": "62f5becc319c997f3f134edf2140e63040df6d9dd60a610e803e84ddbc28d59f",
+      "bytes": 5885
     },
     {
       "path": "data/textbook-words.json",
-      "sha256": "398b15877c1928747d65b887c03002d3e2a81002346938f4e69dfb567913086f",
-      "bytes": 165
+      "sha256": "661e3137e5f0c7efa346c6c7cf226149f00642ede854d99988dd8e8587156442",
+      "bytes": 105
     },
     {
       "path": "data/coverage-manifest.json",
-      "sha256": "b498c0fc066a11b8487f4c81fef96047fb9272aa8cc9fc4bf43d3ab02bbd8707",
-      "bytes": 537
+      "sha256": "9bcc96282acc90ea62f958adc7ecfc366deedf1cd8d1a1c9a5a7965480e3ebc0",
+      "bytes": 369
     },
     {
       "path": "data/source-registry.json",
-      "sha256": "9ba7a1fc927bb5bc574a3071607dbc7c1a0e69cc6ddda7eaa1ed5f88c1be82b7",
-      "bytes": 1570
+      "sha256": "e045fa73234ea2d38c4c9fd0e46b45c3424031c8f54d0e1dd324629a25d0ce8d",
+      "bytes": 1256
     }
   ],
   "sourceList": [

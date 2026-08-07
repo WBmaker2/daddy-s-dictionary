@@ -75,3 +75,14 @@ test("alias validation keeps official, dictionary-verified, and product-policy s
   assert.deepEqual(result.errors, []);
   assert.deepEqual(result.summary.verificationClasses, { official: 1, "dictionary-verified": 1, "product-policy": 1 });
 });
+
+test("alias payload sources must match the authoritative registry", () => {
+  const words = [{ id: 1, word: "teach" }];
+  const registry = readJson("data/source-registry.json");
+  const payload = readJson("data/word-aliases.json");
+  const mutatedRegistry = structuredClone(registry);
+  mutatedRegistry.sources.find((source) => source.id === "curriculum-2022-basic").sourceClass = "dictionary";
+  const result = validateWordFamilyData({ words: allWords(), payload, registry: mutatedRegistry });
+  assert(result.errors.some((error) => /payload source curriculum-2022-basic.*sourceClass.*registry/i.test(error)));
+  assert.equal(words[0].word, "teach");
+});

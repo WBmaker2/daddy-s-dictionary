@@ -5,6 +5,44 @@ function snapshotRecords(words) {
   return (words ?? []).map(({ word, category, id }) => ({ term: word, category, id }));
 }
 
+function sortedValues(value) {
+  return Array.isArray(value) ? [...value].sort() : value;
+}
+
+function comparePayloadSources(payload, registry, referencedSourceIds, errors) {
+  const payloadById = new Map((payload?.sources ?? []).map((source) => [source.id, source]));
+  const registryById = new Map((registry?.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
+  for (const sourceId of referencedSourceIds) {
+    const payloadSource = payloadById.get(sourceId);
+    const registrySource = registryById.get(sourceId);
+    if (!payloadSource) {
+      errors.push(`payload source ${sourceId} is missing from alias payload`);
+      continue;
+    }
+    if (!registrySource) {
+      errors.push(`payload source ${sourceId} is missing from source registry`);
+      continue;
+    }
+    const expectedName = registrySource.name ?? registrySource.title;
+    const actualName = payloadSource.name ?? payloadSource.title;
+    const fields = [
+      ["sourceClass", payloadSource.sourceClass, registrySource.sourceClass],
+      ["name/title", actualName, expectedName],
+      ["url", payloadSource.url, registrySource.url],
+      ["licenseStatus", payloadSource.licenseStatus, registrySource.licenseStatus]
+    ];
+    for (const [field, actual, expected] of fields) {
+      if (actual !== expected) errors.push(`payload source ${sourceId} ${field} does not match registry`);
+    }
+    if (JSON.stringify(sortedValues(payloadSource.approvedFor)) !== JSON.stringify(sortedValues(registrySource.approvedFor))) {
+      errors.push(`payload source ${sourceId} approvedFor does not match registry`);
+    }
+    if (JSON.stringify(payloadSource.permissionEvidence) !== JSON.stringify(registrySource.permissionEvidence)) {
+      errors.push(`payload source ${sourceId} permissionEvidence does not match registry`);
+    }
+  }
+}
+
 export function validateWordFamilyData({ words = [], payload, registry, canonicalSnapshot = null } = {}) {
   const errors = [];
   const canonicalLookup = (() => {
@@ -17,6 +55,7 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
     errors.push(`source registry: ${error.message}`);
   }
   errors.push(...(validateAliasPayload(payload, { words }).errors ?? []));
+  comparePayloadSources(payload, registry, [...new Set((payload?.aliases ?? []).flatMap((alias) => alias.sourceRefs ?? []))], errors);
 
   if (canonicalSnapshot) {
     const expected = canonicalSnapshot.records ?? canonicalSnapshot;

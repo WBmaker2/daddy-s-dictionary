@@ -22,6 +22,7 @@ const REPORT_INPUTS = [
   "data/coverage-manifest.json",
   "data/source-registry.json"
 ];
+const GENERATED_TIMESTAMP_KEYS = new Set(["generatedAt", "generatedTimestamp", "generationTimestamp"]);
 
 function readJson(rootDir, relativePath) {
   return JSON.parse(fs.readFileSync(path.join(rootDir, relativePath), "utf8"));
@@ -39,9 +40,23 @@ function sha256(bytes) {
   return createHash("sha256").update(bytes).digest("hex");
 }
 
+function normalizeReportInput(value) {
+  if (Array.isArray(value)) return value.map(normalizeReportInput);
+  if (value && typeof value === "object") {
+    return Object.fromEntries(
+      Object.entries(value)
+        .filter(([key]) => !GENERATED_TIMESTAMP_KEYS.has(key))
+        .sort(([left], [right]) => left.localeCompare(right))
+        .map(([key, item]) => [key, normalizeReportInput(item)])
+    );
+  }
+  return value;
+}
+
 function fingerprintInputs(rootDir) {
   const inputs = REPORT_INPUTS.map((relativePath) => {
-    const bytes = fs.readFileSync(path.join(rootDir, relativePath));
+    const rawBytes = fs.readFileSync(path.join(rootDir, relativePath));
+    const bytes = Buffer.from(JSON.stringify(normalizeReportInput(JSON.parse(rawBytes.toString("utf8")))));
     return { path: relativePath, sha256: sha256(bytes), bytes: bytes.length };
   });
   const inputFingerprint = sha256(Buffer.concat(inputs.map(({ path: relativePath, sha256: digest }) => Buffer.from(`${relativePath}\0${digest}\n`))));
