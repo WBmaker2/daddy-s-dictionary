@@ -1,0 +1,20 @@
+[
+  {
+    "canonicalTerm": "teach",
+    "alias": "teacher",
+    "relation": "derivation",
+    "verificationClass": "dictionary-verified",
+    "partOfSpeech": ["noun"],
+    "senseRef": "krdict-reader:teach:teacher",
+    "sourceRefs": ["krdict-reader"]
+  },
+  {
+    "canonicalTerm": "study",
+    "alias": "student",
+    "relation": "derivation",
+    "verificationClass": "dictionary-verified",
+    "partOfSpeech": ["noun"],
+    "senseRef": "krdict-reader:study:student",
+    "sourceRefs": ["krdict-reader"]
+  }
+]

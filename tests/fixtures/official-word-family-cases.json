@@ -1,0 +1,74 @@
+[
+  {
+    "canonicalTerm": "be",
+    "alias": "am",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "be",
+    "alias": "is",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "be",
+    "alias": "are",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "be",
+    "alias": "was",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "be",
+    "alias": "were",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "be",
+    "alias": "been",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "be",
+    "alias": "being",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "curriculum-2022-basic:be:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "foot",
+    "alias": "feet",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["noun"],
+    "senseRef": "curriculum-2022-basic:foot:inflection",
+    "sourceRefs": ["curriculum-2022-basic"]
+  }
+]

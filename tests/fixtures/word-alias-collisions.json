@@ -1,0 +1,38 @@
+[
+  {
+    "canonicalTerm": "leave",
+    "alias": "left",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "fixture:leave:left",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "left",
+    "alias": "left",
+    "relation": "explicit-form",
+    "verificationClass": "official",
+    "partOfSpeech": ["adjective"],
+    "senseRef": "fixture:left:left",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "see",
+    "alias": "saw",
+    "relation": "inflection",
+    "verificationClass": "official",
+    "partOfSpeech": ["verb"],
+    "senseRef": "fixture:see:saw",
+    "sourceRefs": ["curriculum-2022-basic"]
+  },
+  {
+    "canonicalTerm": "saw",
+    "alias": "saw",
+    "relation": "explicit-form",
+    "verificationClass": "official",
+    "partOfSpeech": ["noun"],
+    "senseRef": "fixture:saw:saw",
+    "sourceRefs": ["curriculum-2022-basic"]
+  }
+]
