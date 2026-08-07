@@ -26,6 +26,7 @@ export function buildCanonicalLookup(words) {
   const lookup = new Map();
   for (const word of words ?? []) {
     const key = normalizeAlias(word.word);
+    if (!Number.isInteger(word.id) || word.id <= 0) throw new Error(`canonical ID must be a positive integer: ${word.word}`);
     if (!key || lookup.has(key)) {
       if (key) throw new Error(`duplicate canonical term: ${word.word}`);
       continue;
@@ -165,7 +166,11 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
     for (const field of ["alias", "normalizedAlias", "relation", "verificationClass", "senseRef"]) {
       if (typeof entry?.[field] !== "string" || !entry[field].trim()) errors.push(`aliases[${index}].${field} must be non-empty`);
     }
-    if (!canonicalIds.has(entry?.canonicalId)) errors.push(`aliases[${index}].canonicalId is unresolved`);
+    if (!Number.isInteger(entry?.canonicalId) || entry.canonicalId <= 0) {
+      errors.push(`aliases[${index}].canonicalId must be a positive integer`);
+    } else if (!canonicalIds.has(entry.canonicalId)) {
+      errors.push(`aliases[${index}].canonicalId is unresolved`);
+    }
     if (!RELATIONS.has(entry?.relation)) errors.push(`aliases[${index}].relation is invalid`);
     if (!VERIFICATION_CLASSES.has(entry?.verificationClass)) errors.push(`aliases[${index}].verificationClass is invalid`);
     if (!Array.isArray(entry?.partOfSpeech) || entry.partOfSpeech.length === 0) errors.push(`aliases[${index}].partOfSpeech is empty`);

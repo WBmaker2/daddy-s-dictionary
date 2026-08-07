@@ -5,6 +5,7 @@ import path from "node:path";
 
 import {
   buildAliasSearchIndex,
+  buildCanonicalLookup,
   detectAliasCollisions,
   normalizeAlias,
   validateAliasPayload
@@ -52,6 +53,22 @@ test("source registry semantics fail closed for mismatched verification classes"
     () => generateAliasPayload({ words, overrides, registry: mismatchedRegistry }),
     /verificationClass official conflicts with sourceClass dictionary/
   );
+});
+
+test("payload canonical IDs must be positive integers", () => {
+  const words = readJson("data/words.json").words;
+  const payload = readJson("data/word-aliases.json");
+
+  for (const invalidId of [0, -1, 1.5]) {
+    const invalidPayload = structuredClone(payload);
+    invalidPayload.aliases[0].canonicalId = invalidId;
+    const result = validateAliasPayload(invalidPayload, { words });
+    assert(result.errors.some((error) => error.includes("canonicalId must be a positive integer")), String(invalidId));
+    assert.throws(
+      () => buildCanonicalLookup([{ id: invalidId, word: "invalid" }]),
+      /canonical ID must be a positive integer/
+    );
+  }
 });
 
 test("canonical lookup resolves every required family to one existing ID", () => {
