@@ -163,6 +163,17 @@ test("payload aliases cannot shadow canonical terms", () => {
   assert(result.errors.some((error) => error.includes("normalized alias be collides with a canonical term")));
 });
 
+test("strict payload validation still rejects identical duplicate entries", () => {
+  const words = readJson("data/words.json").words;
+  const payload = structuredClone(readJson("data/word-aliases.json"));
+  payload.aliases.push(structuredClone(payload.aliases[0]));
+  payload.stats.total += 1;
+  payload.stats[payload.aliases[0].relation] += 1;
+
+  const result = validateAliasPayload(payload, { words });
+  assert(result.errors.some((error) => error.includes("duplicates normalized alias")));
+});
+
 test("generation output is deterministic across consecutive writes", async () => {
   const input = {
     words: readJson("data/words.json").words,

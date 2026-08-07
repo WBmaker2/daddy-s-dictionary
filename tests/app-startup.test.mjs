@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 import { createAppStartup } from "../lib/app-startup.js";
-import { loadDictionaryData } from "../lib/dictionary-logic.js";
+import { loadDictionaryData, searchWords } from "../lib/dictionary-logic.js";
 import { renderLoadFailure } from "../lib/load-recovery.js";
 
 function word(overrides = {}) {
@@ -28,8 +28,47 @@ const files = {
   exampleSentences: { path: "./examples.json", optional: true }
 };
 
-function basePayload() {
-  return { generatedAt: "now", sources: [], stats: {}, words: [word()] };
+function basePayload(words = [word()]) {
+  return { generatedAt: "now", sources: [], stats: {}, words };
+}
+
+function aliasEntry(alias, canonicalId) {
+  return {
+    alias,
+    normalizedAlias: alias.toLowerCase(),
+    canonicalId,
+    relation: "inflection",
+    verificationClass: "official",
+    partOfSpeech: ["verb"],
+    senseRef: `fixture:${canonicalId}:${alias}`,
+    sourceRefs: ["fixture"],
+    verified: true
+  };
+}
+
+function aliasPayload(aliases) {
+  return {
+    schemaVersion: 1,
+    policyVersion: "kice-2022-word-family-v1",
+    sources: [{
+      id: "fixture",
+      registryId: "fixture",
+      name: "Fixture source",
+      url: "https://example.com/fixture",
+      sourceClass: "official-curriculum",
+      licenseStatus: "verified",
+      approvedFor: ["word"],
+      permissionEvidence: { type: "public-url", ref: "https://example.com/fixture" }
+    }],
+    stats: {
+      total: aliases.length,
+      inflection: aliases.length,
+      derivation: 0,
+      "explicit-form": 0,
+      "related-form": 0
+    },
+    aliases
+  };
 }
 
 test("loadDictionaryData returns ready alias metadata without changing canonical words", async () => {
@@ -38,32 +77,7 @@ test("loadDictionaryData returns ready alias metadata without changing canonical
     loadFile: async (path) => path === "./words.json"
       ? basePayload()
       : path === "./word-aliases.json"
-        ? {
-            schemaVersion: 1,
-            policyVersion: "kice-2022-word-family-v1",
-            sources: [{
-              id: "fixture",
-              registryId: "fixture",
-              name: "Fixture source",
-              url: "https://example.com/fixture",
-              sourceClass: "official-curriculum",
-              licenseStatus: "verified",
-              approvedFor: ["word"],
-              permissionEvidence: { type: "public-url", ref: "https://example.com/fixture" }
-            }],
-            stats: { total: 1, inflection: 1, derivation: 0, "explicit-form": 0, "related-form": 0 },
-            aliases: [{
-              alias: "am",
-              normalizedAlias: "am",
-              canonicalId: 1,
-              relation: "inflection",
-              verificationClass: "official",
-              partOfSpeech: ["verb"],
-              senseRef: "fixture:be:inflection",
-              sourceRefs: ["fixture"],
-              verified: true
-            }]
-          }
+        ? aliasPayload([aliasEntry("am", 1)])
         : null
   });
 
@@ -77,6 +91,47 @@ test("loadDictionaryData returns ready alias metadata without changing canonical
   assert.equal(result.metadata.coverageStatus, "unavailable");
   assert.equal(result.metadata.textbookStatus, "unavailable");
   assert.equal(result.metadata.coverageMetadata, null);
+});
+
+test("runtime validation accepts canonical shadows and identical duplicates before index filtering", async () => {
+  const first = aliasEntry("am", 1);
+  const result = await loadDictionaryData({
+    files,
+    loadFile: async (path) => path === "./words.json"
+      ? basePayload()
+      : path === "./word-aliases.json"
+        ? aliasPayload([first, { ...first }, aliasEntry("be", 1)])
+        : null
+  });
+
+  assert.equal(result.metadata.aliasStatus, "ready");
+  assert.equal(result.metadata.aliasCount, 1);
+  const search = searchWords({
+    words: result.dictionary.words,
+    aliasIndex: result.metadata.aliasIndex,
+    rawQuery: "am",
+    category: "all"
+  });
+  assert.equal(search.items[0].word, "be");
+  assert.equal(search.matchDetails[0].source, "alias");
+  assert.equal(result.metadata.aliasIndex.excluded[0].reason, "canonical-collision");
+});
+
+test("runtime validation disables aliases when one alias targets multiple canonical IDs", async () => {
+  const reports = [];
+  const result = await loadDictionaryData({
+    files,
+    loadFile: async (path) => path === "./words.json"
+      ? basePayload([word(), word({ id: 2, word: "teach" })])
+      : path === "./word-aliases.json"
+        ? aliasPayload([aliasEntry("shared", 1), aliasEntry("shared", 2)])
+        : null,
+    onOptionalError: (report) => reports.push(report)
+  });
+
+  assert.equal(result.metadata.aliasStatus, "unavailable");
+  assert.equal(result.metadata.aliasCount, 0);
+  assert.equal(reports.some((report) => report.error.message.includes("multiple canonical IDs")), true);
 });
 
 test("loadDictionaryData degrades invalid alias data while keeping canonical search data", async () => {
