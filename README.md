@@ -2,39 +2,74 @@
 
 2022 개정교육과정 영어 기본 어휘와 교과서형 표현을 검색하고, 한국어 뜻, 활용 예문, 발음 듣기, 말하기 점검을 제공하는 정적 오프라인 우선 PWA입니다.
 
-## 검색과 데이터
+## 현재 데이터
+
+- 기본 어휘는 3,000개, supplemental 보강 어휘는 407개, 교과서 표현은 82개입니다.
+- 검색에 병합되는 데이터는 총 3,489개이며, 예문은 3,489개 항목에 연결되어 있습니다.
+- verified 교과서 원문 corpus는 현재 `unavailable`입니다. 따라서 모든 초·중·고 교과서가 포함되었다고 간주하지 않으며, 앱의 교과서 범위 상태도 `확인 불가`로 표시합니다.
+- 교과서 corpus를 추가하려면 승인된 source registry, 사용 권한, 원본 및 추출 결과 SHA-256이 모두 필요합니다. 검증 정보가 없으면 importer는 fail-closed로 중단합니다.
+
+## 검색 동작
 
 - 영어/한국어 양방향 검색은 정확한 표제어·대체 표기·한국어 뜻을 접두/포함 일치보다 먼저 정렬합니다.
-- 첫 화면과 새 검색은 6개만 표시하며, `결과 12개 더 보기`로 18개, 30개처럼 늘립니다. 화면에는 항상 전체 결과와 현재 표시 수를 함께 보여줍니다.
-- 데이터는 총 3,489개(기본 3,000, 확장 407, 교과서 표현 82)이며, 예문은 3,489/3,489개를 제공합니다.
-- strict 데이터 검증은 기본·확장·교과서 표현 예문 커버리지를 모두 `1.0`으로 요구합니다.
-- `supplemental`, `textbook-expressions`, `example-sentences`는 선택 데이터입니다. 로드에 실패해도 기본 3,000개 검색은 유지되며, 필수 데이터 로드 실패 화면에서는 `다시 시도`할 수 있습니다.
+- alias 형태를 검색하면 대표형 canonical 카드 하나만 표시하고, 카드에 `검색한 형태 · 대표형` 안내를 표시합니다. 기존 canonical ID는 변경하거나 재할당하지 않습니다.
+- 첫 화면과 새 검색은 6개만 표시하며, `결과 12개 더 보기`로 18개, 30개처럼 늘립니다. 화면에는 전체 결과와 현재 표시 수를 함께 보여줍니다.
 
-## 실행과 검증
+## 명령어
 
 ```bash
 npm install
+```
+
+분석과 데이터 생성:
+
+```bash
+npm run analyze:data
+npm run generate:data:aliases
+npm run import:data:textbook -- --source <artifact> --registry <registry> --output <output>
+```
+
+`import:data:textbook`은 verified source registry, permission evidence, source/artifact hash가 없으면 fail-closed로 실패합니다.
+
+검사와 빌드:
+
+```bash
+npm run check:data
+npm run check:data:strict
+npm run check:data:partial
+npm run check:performance
+npm run build:pages
+```
+
+- `check:data`: 일반 데이터 계약과 기본 검색 데이터 검증
+- `check:data:strict`: 릴리스에 필요한 snapshot, alias, source registry, coverage manifest까지 검증
+- `check:data:partial`: 교과서 corpus가 아직 unavailable인 상태에서도 가능한 부분 검증
+- `check:performance`: payload와 서비스워커 precache 용량, 필수 자산, 경로 계약 검증
+- `build:pages`: 정적 Pages 배포 산출물 생성
+
+브라우저와 전체 검증:
+
+```bash
+npm run test:e2e
 npm run verify
 ```
 
-`npm run verify`는 데이터 테스트, strict 데이터 검사, Cloudflare Pages 빌드, Playwright 브라우저 검사를 순서대로 실행합니다. 브라우저 검사는 데스크톱과 `360`·`375`·`390`·`540`px 모바일 폭에서 초기 카드, 정확 검색 순위, 페이지네이션, 키보드 포커스, 실제 콘텐츠 폭 기준 가로 넘침, 첫 화면 높이, 업데이트 내역 포커스 여백과 고정 패널 경계를 확인합니다.
+`test:e2e`는 `--repeat-each=5`로 실행됩니다. `verify`는 데이터 테스트, 데이터 검사, Pages 빌드, 성능 예산 검사, 브라우저 검사를 순서대로 실행합니다.
 
-개별 명령은 다음과 같습니다.
+## 성능 계약
 
-```bash
-npm run test:data
-npm run check:data
-npm run build:pages
-npm run test:e2e
-```
+- `dist-pages/data` 전체는 6 MiB 이하이어야 합니다.
+- 서비스워커 전체 precache 자산은 8 MiB 이하이어야 합니다.
+- 검색 시작부터 결과 렌더링 mark까지 200ms 이하를 목표 계약으로 검사합니다.
+- 모바일 브라우저에서 정보 패널과 검색 결과를 연 상태의 가로 overflow를 360, 375, 390, 540px 폭에서 검사합니다.
+- 현재 byte 수치는 고정된 README 값으로 보장하지 않습니다. 최신 결과는 `npm run check:performance` 출력으로 확인합니다.
 
-`dist-pages/` 빌드는 데이터 JSON을 축소해 원본 3,860,414바이트를 2,648,684바이트로 줄이며, 현재 측정 기준 31.39% 감소합니다.
+## 오프라인, 접근성, UI
 
-## 오프라인과 접근성
-
-- 오프라인 준비 칩은 `오프라인 준비 중`, `오프라인 사용 준비됨`, `온라인에서 사용 가능`, `오프라인 준비 실패` 상태를 표시합니다.
-- 앱 셸, 제목용 로컬 한글 폰트, 런타임 모듈과 데이터는 서비스워커가 프리캐시합니다. 캐시 버전은 런타임 의존성 그래프를 재귀적으로 추적해 빌드 시 생성됩니다.
-- 검색 결과 안내는 화면에 즉시 갱신하고, 스크린리더 전용 라이브 영역은 250ms 디바운스로 갱신합니다. 발음·말하기 피드백, 네트워크/발음 배너, 선택 데이터 경고는 독립 상태 영역으로 유지합니다.
+- 앱 셸, 로컬 한글 폰트, 런타임 모듈과 데이터는 서비스워커가 프리캐시하여 오프라인 사용을 준비합니다. 선택 데이터가 없어도 기본 검색은 유지됩니다.
+- 키보드 포커스, 스크린리더용 안내 영역, 독립적인 상태 메시지와 모바일 레이아웃을 함께 검증합니다.
+- 화면의 `업데이트 내역` 버튼에서 앱 개발·개선 기록을 확인할 수 있습니다.
+- 단계별 주요 버튼에는 `gi-pulse` 강조 효과를 사용하며, `prefers-reduced-motion` 환경에서는 애니메이션을 끕니다.
 - 발음 듣기는 브라우저 `speechSynthesis`를 사용합니다. 말하기 점검은 `SpeechRecognition` 또는 `webkitSpeechRecognition` 지원, 권한, 네트워크 상태에 따라 제한될 수 있습니다.
 
 ## 데이터 출처
@@ -42,3 +77,4 @@ npm run test:e2e
 - `kice-word-lister-guide.pdf`: 2022 개정 교육과정 KICE Word Lister 자료집
 - `krdict-reader-master/dict.entries.in`: 공개 영한 사전 원본
 - `curriculum-wordbook.pdf`: 한국어 간단 뜻과 IPA 보강용 보조 자료
+- 교과서 corpus는 승인된 artifact가 등록된 뒤에만 source registry와 coverage manifest에 반영합니다.
