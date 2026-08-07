@@ -43,6 +43,15 @@
   overflow-wrap: anywhere;
 }
 
+/* Keep horizontally scrollable statistics from widening their grid ancestors. */
+.search-panel,
+.results-panel,
+.results,
+.result-card,
+.info-stats {
+  min-width: 0;
+}
+
 .speak-button,
 .check-button {
   position: relative;

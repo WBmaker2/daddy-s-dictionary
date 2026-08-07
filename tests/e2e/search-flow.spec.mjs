@@ -217,6 +217,32 @@ test("keeps the mobile first screen compact without horizontal overflow", async 
     expect(layout.titleLastWordLineCount, `${width}px title last word line count`).toBe(1);
     expect(layout.titleLineCount, `${width}px title line count`).toBe(width <= 390 ? 2 : 1);
 
+    const searchInput = page.getByLabel("검색어");
+    const infoDetails = page.locator(".info-details");
+    await searchInput.fill("a");
+    await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,597");
+    await page.getByText("사전 정보 보기").click();
+    await expect(infoDetails).toHaveAttribute("open", "");
+
+    const expandedLayout = await page.evaluate(() => {
+      const elements = [".search-panel", ".results", ".result-card"]
+        .map((selector) => document.querySelector(selector)?.getBoundingClientRect().width ?? 0);
+
+      return {
+        clientWidth: document.documentElement.clientWidth,
+        horizontalOverflow: document.documentElement.scrollWidth > document.documentElement.clientWidth,
+        elementWidths: elements,
+        scrollWidth: document.documentElement.scrollWidth
+      };
+    });
+
+    expect(expandedLayout.horizontalOverflow, `${width}px overflow after info/search`).toBe(false);
+    expect(expandedLayout.scrollWidth, `${width}px document width`).toBeLessThanOrEqual(expandedLayout.clientWidth);
+    for (const elementWidth of expandedLayout.elementWidths) {
+      expect(elementWidth, `${width}px content width`).toBeLessThanOrEqual(expandedLayout.clientWidth);
+    }
+    await page.getByText("사전 정보 보기").click();
+
     await updateSummary.click();
     const overlay = await page.locator(".update-history-panel").evaluate((panel) => {
       const rect = panel.getBoundingClientRect();
