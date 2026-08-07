@@ -7,6 +7,9 @@ test("dictionary search renders within the 200ms budget", async ({ page }) => {
   await page.evaluate(() => performance.clearMarks());
   await page.getByLabel("검색어").fill("is");
   await expect(page.locator(".result-card").first()).toBeVisible();
+  await expect
+    .poll(() => page.evaluate(() => performance.getEntriesByName("dictionary-results-rendered", "mark").length))
+    .toBeGreaterThan(0);
 
   const measurement = await page.evaluate(() => {
     const starts = performance.getEntriesByName("dictionary-search-start", "mark");

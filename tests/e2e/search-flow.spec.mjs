@@ -24,7 +24,9 @@ test("upgrades from a legacy cache-first controller without a second reload", as
   await expect(page.locator(".category-badge").first()).toHaveAttribute("data-category", /.+/);
   await expect(page.locator(".title-text")).toHaveCSS("font-family", /Noto Serif KR/);
   await expect(page.locator('link[rel="stylesheet"]')).toHaveCount(2);
-  await expect(page.locator('link[rel="stylesheet"]')).toHaveAttribute("href", /[?&]v=/);
+  await expect
+    .poll(() => page.locator('link[rel="stylesheet"]').evaluateAll((links) => links.map((link) => link.getAttribute("href"))))
+    .toEqual(expect.arrayContaining([expect.stringMatching(/[?&]v=/), expect.stringMatching(/[?&]v=/)]));
   await expect(page.locator('script[type="module"]')).toHaveAttribute("src", /[?&]v=/);
 
   await page.waitForFunction(() => {
