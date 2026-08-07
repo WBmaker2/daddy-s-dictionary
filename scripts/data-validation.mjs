@@ -3,7 +3,7 @@ import path from "node:path";
 import { normalizeEnglish, normalizeKorean } from "../lib/dictionary-logic.js";
 import { validateExampleQuality } from "./example-quality.mjs";
 import { validateCoverageData } from "./coverage-validation.mjs";
-import { validateWordFamilyData } from "./word-family-validation.mjs";
+import { validateCanonicalIdSnapshot, validateWordFamilyData } from "./word-family-validation.mjs";
 
 const DATA_DIR = "data";
 
@@ -628,7 +628,9 @@ export function validateDataSet(dataSet, options = {}) {
   const coverageManifest = dataSet?.coverageManifest ?? null;
   const sourceRegistry = dataSet?.sourceRegistry ?? null;
   const textbookWords = dataSet?.textbookWords ?? null;
-  const snapshotPath = path.join(dataSet?.rootDir ?? options.rootDir ?? process.cwd(), "tests", "fixtures", "canonical-id-snapshot.json");
+  const validationRoot = options.rootDir ?? dataSet?.rootDir ?? process.cwd();
+  const snapshotPath = path.join(validationRoot, "tests", "fixtures", "canonical-id-snapshot.json");
+  let canonicalSnapshot = options.canonicalSnapshot ?? dataSet?.canonicalSnapshot ?? null;
 
   if (!base) {
     errors.push("base dataset is required");
@@ -646,8 +648,14 @@ export function validateDataSet(dataSet, options = {}) {
     if (!exampleSentences) {
       errors.push("example-sentences dataset is required in strict mode");
     }
-    if ((dataSet?.rootDir || options.rootDir) && !options.canonicalSnapshot && !dataSet?.canonicalSnapshot && !fs.existsSync(snapshotPath)) {
+    if (!fs.existsSync(snapshotPath)) {
       errors.push(`canonical ID snapshot is required in strict mode: ${snapshotPath}`);
+    } else if (!canonicalSnapshot && fs.existsSync(snapshotPath)) {
+      try {
+        canonicalSnapshot = loadJson(snapshotPath);
+      } catch (error) {
+        errors.push(`canonical ID snapshot could not be loaded: ${snapshotPath} (${error.message})`);
+      }
     }
   }
 
@@ -697,6 +705,9 @@ export function validateDataSet(dataSet, options = {}) {
   }
 
   const mergedWords = buildMergedWords({ base, supplemental, textbookExpressions, exampleSentences });
+  if (mode === "strict" && canonicalSnapshot) {
+    errors.push(...validateCanonicalIdSnapshot(mergedWords, canonicalSnapshot));
+  }
   const knownWordCategoriesById = new Map();
   const seenWordIds = new Set();
 
@@ -755,7 +766,7 @@ export function validateDataSet(dataSet, options = {}) {
       words: allCanonicalWords,
       payload: wordAliases,
       registry: sourceRegistry,
-      canonicalSnapshot: options.canonicalSnapshot ?? dataSet?.canonicalSnapshot ?? null
+      canonicalSnapshot: null
     });
     coverageValidation = validateCoverageData({
       rootDir: options.rootDir ?? dataSet?.rootDir ?? process.cwd(),

@@ -120,6 +120,18 @@ test("strict mode requires the canonical ID snapshot while partial mode keeps it
   assert.equal(partial.canonicalSnapshot, undefined);
 });
 
+test("strict direct validation enforces canonical IDs without a rootDir", () => {
+  const result = validateDataSet({
+    mode: "strict",
+    canonicalSnapshot: { records: [] },
+    base: createDictionary([createWord({ id: 1 })], { total: 0, elementary: 0, middle: 0, high: 0, dictUnmatched: 0, missingGlosses: 0 }),
+    supplemental: createDictionary([], { total: 0, supplemental: 0 }),
+    textbookExpressions: createDictionary([], { total: 0, "elementary-expressions": 0, "middle-expressions": 0 }),
+    exampleSentences: createExamplePayload([], { total: 0 })
+  });
+  assert(result.errors.some((error) => /canonical ID snapshot does not match/i.test(error)));
+});
+
 test("validateDataSet reports merged word shape, id integrity, and example join issues", () => {
   const result = validateDataSet({
     mode: "strict",
@@ -319,7 +331,14 @@ test("validateDataSet applies default strict example coverage thresholds", () =>
         supplemental: 2,
         "elementary-expressions": 1
       }
-    )
+    ),
+    canonicalSnapshot: {
+      records: [
+        ...baseWords,
+        ...supplementalWords,
+        ...expressionWords
+      ].map(({ word, category, id }) => ({ term: word, category, id }))
+    }
   });
 
   assert.equal(result.ok, true);

@@ -5,6 +5,14 @@ function snapshotRecords(words) {
   return (words ?? []).map(({ word, category, id }) => ({ term: word, category, id }));
 }
 
+export function validateCanonicalIdSnapshot(words, canonicalSnapshot) {
+  if (!canonicalSnapshot) return [];
+  const expected = canonicalSnapshot.records ?? canonicalSnapshot;
+  return JSON.stringify(snapshotRecords(words)) === JSON.stringify(expected)
+    ? []
+    : ["canonical ID snapshot does not match current canonical records"];
+}
+
 function sortedValues(value) {
   return Array.isArray(value) ? [...value].sort() : value;
 }
@@ -57,12 +65,7 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
   errors.push(...(validateAliasPayload(payload, { words }).errors ?? []));
   comparePayloadSources(payload, registry, [...new Set((payload?.aliases ?? []).flatMap((alias) => alias.sourceRefs ?? []))], errors);
 
-  if (canonicalSnapshot) {
-    const expected = canonicalSnapshot.records ?? canonicalSnapshot;
-    if (JSON.stringify(snapshotRecords(words)) !== JSON.stringify(expected)) {
-      errors.push("canonical ID snapshot does not match current canonical records");
-    }
-  }
+  errors.push(...validateCanonicalIdSnapshot(words, canonicalSnapshot));
 
   const verificationClasses = { official: 0, "dictionary-verified": 0, "product-policy": 0 };
   for (const alias of payload?.aliases ?? []) {
