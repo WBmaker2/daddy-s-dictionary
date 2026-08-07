@@ -52,6 +52,20 @@ test("preserves the repository snapshot of canonical term IDs", () => {
   assert.deepEqual(currentCanonicalIds, expectedCanonicalIds);
 });
 
+test("preserves IDs across the complete canonical namespace", () => {
+  const currentCanonical = [
+    ...readEntries("data/words.json"),
+    ...readEntries("data/supplemental-words.json"),
+    ...readEntries("data/textbook-expressions.json")
+  ].map(({ word, category, id }) => ({ term: word, category, id }));
+  const snapshot = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "tests/fixtures/canonical-id-snapshot.json"), "utf8")
+  );
+
+  assert.equal(snapshot.records.length, 3489);
+  assert.deepEqual(currentCanonical, snapshot.records);
+});
+
 test("has no normalized canonical duplicates across baseline files", () => {
   const entries = [
     ...readEntries("data/words.json"),
