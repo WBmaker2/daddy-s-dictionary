@@ -6,7 +6,8 @@ import {
   buildAliasSearchIndex,
   normalizeAlias,
   stableSortAliases,
-  validateAliasOverrides
+  validateAliasOverrides,
+  validateAliasPayload
 } from "./word-family-rules.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -35,10 +36,22 @@ export function generateAliasPayload({ words, overrides, registry }) {
   const selectedSourceIds = new Set(aliases.flatMap((entry) => entry.sourceRefs));
   const outputSources = sources
     .filter((source) => selectedSourceIds.has(source.id))
-    .map(({ id, name, url }) => ({ id, name, url }));
+    .map(({ id, registryId, name, sourceClass, url, licenseStatus, approvedFor, permissionEvidence }) => ({
+      id,
+      registryId,
+      name,
+      sourceClass,
+      url,
+      licenseStatus,
+      approvedFor,
+      permissionEvidence
+    }));
   const stats = { total: aliases.length, inflection: 0, derivation: 0, "explicit-form": 0, "related-form": 0 };
   for (const entry of aliases) stats[entry.relation] += 1;
-  return { schemaVersion: 1, policyVersion: "kice-2022-word-family-v1", sources: outputSources, stats, aliases };
+  const payload = { schemaVersion: 1, policyVersion: "kice-2022-word-family-v1", sources: outputSources, stats, aliases };
+  const payloadValidation = validateAliasPayload(payload, { words });
+  if (payloadValidation.errors.length) throw new Error(payloadValidation.errors.join("\n"));
+  return payload;
 }
 
 export function main() {

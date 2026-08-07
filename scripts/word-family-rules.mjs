@@ -2,6 +2,12 @@ import { normalizeEnglish, normalizeKorean } from "../lib/dictionary-logic.js";
 
 export const RELATIONS = new Set(["inflection", "derivation", "explicit-form", "related-form"]);
 export const VERIFICATION_CLASSES = new Set(["official", "dictionary-verified", "product-policy"]);
+const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy"]);
+const SOURCE_CLASS_BY_VERIFICATION = {
+  official: "official-curriculum",
+  "dictionary-verified": "dictionary",
+  "product-policy": "product-policy"
+};
 
 export function normalizeAlias(value) {
   return normalizeEnglish(String(value ?? ""));
@@ -42,14 +48,56 @@ function validateEntry(entry, label) {
   return errors;
 }
 
+export function validateSourceRegistry(sources, { referencedSourceIds = [], requireWordApproval = false } = {}) {
+  const errors = [];
+  const seen = new Set();
+  for (const [index, source] of (sources ?? []).entries()) {
+    const label = `sources[${index}]`;
+    for (const field of ["id", "registryId", "name", "url", "sourceClass", "licenseStatus"]) {
+      if (typeof source?.[field] !== "string" || !source[field].trim()) errors.push(`${label}.${field} must be non-empty`);
+    }
+    if (source?.id && seen.has(source.id)) errors.push(`${label}.id must be unique`);
+    if (source?.id) seen.add(source.id);
+    if (source?.registryId !== source?.id) errors.push(`${label}.registryId must match id`);
+    if (source?.url && !/^https:\/\//.test(source.url)) errors.push(`${label}.url must use https`);
+    if (!SOURCE_CLASSES.has(source?.sourceClass)) errors.push(`${label}.sourceClass is invalid`);
+    if (source?.licenseStatus !== "verified") errors.push(`${label}.licenseStatus must be verified`);
+    if (!Array.isArray(source?.approvedFor) || source.approvedFor.length === 0) errors.push(`${label}.approvedFor must be non-empty`);
+    if (source?.approvedFor?.some((value) => typeof value !== "string" || !value.trim())) errors.push(`${label}.approvedFor must contain strings`);
+    if (typeof source?.permissionEvidence?.type !== "string" || typeof source?.permissionEvidence?.ref !== "string" || !source.permissionEvidence.ref.trim()) {
+      errors.push(`${label}.permissionEvidence must include type and ref`);
+    }
+    if (requireWordApproval && !source?.approvedFor?.includes("word")) errors.push(`${label}.approvedFor must include word`);
+  }
+  const sourceById = new Map((sources ?? []).map((source) => [source.id, source]));
+  for (const sourceId of referencedSourceIds) {
+    const source = sourceById.get(sourceId);
+    if (!source) {
+      errors.push(`referenced source ${sourceId} is unknown`);
+      continue;
+    }
+    if (!source.approvedFor?.includes("word")) errors.push(`referenced source ${sourceId} is not approved for word`);
+  }
+  return { errors, sourceById };
+}
+
 export function validateAliasOverrides(overrides, { words, sources }) {
   const errors = [];
   const canonicalLookup = buildCanonicalLookup(words);
-  const sourceIds = new Set((sources ?? []).map((source) => source.id));
+  const referencedSourceIds = (overrides ?? []).flatMap((entry) => entry.sourceRefs ?? []);
+  const sourceValidation = validateSourceRegistry(sources, { referencedSourceIds, requireWordApproval: true });
+  errors.push(...sourceValidation.errors);
+  const sourceIds = new Set(sourceValidation.sourceById.keys());
   for (const [index, entry] of (overrides ?? []).entries()) {
     errors.push(...validateEntry(entry, `overrides[${index}]`));
     if (!canonicalLookup.has(normalizeAlias(entry?.canonicalTerm))) errors.push(`overrides[${index}].canonicalTerm is not canonical`);
     if (entry?.sourceRefs?.some((source) => !sourceIds.has(source))) errors.push(`overrides[${index}] references unknown source`);
+    for (const sourceRef of entry?.sourceRefs ?? []) {
+      const source = sourceValidation.sourceById.get(sourceRef);
+      if (source && source.sourceClass !== SOURCE_CLASS_BY_VERIFICATION[entry.verificationClass]) {
+        errors.push(`overrides[${index}] verificationClass ${entry.verificationClass} conflicts with sourceClass ${source.sourceClass}`);
+      }
+    }
     if (!Number.isInteger(entry?.allocationOrder) || entry.allocationOrder < 1) errors.push(`overrides[${index}].allocationOrder must be positive`);
   }
   return { errors, canonicalLookup };
@@ -108,7 +156,10 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
   if (payload?.schemaVersion !== 1) errors.push("schemaVersion must be 1");
   if (payload?.policyVersion !== "kice-2022-word-family-v1") errors.push("policyVersion is invalid");
   const canonicalIds = new Set(words.map((word) => word.id));
-  const sourceIds = new Set((payload?.sources ?? []).map((source) => source.id));
+  const sourceRefs = (payload?.aliases ?? []).flatMap((entry) => entry.sourceRefs ?? []);
+  const sourceValidation = validateSourceRegistry(payload?.sources, { referencedSourceIds: sourceRefs, requireWordApproval: true });
+  errors.push(...sourceValidation.errors);
+  const sourceIds = new Set(sourceValidation.sourceById.keys());
   const seen = new Set();
   for (const [index, entry] of (payload?.aliases ?? []).entries()) {
     for (const field of ["alias", "normalizedAlias", "relation", "verificationClass", "senseRef"]) {
@@ -120,6 +171,12 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
     if (!Array.isArray(entry?.partOfSpeech) || entry.partOfSpeech.length === 0) errors.push(`aliases[${index}].partOfSpeech is empty`);
     if (!Array.isArray(entry?.sourceRefs) || entry.sourceRefs.length === 0) errors.push(`aliases[${index}].sourceRefs is empty`);
     if (entry?.sourceRefs?.some((source) => !sourceIds.has(source))) errors.push(`aliases[${index}] references unknown source`);
+    for (const sourceRef of entry?.sourceRefs ?? []) {
+      const source = sourceValidation.sourceById.get(sourceRef);
+      if (source && source.sourceClass !== SOURCE_CLASS_BY_VERIFICATION[entry.verificationClass]) {
+        errors.push(`aliases[${index}] verificationClass ${entry.verificationClass} conflicts with sourceClass ${source.sourceClass}`);
+      }
+    }
     const key = normalizeAlias(entry?.alias);
     if (entry?.normalizedAlias !== key) errors.push(`aliases[${index}].normalizedAlias is not normalized`);
     if (seen.has(key)) errors.push(`aliases[${index}] duplicates normalized alias ${key}`);

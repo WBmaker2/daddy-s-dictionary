@@ -149,6 +149,22 @@ test("searchWords ranks exact alternate English forms above prefix-only matches"
 
 test("pure alias ranking keeps one canonical result and exposes match metadata", () => {
   const search = (query) => rankWordMatches({ words: committedWords, aliases: aliasPayload.aliases, query });
+  const requiredFamilyAliases = {
+    is: "be",
+    has: "have",
+    wrote: "write",
+    books: "book",
+    feet: "foot",
+    taller: "tall",
+    teacher: "teach",
+    student: "study"
+  };
+
+  for (const [alias, canonical] of Object.entries(requiredFamilyAliases)) {
+    const results = search(alias);
+    assert.equal(results.length, 1, alias);
+    assert.equal(results[0].word.word, canonical, alias);
+  }
 
   assert.equal(search("be")[0].word.word, "be");
   assert.equal(search("data")[0].word.word, "datum");

@@ -4,13 +4,36 @@
   "sources": [
     {
       "id": "curriculum-2022-basic",
+      "registryId": "curriculum-2022-basic",
       "name": "2022 개정 영어과 교육과정 기본 어휘",
-      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0"
+      "sourceClass": "official-curriculum",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "licenseStatus": "verified",
+      "approvedFor": [
+        "word"
+      ],
+      "permissionEvidence": {
+        "type": "public-url",
+        "ref": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0"
+      }
     },
     {
       "id": "krdict-reader",
+      "registryId": "krdict-reader",
       "name": "표준국어대사전 기반 영어 학습 사전 확인 자료",
-      "url": "https://krdict.korean.go.kr/"
+      "sourceClass": "dictionary",
+      "url": "https://krdict.korean.go.kr/",
+      "licenseStatus": "verified",
+      "approvedFor": [
+        "word",
+        "meaning",
+        "pronunciation",
+        "example"
+      ],
+      "permissionEvidence": {
+        "type": "public-url",
+        "ref": "https://krdict.korean.go.kr/"
+      }
     }
   ],
   "stats": {

@@ -34,6 +34,24 @@ test("generated aliases satisfy the reviewable schema and canonical namespace", 
   assert(payload.aliases.every((entry) => Array.isArray(entry.sourceRefs) && entry.sourceRefs.length > 0));
   assert.equal(new Set(payload.aliases.map((entry) => normalizeAlias(entry.alias))).size, payload.aliases.length);
   assert.equal(payload.aliases.filter((entry) => entry.canonicalId === 2570 && entry.alias === "student").length, 1);
+  assert(payload.sources.every((source) => source.sourceClass && source.approvedFor.includes("word")));
+});
+
+test("source registry semantics fail closed for mismatched verification classes", () => {
+  const registry = readJson("data/source-registry.json");
+  const words = readJson("data/words.json").words;
+  const overrides = readJson("data/word-family-overrides.json");
+  const mismatchedRegistry = {
+    ...registry,
+    sources: registry.sources.map((source) =>
+      source.id === "curriculum-2022-basic" ? { ...source, sourceClass: "dictionary" } : source
+    )
+  };
+
+  assert.throws(
+    () => generateAliasPayload({ words, overrides, registry: mismatchedRegistry }),
+    /verificationClass official conflicts with sourceClass dictionary/
+  );
 });
 
 test("canonical lookup resolves every required family to one existing ID", () => {
