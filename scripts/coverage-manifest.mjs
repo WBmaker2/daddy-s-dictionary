@@ -50,14 +50,20 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
     } catch (error) { errors.push(error.message); }
   }
   for (const scope of manifest?.scopes ?? []) {
+    const scopeId = scope.scopeId ?? scope.id;
     const artifacts = scope.artifacts ?? [];
     const inventory = scope.termInventory ?? [];
     const coverage = scope.coverage ?? [];
     const artifactKeys = new Set();
+    const artifactIds = new Set();
     for (const artifact of artifacts) {
-      const key = `${scope.scopeId}+${artifact.artifactId}`;
+      const recordScopeId = artifact.scopeId ?? scopeId;
+      const key = `${scopeId}+${artifact.artifactId}`;
+      if (recordScopeId !== scopeId) errors.push(`artifact scope mismatch in ${scopeId}`);
+      if (typeof artifact.artifactId !== "string" || artifact.artifactId.trim() === "") errors.push(`artifactId is required in ${scopeId}`);
       if (artifactKeys.has(key)) errors.push(`duplicate artifact ${key}`);
       artifactKeys.add(key);
+      artifactIds.add(artifact.artifactId);
       if (artifact.artifactSha256 && !/^[a-f0-9]{64}$/.test(artifact.artifactSha256)) errors.push(`stale hash for ${key}`);
       const registered = registryIndex?.artifacts.find((item) => item.artifactId === artifact.artifactId);
       if (registered && artifact.artifactSha256 !== registered.artifactSha256) errors.push(`stale artifact hash for ${key}`);
@@ -71,25 +77,52 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
     }
     const termKeys = new Set();
     for (const term of inventory) {
-      const key = `${scope.scopeId}+${term.normalizedTerm ?? normalizeTerm(term.term)}`;
+      const recordScopeId = term.scopeId ?? scopeId;
+      if (recordScopeId !== scopeId) errors.push(`term inventory scope mismatch in ${scopeId}`);
+      const normalizedTerm = validatedNormalizedTerm(term, `term inventory in ${scopeId}`, errors);
+      const key = `${scopeId}+${normalizedTerm}`;
       if (termKeys.has(key)) errors.push(`duplicate term inventory ${key}`);
       termKeys.add(key);
+      if (term.artifactId && !artifactIds.has(term.artifactId)) errors.push(`term inventory references missing artifact ${term.artifactId}`);
     }
-    const coveredArtifactKeys = new Set(coverage.map((item) => `${item.scopeId}+${item.artifactId}`));
-    const coveredTermKeys = new Set(coverage.map((item) => `${item.scopeId}+${item.normalizedTerm ?? normalizeTerm(item.term)}`));
-    const expectedArtifacts = artifacts.length;
-    const coveredArtifacts = artifacts.filter((item) => coveredArtifactKeys.has(`${scope.scopeId}+${item.artifactId}`)).length;
-    const expectedTermCount = termKeys.size;
-    const coveredTermCount = inventory.filter((item) => coveredTermKeys.has(`${scope.scopeId}+${item.normalizedTerm ?? normalizeTerm(item.term)}`)).length;
-    const computed = { expectedArtifacts, coveredArtifacts, coverageRatio: ratio(coveredArtifacts, expectedArtifacts), expectedTermCount, coveredTermCount, termCoverageRatio: ratio(coveredTermCount, expectedTermCount) };
-    for (const [field, value] of Object.entries(computed)) if (scope[field] !== value) errors.push(`${scope.scopeId}.${field} is stale`);
-    if (expectedArtifacts === 0 && (scope.coverageRatio === 1 || scope.termCoverageRatio === 1)) errors.push(`${scope.scopeId} falsely claims 100% with no approved artifact`);
+    const coverageKeys = new Set();
+    const validCoverage = [];
     for (const item of coverage) {
-      if (!artifactKeys.has(`${scope.scopeId}+${item.artifactId}`)) errors.push(`coverage references missing artifact ${item.artifactId}`);
-      if (item.scopeId !== scope.scopeId) errors.push(`coverage scope mismatch in ${scope.scopeId}`);
+      const recordScopeId = item.scopeId ?? scopeId;
+      if (recordScopeId !== scopeId) errors.push(`coverage scope mismatch in ${scopeId}`);
+      const normalizedTerm = validatedNormalizedTerm(item, `coverage in ${scopeId}`, errors);
+      const artifactKey = `${scopeId}+${item.artifactId}`;
+      const termKey = `${scopeId}+${normalizedTerm}`;
+      const coverageKey = `${artifactKey}+${normalizedTerm}`;
+      if (coverageKeys.has(coverageKey)) errors.push(`duplicate coverage ${coverageKey}`);
+      coverageKeys.add(coverageKey);
+      if (!artifactIds.has(item.artifactId)) errors.push(`coverage references unknown artifact ${item.artifactId}`);
+      if (!termKeys.has(termKey)) errors.push(`coverage term is not in term inventory ${termKey}`);
+      if (artifactIds.has(item.artifactId) && termKeys.has(termKey)) {
+        validCoverage.push({ artifactKey, termKey });
+      }
     }
+    const expectedArtifacts = artifactIds.size;
+    const coveredArtifacts = new Set(validCoverage.map((item) => item.artifactKey)).size;
+    const expectedTermCount = termKeys.size;
+    const coveredTermCount = new Set(validCoverage.map((item) => item.termKey)).size;
+    const computed = { expectedArtifacts, coveredArtifacts, coverageRatio: ratio(coveredArtifacts, expectedArtifacts), expectedTermCount, coveredTermCount, termCoverageRatio: ratio(coveredTermCount, expectedTermCount) };
+    for (const [field, value] of Object.entries(computed)) if (scope[field] !== value) errors.push(`${scopeId}.${field} is stale`);
+    if (expectedArtifacts === 0 && (scope.coverageRatio === 1 || scope.termCoverageRatio === 1)) errors.push(`${scopeId} falsely claims 100% with no approved artifact`);
   }
   return { errors };
+}
+
+function validatedNormalizedTerm(record, label, errors) {
+  const hasTerm = Object.hasOwn(record, "term");
+  const normalized = typeof record.normalizedTerm === "string" ? record.normalizedTerm : "";
+  if (hasTerm) {
+    const expected = normalizeTerm(record.term);
+    if (normalized !== expected) errors.push(`${label}.normalizedTerm does not match term`);
+    return normalized || expected;
+  }
+  if (!normalized) errors.push(`${label}.normalizedTerm is required`);
+  return normalized;
 }
 
 export function main(argv = process.argv.slice(2)) {

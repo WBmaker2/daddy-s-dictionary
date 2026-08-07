@@ -65,3 +65,41 @@ test("validator detects duplicate inventory, stale hash, and false 100%", () => 
   assert(report.errors.some((error) => /duplicate/i.test(error)));
   assert(report.errors.some((error) => /100|covered|hash/i.test(error)));
 });
+
+function validScope() {
+  return {
+    scopeId: "scope-a",
+    artifacts: [{ artifactId: "artifact-a", status: "verified" }],
+    termInventory: [{ scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" }],
+    coverage: [{ scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "verified" }],
+    expectedArtifacts: 1,
+    coveredArtifacts: 1,
+    coverageRatio: 1,
+    expectedTermCount: 1,
+    coveredTermCount: 1,
+    termCoverageRatio: 1
+  };
+}
+
+test("validator rejects duplicate coverage keys", () => {
+  const scope = validScope();
+  scope.coverage.push({ ...scope.coverage[0] });
+  const report = validateManifest({ schemaVersion: 1, scopes: [scope] });
+  assert(report.errors.some((error) => /duplicate coverage/i.test(error)));
+});
+
+test("validator rejects stale coverage terms and unknown artifacts", () => {
+  const scope = validScope();
+  scope.coverage[0].normalizedTerm = "unknown";
+  scope.coverage.push({ scopeId: "scope-a", normalizedTerm: "lantern", artifactId: "artifact-missing", status: "verified" });
+  const report = validateManifest({ schemaVersion: 1, scopes: [scope] });
+  assert(report.errors.some((error) => /not in term inventory/i.test(error)));
+  assert(report.errors.some((error) => /unknown artifact/i.test(error)));
+});
+
+test("validator rejects normalized terms that disagree with supplied terms", () => {
+  const scope = validScope();
+  scope.termInventory[0].normalizedTerm = "wrong";
+  const report = validateManifest({ schemaVersion: 1, scopes: [scope] });
+  assert(report.errors.some((error) => /normalizedTerm does not match term/i.test(error)));
+});

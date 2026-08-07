@@ -3,6 +3,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 
 const HEX_SHA256 = /^[a-f0-9]{64}$/;
+const PERMISSION_EVIDENCE_TYPES = new Set(["public-url", "repository-record"]);
 
 export function sha256(bytes) {
   return createHash("sha256").update(bytes).digest("hex");
@@ -34,6 +35,9 @@ export function validateRegistry(registry) {
       throw new Error(`${id} permissionEvidence is required`);
     }
     requireString(source.permissionEvidence.type, `${id}.permissionEvidence.type`);
+    if (!PERMISSION_EVIDENCE_TYPES.has(source.permissionEvidence.type)) {
+      throw new Error(`${id}.permissionEvidence.type is unsupported`);
+    }
     requireString(source.permissionEvidence.ref, `${id}.permissionEvidence.ref`);
     if (!Array.isArray(source.approvedFor) || source.approvedFor.length === 0) throw new Error(`${id}.approvedFor is required`);
   }

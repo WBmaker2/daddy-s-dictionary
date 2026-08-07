@@ -32,7 +32,9 @@ function loadExistingTerms(rootDir) {
 }
 
 export function validateImportInput({ artifact, registry, sourcePath, rootDir = ROOT }) {
-  if (artifact.licenseStatus && artifact.licenseStatus !== "verified") throw new Error(`artifact licenseStatus must be verified`);
+  if (typeof artifact.licenseStatus !== "string" || artifact.licenseStatus.trim() !== "verified") {
+    throw new Error("artifact licenseStatus must be a non-empty verified string");
+  }
   const registryIndex = validateRegistry(registry);
   if (!Array.isArray(artifact.terms) || artifact.terms.length === 0) throw new Error("artifact.terms must be non-empty");
   const extractedBytes = Buffer.from(JSON.stringify(artifact.terms), "utf8");

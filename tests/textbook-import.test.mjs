@@ -19,6 +19,7 @@ const sha256 = (bytes) => createHash("sha256").update(bytes).digest("hex");
 test("verified fixture hashes cover the exact artifact and extracted input bytes", () => {
   const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
   const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+  assert.equal(artifact.licenseStatus, "verified");
   const record = registry.artifacts.find((item) => item.artifactId === artifact.artifactId);
   assert.equal(sha256(fs.readFileSync(verifiedSource)), record.artifactSha256);
   assert.equal(record.extractedInputSha256, sha256(Buffer.from(JSON.stringify(artifact.terms), "utf8")));
@@ -61,4 +62,23 @@ test("registry validation rejects missing permission evidence", () => {
   const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
   registry.sources[0].permissionEvidence = null;
   assert.throws(() => validateRegistry(registry), /permission/i);
+});
+
+test("registry validation accepts only public-url or repository-record permission evidence", () => {
+  for (const type of ["", "inferred", "search-result", "retailer-page"]) {
+    const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+    registry.sources[0].permissionEvidence = { type, ref: "https://example.invalid/evidence" };
+    assert.throws(() => validateRegistry(registry), /permissionEvidence|unsupported/i, type || "blank type");
+  }
+});
+
+test("import rejects a missing artifact license before hash validation or writing", () => {
+  const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
+  delete artifact.licenseStatus;
+  assert.throws(() => validateImportInput({
+    artifact,
+    registry: JSON.parse(fs.readFileSync(verifiedRegistry, "utf8")),
+    sourcePath: verifiedSource,
+    rootDir: ROOT
+  }), /licenseStatus/i);
 });
