@@ -11,6 +11,7 @@ import {
   searchWords
 } from "../lib/dictionary-logic.js";
 import { rankWordMatches } from "../scripts/word-family-rules.mjs";
+import { buildAliasIndex } from "../lib/alias-index.js";
 
 const TEST_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(TEST_DIR, "..");
@@ -97,6 +98,28 @@ test("searchWords ranks exact Korean keyword matches and reports pagination meta
   assert.equal(result.total, 3);
   assert.equal(result.shown, 2);
   assert.equal(result.hasMore, true);
+  assert.deepEqual(result.matchDetails[0], {
+    canonicalId: result.items[0].id,
+    matchedTerm: "유산",
+    source: "korean",
+    relation: null,
+    score: 460
+  });
+});
+
+test("searchWords returns one canonical item and alias match details", () => {
+  const aliasIndex = buildAliasIndex(aliasPayload, { words: committedWords });
+  const result = searchWords({ words: committedWords, aliasIndex, rawQuery: "teacher", category: "all" });
+
+  assert.equal(result.items.length, 1);
+  assert.equal(result.items[0].word, "teach");
+  assert.deepEqual(result.matchDetails[0], {
+    canonicalId: result.items[0].id,
+    matchedTerm: "teacher",
+    source: "alias",
+    relation: "derivation",
+    score: 500
+  });
 });
 
 test("searchWords counts all matches before limiting results", () => {

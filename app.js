@@ -17,7 +17,8 @@ import { createLiveAnnouncer } from "./lib/live-announcer.js";
 const state = {
   dictionary: null,
   words: [],
-  searchResult: null
+  searchResult: null,
+  aliasIndex: null
 };
 
 const CATEGORY_ORDER = [
@@ -39,6 +40,7 @@ const CATEGORY_LABELS = {
 };
 const DICTIONARY_FILES = {
   base: { path: "./data/words.json" },
+  aliases: { path: "./data/word-aliases.json", optional: true },
   supplemental: { path: "./data/supplemental-words.json", optional: true },
   textbookExpressions: { path: "./data/textbook-expressions.json", optional: true },
   exampleSentences: { path: "./data/example-sentences.json", optional: true }
@@ -102,13 +104,17 @@ async function fetchDictionaryFile(path) {
 
 async function loadDictionary() {
   const optionalErrors = [];
-  const dictionary = await loadDictionaryData({
+  const result = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: fetchDictionaryFile,
     onOptionalError: (warning) => optionalErrors.push(warning)
   });
 
-  return { dictionary, optionalErrors };
+  return {
+    dictionary: result.dictionary,
+    metadata: result.metadata,
+    optionalErrors
+  };
 }
 
 function setSearchControlsDisabled(disabled) {
@@ -234,6 +240,7 @@ function render() {
     words: state.words,
     rawQuery,
     category: refs.category.value,
+    aliasIndex: state.aliasIndex,
     offset: 0,
     limit: searchViewState.limit
   });
@@ -357,9 +364,10 @@ const appStartup = createAppStartup({ startOfflineReadiness, loadDictionary });
 async function bootstrap() {
   try {
     updateStatus("사전 데이터를 불러오는 중입니다.");
-    const { dictionary, optionalErrors } = await appStartup.loadDictionary();
+    const { dictionary, metadata, optionalErrors } = await appStartup.loadDictionary();
     state.dictionary = dictionary;
     state.words = dictionary.words;
+    state.aliasIndex = metadata.aliasIndex ?? null;
 
     for (const category of CATEGORY_ORDER) {
       const statNode = refs.stats[category];

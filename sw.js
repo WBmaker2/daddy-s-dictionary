@@ -16,16 +16,20 @@ const REQUIRED_ASSET_PATHS = [
   "./assets/icon-512.png",
   "./assets/fonts/noto-serif-kr-korean-wght-normal.woff2",
   "./lib/app-startup.js",
+  "./lib/alias-index.js",
   "./lib/dom-contract.js",
+  "./lib/dictionary-runtime-metadata.js",
   "./lib/dictionary-logic.js",
   "./lib/load-recovery.js",
   "./lib/live-announcer.js",
   "./lib/offline-status.js",
   "./lib/pronunciation-controls.js",
   "./lib/search-view-state.js",
+  "./lib/search-match-details.js",
   "./lib/service-worker-routing.js",
   "./lib/status-regions.js",
-  "./data/words.json"
+  "./data/words.json",
+  "./data/word-aliases.json"
 ];
 const OPTIONAL_ASSET_SOURCE_PATHS = [
   "./data/supplemental-words.json",
