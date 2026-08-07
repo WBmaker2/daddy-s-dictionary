@@ -46,7 +46,7 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
   let registryIndex = null;
   if (activeRegistry) {
     try {
-      registryIndex = validateRegistry(activeRegistry);
+      registryIndex = validateRegistry(activeRegistry, { rootDir });
     } catch (error) { errors.push(error.message); }
   }
   for (const scope of manifest?.scopes ?? []) {
@@ -114,15 +114,17 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
 }
 
 function validatedNormalizedTerm(record, label, errors) {
-  const hasTerm = Object.hasOwn(record, "term");
+  if (typeof record.term !== "string" || record.term.trim() === "") {
+    errors.push(`${label}.term is required`);
+  }
+  const hasTerm = typeof record.term === "string" && record.term.trim() !== "";
   const normalized = typeof record.normalizedTerm === "string" ? record.normalizedTerm : "";
   if (hasTerm) {
     const expected = normalizeTerm(record.term);
     if (normalized !== expected) errors.push(`${label}.normalizedTerm does not match term`);
-    return normalized || expected;
+    return expected;
   }
-  if (!normalized) errors.push(`${label}.normalizedTerm is required`);
-  return normalized;
+  return "";
 }
 
 export function main(argv = process.argv.slice(2)) {

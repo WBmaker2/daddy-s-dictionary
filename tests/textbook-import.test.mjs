@@ -6,7 +6,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 
-import { buildImportedPayload, normalizeTerm, validateImportInput } from "../scripts/import-textbook-corpus.mjs";
+import { buildImportedPayload, maxExistingId, normalizeTerm, validateAllocationOrders, validateImportInput } from "../scripts/import-textbook-corpus.mjs";
 import { validateRegistry } from "../scripts/source-registry-validation.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -72,6 +72,12 @@ test("registry validation accepts only public-url or repository-record permissio
   }
 });
 
+test("registry validation rejects a missing repository permission record", () => {
+  const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+  registry.sources[0].permissionEvidence = { type: "repository-record", ref: "missing/permission-record.md" };
+  assert.throws(() => validateRegistry(registry, { rootDir: ROOT }), /repository permission evidence is missing/i);
+});
+
 test("import rejects a missing artifact license before hash validation or writing", () => {
   const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
   delete artifact.licenseStatus;
@@ -80,5 +86,28 @@ test("import rejects a missing artifact license before hash validation or writin
     registry: JSON.parse(fs.readFileSync(verifiedRegistry, "utf8")),
     sourcePath: verifiedSource,
     rootDir: ROOT
-  }), /licenseStatus/i);
+}), /licenseStatus/i);
+});
+
+test("import rejects duplicate allocation orders", () => {
+  const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
+  artifact.terms[1].allocationOrder = artifact.terms[0].allocationOrder;
+  assert.throws(() => validateAllocationOrders(artifact.terms), /duplicate allocationOrder/i);
+});
+
+test("re-import namespace includes textbook words and IDs", () => {
+  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), "daddys-dictionary-existing-"));
+  fs.mkdirSync(path.join(rootDir, "data"));
+  for (const file of ["words.json", "supplemental-words.json", "textbook-expressions.json", "word-aliases.json"]) {
+    fs.copyFileSync(path.join(ROOT, "data", file), path.join(rootDir, "data", file));
+  }
+  fs.writeFileSync(path.join(rootDir, "data", "textbook-words.json"), JSON.stringify({ words: [{ id: 4000, word: "already-there", forms: ["already-there"] }] }));
+  assert.equal(maxExistingId(rootDir), 4000);
+  const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
+  const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+  const validated = validateImportInput({ artifact, registry, sourcePath: verifiedSource, rootDir });
+  const payload = buildImportedPayload(validated, { maxId: maxExistingId(rootDir) });
+  assert.equal(payload.words[0].id, 4001);
+  fs.writeFileSync(path.join(rootDir, "data", "textbook-words.json"), JSON.stringify({ words: [{ id: 4000, word: "lantern", forms: ["lantern"] }] }));
+  assert.throws(() => validateImportInput({ artifact, registry, sourcePath: verifiedSource, rootDir }), /term collision: lantern/i);
 });

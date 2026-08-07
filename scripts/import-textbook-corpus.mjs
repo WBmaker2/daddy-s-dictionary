@@ -24,7 +24,7 @@ function parseArgs(argv) {
 }
 
 function loadExistingTerms(rootDir) {
-  const files = ["data/words.json", "data/supplemental-words.json", "data/textbook-expressions.json"];
+  const files = ["data/words.json", "data/supplemental-words.json", "data/textbook-expressions.json", "data/textbook-words.json"];
   const terms = [];
   for (const file of files) terms.push(...(readJson(path.join(rootDir, file)).words ?? []));
   const aliases = readJson(path.join(rootDir, "data/word-aliases.json")).aliases ?? [];
@@ -35,15 +35,17 @@ export function validateImportInput({ artifact, registry, sourcePath, rootDir = 
   if (typeof artifact.licenseStatus !== "string" || artifact.licenseStatus.trim() !== "verified") {
     throw new Error("artifact licenseStatus must be a non-empty verified string");
   }
-  const registryIndex = validateRegistry(registry);
+  const registryIndex = validateRegistry(registry, { rootDir });
   if (!Array.isArray(artifact.terms) || artifact.terms.length === 0) throw new Error("artifact.terms must be non-empty");
   const extractedBytes = Buffer.from(JSON.stringify(artifact.terms), "utf8");
   const { metadata, source } = validateArtifactBytes({
     artifact,
     registry,
     sourceBytes: fs.readFileSync(sourcePath),
-    extractedBytes
+    extractedBytes,
+    rootDir
   });
+  validateAllocationOrders(artifact.terms);
   const seen = new Set();
   const terms = artifact.terms.map((term, index) => {
     const normalizedTerm = normalizeTerm(term.term);
@@ -106,7 +108,15 @@ export function buildImportedPayload(validated, { maxId }) {
   };
 }
 
-function maxExistingId(rootDir) {
+export function validateAllocationOrders(terms) {
+  const allocationOrders = new Set();
+  for (const [index, term] of terms.entries()) {
+    if (allocationOrders.has(term.allocationOrder)) throw new Error(`duplicate allocationOrder ${term.allocationOrder} at terms[${index}]`);
+    allocationOrders.add(term.allocationOrder);
+  }
+}
+
+export function maxExistingId(rootDir) {
   return loadExistingTerms(rootDir).terms.reduce((max, term) => Math.max(max, term.id ?? 0), 0);
 }
 

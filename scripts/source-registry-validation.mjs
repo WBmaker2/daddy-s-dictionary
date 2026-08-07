@@ -13,7 +13,7 @@ function requireString(value, label) {
   if (typeof value !== "string" || value.trim() === "") throw new Error(`${label} is required`);
 }
 
-export function validateRegistry(registry) {
+export function validateRegistry(registry, { rootDir = process.cwd() } = {}) {
   if (!registry || registry.schemaVersion !== 1 || !Array.isArray(registry.sources)) {
     throw new Error("source registry must have schemaVersion 1 and sources[]");
   }
@@ -39,6 +39,12 @@ export function validateRegistry(registry) {
       throw new Error(`${id}.permissionEvidence.type is unsupported`);
     }
     requireString(source.permissionEvidence.ref, `${id}.permissionEvidence.ref`);
+    if (source.permissionEvidence.type === "repository-record") {
+      const evidencePath = path.isAbsolute(source.permissionEvidence.ref)
+        ? source.permissionEvidence.ref
+        : path.resolve(rootDir, source.permissionEvidence.ref);
+      if (!fs.existsSync(evidencePath)) throw new Error(`${id} repository permission evidence is missing: ${source.permissionEvidence.ref}`);
+    }
     if (!Array.isArray(source.approvedFor) || source.approvedFor.length === 0) throw new Error(`${id}.approvedFor is required`);
   }
   const artifacts = registry.artifacts ?? registry.sources.flatMap((source) => source.artifacts ?? []);
@@ -59,8 +65,8 @@ export function validateRegistry(registry) {
   return { sourceIds, artifactIds, artifacts, sourceById: new Map(registry.sources.map((source) => [source.registryId ?? source.id, source])) };
 }
 
-export function validateArtifactBytes({ artifact, registry, sourceBytes, extractedBytes }) {
-  const index = validateRegistry(registry);
+export function validateArtifactBytes({ artifact, registry, sourceBytes, extractedBytes, rootDir = process.cwd() }) {
+  const index = validateRegistry(registry, { rootDir });
   const metadata = index.artifacts.find((item) => item.artifactId === artifact.artifactId);
   if (!metadata) throw new Error(`unknown artifact ${artifact.artifactId}`);
   if (metadata.scopeId !== artifact.scopeId || metadata.registryId !== artifact.registryId) throw new Error("artifact metadata does not match registry");

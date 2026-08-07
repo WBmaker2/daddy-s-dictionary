@@ -22,8 +22,8 @@ test("manifest generator recomputes artifact and term counts from arrays", () =>
     scopes: [{
       scopeId: "scope-a",
       artifacts: [{ artifactId: "artifact-a", status: "expected" }],
-      termInventory: [{ scopeId: "scope-a", normalizedTerm: "lantern", artifactId: "artifact-a", status: "covered" }],
-      coverage: [{ scopeId: "scope-a", artifactId: "artifact-a", normalizedTerm: "lantern", status: "verified" }]
+      termInventory: [{ scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "covered" }],
+      coverage: [{ scopeId: "scope-a", term: "Lantern", artifactId: "artifact-a", normalizedTerm: "lantern", status: "verified" }]
     }]
   };
   const manifest = buildManifest(input);
@@ -49,8 +49,8 @@ test("validator detects duplicate inventory, stale hash, and false 100%", () => 
       scopeId: "scope-a",
       artifacts: [{ artifactId: "artifact-a", status: "expected", artifactSha256: "bad" }],
       termInventory: [
-        { scopeId: "scope-a", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" },
-        { scopeId: "scope-a", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" }
+        { scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" },
+        { scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" }
       ],
       coverage: [],
       expectedArtifacts: 1,
@@ -102,4 +102,12 @@ test("validator rejects normalized terms that disagree with supplied terms", () 
   scope.termInventory[0].normalizedTerm = "wrong";
   const report = validateManifest({ schemaVersion: 1, scopes: [scope] });
   assert(report.errors.some((error) => /normalizedTerm does not match term/i.test(error)));
+});
+
+test("validator rejects normalized-only and missing-term records", () => {
+  const scope = validScope();
+  scope.termInventory = [{ normalizedTerm: "fabricated", artifactId: "artifact-a", status: "expected" }];
+  scope.coverage = [{ artifactId: "artifact-a", normalizedTerm: "fabricated", status: "verified" }];
+  const report = validateManifest({ schemaVersion: 1, scopes: [scope] });
+  assert(report.errors.filter((error) => /term is required/i.test(error)).length >= 2);
 });
