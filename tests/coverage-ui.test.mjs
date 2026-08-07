@@ -41,6 +41,36 @@ test("coverage summary uses stable Korean labels and honest unavailable values",
   assert.equal(createCoverageSummary({}).textbookValue, "확인 불가");
 });
 
+test("coverage summary ignores pending, registered, and unavailable scopes", () => {
+  const metadata = {
+    coverageStatus: "ready",
+    coverageMetadata: {
+      scopes: [
+        { status: "pending", coveredTermCount: 90 },
+        { status: "registered", coveredTermCount: 80 },
+        { status: "unavailable", coveredTermCount: 70 }
+      ]
+    }
+  };
+
+  assert.equal(createCoverageSummary(metadata).coverageValue, "확인 불가");
+});
+
+test("coverage summary aggregates verified scopes only", () => {
+  const summary = createCoverageSummary({
+    coverageStatus: "ready",
+    coverageMetadata: {
+      scopes: [
+        { status: "verified", coveredTermCount: 4 },
+        { status: "pending", coveredTermCount: 100 },
+        { status: "registered", coveredTermCount: 200 }
+      ]
+    }
+  });
+
+  assert.equal(summary.coverageValue, "4개 용어");
+});
+
 test("manifest failure remains searchable while textbook status is understandable", async () => {
   const files = {
     base: { path: "./words.json" },

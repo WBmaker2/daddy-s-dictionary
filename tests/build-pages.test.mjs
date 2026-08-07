@@ -310,6 +310,31 @@ test("build-pages pins every built shell reference to one generated release vers
   assert.deepEqual([...pinnedVersions], [version]);
 });
 
+test("actual build copies and versions Task 6 coverage assets", () => {
+  execFileSync("node", ["scripts/build-pages.mjs"], { cwd: ROOT, encoding: "utf8" });
+
+  const version = generateCacheVersion(ROOT);
+  const outputRoot = path.join(ROOT, "dist-pages");
+  const builtIndex = fs.readFileSync(path.join(outputRoot, "index.html"), "utf8");
+  const builtApp = fs.readFileSync(path.join(outputRoot, "app.js"), "utf8");
+  const builtSw = fs.readFileSync(path.join(outputRoot, "sw.js"), "utf8");
+
+  assert.equal(fs.existsSync(path.join(outputRoot, "styles/coverage.css")), true);
+  assert.equal(fs.existsSync(path.join(outputRoot, "data/textbook-words.json")), true);
+  assert.equal(fs.existsSync(path.join(outputRoot, "data/coverage-manifest.json")), true);
+  assert.match(builtIndex, new RegExp(escapeRegExp(`./styles/coverage.css?v=${version}`)));
+  assert.match(builtApp, new RegExp(escapeRegExp(`./data/textbook-words.json?v=${version}`)));
+  assert.match(builtApp, new RegExp(escapeRegExp(`./data/coverage-manifest.json?v=${version}`)));
+  assert.match(builtSw, new RegExp(escapeRegExp(`const ASSET_VERSION = "${version}";`)));
+  for (const assetPath of [
+    "./styles/coverage.css",
+    "./data/textbook-words.json",
+    "./data/coverage-manifest.json"
+  ]) {
+    assert.match(builtSw, new RegExp(escapeRegExp(assetPath)));
+  }
+});
+
 test("cache version changes when a precached static asset changes", () => {
   const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "cache-version-"));
   createFixtureProject(tempRoot);
