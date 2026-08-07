@@ -58,6 +58,40 @@ test("keeps the search-first dictionary flow accessible", async ({ page }) => {
   await expect(searchInput).toHaveCSS("outline-style", "solid");
 });
 
+test("shows canonical cards and one alias match note", async ({ page }) => {
+  await waitForDictionary(page);
+  const searchInput = page.getByLabel("검색어");
+
+  await searchInput.fill("is");
+  await expect(page.locator(".word-title").first()).toHaveText("be");
+  await expect(page.locator(".match-note").first()).toContainText("검색한 형태: is · 대표형: be");
+
+  await searchInput.fill("teacher");
+  await expect(page.locator(".word-title").first()).toHaveText("teach");
+  await expect(page.locator(".match-note").first()).toHaveText("검색한 형태: teacher · 대표형: teach");
+
+  await searchInput.fill("student");
+  await expect(page.locator(".word-title").first()).toHaveText("study");
+  await expect(page.locator(".match-note").first()).toContainText("대표형: study");
+});
+
+test("supports one textbook filter and honest coverage status", async ({ page }) => {
+  await waitForDictionary(page);
+  await expect(page.locator("#stat-textbook")).toBeVisible();
+  await expect(page.locator("#coverage-manifest")).toBeVisible();
+  await page.getByLabel("카테고리").selectOption("textbook");
+  await expect(page.locator("#status-text")).toContainText("교과서 확인 어휘");
+  await expect(page.locator("#coverage-textbook")).toHaveText("확인 불가");
+});
+
+test("keeps canonical search when the coverage manifest is unavailable", async ({ page }) => {
+  await page.route(/\/data\/coverage-manifest\.json(?:\?.*)?$/, (route) => route.abort());
+  await page.goto("/");
+  await expect(page.locator(".result-card")).toHaveCount(6);
+  await expect(page.locator("#coverage-manifest")).toHaveText("확인 불가");
+  await expect(page.locator(".load-failure")).toHaveCount(0);
+});
+
 test("exposes the update history through an accessible native details control", async ({ page }) => {
   await waitForDictionary(page);
 

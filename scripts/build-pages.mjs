@@ -17,7 +17,7 @@ const ROOT_FILES = [
   "README.md"
 ];
 
-const DIRECTORIES = ["assets", "data", "lib"];
+const DIRECTORIES = ["assets", "data", "lib", "styles"];
 
 function toPosixPath(filePath) {
   return filePath.split(path.sep).join(path.posix.sep);
@@ -151,6 +151,7 @@ function pinReleaseAssets(outputDirectory, version) {
   const versionedPaths = new Set([
     "app.js",
     "styles.css",
+    "styles/coverage.css",
     "manifest.webmanifest",
     "assets/icon.svg",
     "assets/icon-192.png",
@@ -159,7 +160,8 @@ function pinReleaseAssets(outputDirectory, version) {
     ...versionedRuntimeModules,
     ...collectJsonDataPaths(path.join(ROOT, "data"), ROOT)
   ]);
-  const filesToRewrite = ["index.html", "styles.css", "manifest.webmanifest", ...runtimeModules];
+  const filesToRewrite = ["index.html", "styles.css", "styles/coverage.css", "manifest.webmanifest", ...runtimeModules]
+    .filter((relativePath) => fs.existsSync(path.join(outputDirectory, relativePath)));
 
   for (const relativePath of filesToRewrite) {
     const outputPath = path.join(outputDirectory, relativePath);
@@ -181,6 +183,9 @@ function main() {
   }
 
   for (const directory of DIRECTORIES) {
+    if (!fs.existsSync(path.join(ROOT, directory))) {
+      continue;
+    }
     copyDirectory(path.join(ROOT, directory), path.join(OUTPUT_DIR, directory), {
       minifyJson: directory === "data"
     });

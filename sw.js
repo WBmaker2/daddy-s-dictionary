@@ -9,6 +9,7 @@ const REQUIRED_ASSET_PATHS = [
   "./",
   "./index.html",
   "./styles.css",
+  "./styles/coverage.css",
   "./app.js",
   "./manifest.webmanifest",
   "./assets/icon.svg",
@@ -20,6 +21,7 @@ const REQUIRED_ASSET_PATHS = [
   "./lib/alias-payload-validation.js",
   "./lib/dom-contract.js",
   "./lib/dictionary-runtime-metadata.js",
+  "./lib/coverage-summary.js",
   "./lib/dictionary-logic.js",
   "./lib/load-recovery.js",
   "./lib/live-announcer.js",
@@ -30,9 +32,11 @@ const REQUIRED_ASSET_PATHS = [
   "./lib/service-worker-routing.js",
   "./lib/status-regions.js",
   "./data/words.json",
-  "./data/word-aliases.json"
+  "./data/word-aliases.json",
+  "./data/coverage-manifest.json"
 ];
 const OPTIONAL_ASSET_SOURCE_PATHS = [
+  "./data/textbook-words.json",
   "./data/supplemental-words.json",
   "./data/textbook-expressions.json",
   "./data/example-sentences.json"

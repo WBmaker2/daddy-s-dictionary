@@ -13,12 +13,14 @@ import { renderDataWarning, updateBanner } from "./lib/status-regions.js";
 import { trackOfflineReadiness } from "./lib/offline-status.js";
 import { createAppStartup } from "./lib/app-startup.js";
 import { createLiveAnnouncer } from "./lib/live-announcer.js";
+import { createCoverageSummary, UNAVAILABLE } from "./lib/coverage-summary.js";
 
 const state = {
   dictionary: null,
   words: [],
   searchResult: null,
-  aliasIndex: null
+  aliasIndex: null,
+  metadata: null
 };
 
 const CATEGORY_ORDER = [
@@ -27,7 +29,8 @@ const CATEGORY_ORDER = [
   "high",
   "elementary-expressions",
   "middle-expressions",
-  "supplemental"
+  "supplemental",
+  "textbook"
 ];
 const CATEGORY_LABELS = {
   all: "전체 단어·표현",
@@ -36,13 +39,16 @@ const CATEGORY_LABELS = {
   high: "고등학교 필수 영단어",
   "elementary-expressions": "초등 표현·숙어",
   "middle-expressions": "중학 표현·숙어",
-  supplemental: "확장 어휘·표현"
+  supplemental: "확장 어휘·표현",
+  textbook: "교과서 확인 어휘"
 };
 const DICTIONARY_FILES = {
   base: { path: "./data/words.json" },
   aliases: { path: "./data/word-aliases.json", optional: true },
   supplemental: { path: "./data/supplemental-words.json", optional: true },
   textbookExpressions: { path: "./data/textbook-expressions.json", optional: true },
+  textbookWords: { path: "./data/textbook-words.json", optional: true },
+  coverageManifest: { path: "./data/coverage-manifest.json", optional: true },
   exampleSentences: { path: "./data/example-sentences.json", optional: true }
 };
 const MOBILE_COMPACT_MEDIA = "(max-width: 540px)";
@@ -151,7 +157,7 @@ function prefersCompactResultLayout() {
 }
 
 function renderList(result, rawQuery) {
-  const { items, total, shown, hasMore } = result;
+  const { items, matchDetails, total, shown, hasMore } = result;
 
   refs.results.innerHTML = "";
   refs.resultCount.textContent = `총 ${total.toLocaleString("ko-KR")}개 중 ${shown.toLocaleString("ko-KR")}개 표시`;
@@ -168,7 +174,7 @@ function renderList(result, rawQuery) {
     return;
   }
 
-  for (const word of items) {
+  for (const [index, word] of items.entries()) {
     const compactLayout = prefersCompactResultLayout();
     const fragment = refs.template.content.cloneNode(true);
     const card = fragment.querySelector(".result-card");
@@ -197,6 +203,13 @@ function renderList(result, rawQuery) {
     forms.textContent = alternativeForms.length > 0 ? `같이 찾기: ${alternativeForms.join(", ")}` : "";
     badge.textContent = word.categoryLabel;
     badge.dataset.category = word.category;
+    const match = matchDetails[index];
+    if (match?.source === "alias" && match.matchedTerm) {
+      const matchNote = document.createElement("p");
+      matchNote.className = "match-note";
+      matchNote.textContent = `검색한 형태: ${match.matchedTerm} · 대표형: ${word.word}`;
+      card.querySelector(".card-head").after(matchNote);
+    }
     feedback.setAttribute("role", "status");
     feedback.setAttribute("aria-live", "polite");
     feedback.setAttribute("aria-atomic", "true");
@@ -269,13 +282,24 @@ function updateInfoSummary() {
       (state.dictionary.stats.high ?? 0) +
       (state.dictionary.stats["elementary-expressions"] ?? 0) +
       (state.dictionary.stats["middle-expressions"] ?? 0) +
-      (state.dictionary.stats.supplemental ?? 0);
+      (state.dictionary.stats.supplemental ?? 0) +
+      (state.dictionary.stats.textbook ?? 0);
     refs.heroTotalChip.textContent = `${total.toLocaleString("ko-KR")} 단어·표현`;
   }
 
   if (refs.infoSummaryText) {
     refs.infoSummaryText.textContent = `검색 방식 · 음성 기능 · 결과 ${state.searchResult?.shown ?? 0}개`;
   }
+
+  const summary = createCoverageSummary(state.metadata ?? {});
+  refs.stats.textbook.textContent = summary.textbookValue;
+  refs.stats.alias.textContent = summary.aliasValue;
+  const scopeCount = state.metadata?.coverageStatus === "ready"
+    ? state.metadata.coverageMetadata?.scopes?.length
+    : null;
+  refs.stats.manifest.textContent = Number.isFinite(scopeCount) ? `${scopeCount}개 범위` : UNAVAILABLE;
+  refs.coverageTextbook.textContent = summary.textbookValue;
+  refs.coverageManifest.textContent = summary.coverageValue;
 }
 
 function bindEvents() {
@@ -376,6 +400,7 @@ async function bootstrap() {
     const { dictionary, metadata, optionalErrors } = await appStartup.loadDictionary();
     state.dictionary = dictionary;
     state.words = dictionary.words;
+    state.metadata = metadata;
     state.aliasIndex = metadata.aliasIndex ?? null;
 
     for (const category of CATEGORY_ORDER) {

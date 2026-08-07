@@ -26,6 +26,13 @@ test("DOM contract exposes the dedicated data warning status region", () => {
   assert.equal(TOP_LEVEL_SELECTORS.dataWarning, "#data-warning");
 });
 
+test("DOM contract exposes textbook and coverage metadata selectors", () => {
+  assert.equal(TOP_LEVEL_SELECTORS.statTextbook, "#stat-textbook");
+  assert.equal(TOP_LEVEL_SELECTORS.coverageTextbook, "#coverage-textbook");
+  assert.equal(TOP_LEVEL_SELECTORS.coverageManifest, "#coverage-manifest");
+  assert.equal(TOP_LEVEL_SELECTORS.statAlias, "#stat-alias");
+});
+
 test("offline readiness chip announces status changes with the expected Korean labels", () => {
   const indexHtml = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 
