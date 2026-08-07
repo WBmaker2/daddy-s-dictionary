@@ -648,6 +648,10 @@ export function validateDataSet(dataSet, options = {}) {
     if (!exampleSentences) {
       errors.push("example-sentences dataset is required in strict mode");
     }
+    if (!wordAliases) errors.push("word-aliases payload is required in strict mode");
+    if (!coverageManifest) errors.push("coverage-manifest payload is required in strict mode");
+    if (!sourceRegistry) errors.push("source-registry payload is required in strict mode");
+    if (!textbookWords) errors.push("textbook-words payload is required in strict mode");
     if (!fs.existsSync(snapshotPath)) {
       errors.push(`canonical ID snapshot is required in strict mode: ${snapshotPath}`);
     } else if (!canonicalSnapshot && fs.existsSync(snapshotPath)) {
@@ -760,7 +764,7 @@ export function validateDataSet(dataSet, options = {}) {
   let aliasValidation = null;
   let coverageValidation = null;
   const hasReleasePayloads = wordAliases && coverageManifest && sourceRegistry && textbookWords;
-  if (hasReleasePayloads || (mode === "strict" && dataSet?.rootDir)) {
+  if (hasReleasePayloads || mode === "strict") {
     const allCanonicalWords = mergedWords;
     aliasValidation = validateWordFamilyData({
       words: allCanonicalWords,

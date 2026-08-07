@@ -132,6 +132,22 @@ test("strict direct validation enforces canonical IDs without a rootDir", () => 
   assert(result.errors.some((error) => /canonical ID snapshot does not match/i.test(error)));
 });
 
+test("strict direct validation requires release payloads without a rootDir", () => {
+  const result = validateDataSet({
+    mode: "strict",
+    base: createDictionary([], { total: 0, elementary: 0, middle: 0, high: 0, dictUnmatched: 0, missingGlosses: 0 }),
+    supplemental: createDictionary([], { total: 0, supplemental: 0 }),
+    textbookExpressions: createDictionary([], { total: 0, "elementary-expressions": 0, "middle-expressions": 0 }),
+    exampleSentences: createExamplePayload([], { total: 0 }),
+    canonicalSnapshot: { records: [] }
+  });
+  assert.equal(result.ok, false);
+  assert(result.errors.some((error) => /word-aliases.*required in strict mode/i.test(error)));
+  assert(result.errors.some((error) => /coverage-manifest.*required in strict mode/i.test(error)));
+  assert(result.errors.some((error) => /source-registry.*required in strict mode/i.test(error)));
+  assert(result.errors.some((error) => /textbook-words.*required in strict mode/i.test(error)));
+});
+
 test("validateDataSet reports merged word shape, id integrity, and example join issues", () => {
   const result = validateDataSet({
     mode: "strict",
@@ -332,6 +348,19 @@ test("validateDataSet applies default strict example coverage thresholds", () =>
         "elementary-expressions": 1
       }
     ),
+    wordAliases: {
+      schemaVersion: 1,
+      policyVersion: "kice-2022-word-family-v1",
+      sources: [],
+      stats: { total: 0, inflection: 0, derivation: 0, "explicit-form": 0, "related-form": 0 },
+      aliases: []
+    },
+    coverageManifest: {
+      schemaVersion: 1,
+      scopes: [{ scopeId: "unavailable", status: "unavailable", artifacts: [], termInventory: [], coverage: [], expectedArtifacts: 0, coveredArtifacts: 0, coverageRatio: 0, expectedTermCount: 0, coveredTermCount: 0, termCoverageRatio: 0 }]
+    },
+    sourceRegistry: { schemaVersion: 1, sources: [] },
+    textbookWords: { schemaVersion: 1, stats: { total: 0, textbook: 0 }, words: [] },
     canonicalSnapshot: {
       records: [
         ...baseWords,
