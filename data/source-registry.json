@@ -4,11 +4,17 @@
     {
       "id": "curriculum-2022-basic",
       "registryId": "curriculum-2022-basic",
+      "title": "2022 개정 영어과 교육과정 기본 어휘",
       "name": "2022 개정 영어과 교육과정 기본 어휘",
+      "publisher": "대한민국 교육부",
+      "owner": "대한민국 교육부",
       "sourceClass": "official-curriculum",
       "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "retrievalMethod": "public-web-page",
+      "retrievedAt": "2026-08-07T00:00:00.000Z",
       "licenseStatus": "verified",
       "approvedFor": ["word"],
+      "artifacts": [],
       "permissionEvidence": {
         "type": "public-url",
         "ref": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0"
@@ -17,11 +23,17 @@
     {
       "id": "krdict-reader",
       "registryId": "krdict-reader",
+      "title": "표준국어대사전 기반 영어 학습 사전 확인 자료",
       "name": "표준국어대사전 기반 영어 학습 사전 확인 자료",
+      "publisher": "국립국어원",
+      "owner": "국립국어원",
       "sourceClass": "dictionary",
       "url": "https://krdict.korean.go.kr/",
+      "retrievalMethod": "public-web-page",
+      "retrievedAt": "2026-08-07T00:00:00.000Z",
       "licenseStatus": "verified",
       "approvedFor": ["word", "meaning", "pronunciation", "example"],
+      "artifacts": [],
       "permissionEvidence": {
         "type": "public-url",
         "ref": "https://krdict.korean.go.kr/"

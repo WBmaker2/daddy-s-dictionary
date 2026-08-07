@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "fixture-textbook-artifact-1",
+  "scopeId": "fixture-elementary-2022",
+  "registryId": "fixture-public-source",
+  "artifactType": "synthetic-term-list",
+  "retrievedAt": "2026-08-07T00:00:00.000Z",
+  "terms": [
+    {
+      "term": "lantern",
+      "gloss": "랜턴",
+      "partOfSpeech": "noun",
+      "pronunciationIpa": "ˈlæntərn",
+      "allocationOrder": 1,
+      "schoolLevels": ["elementary"],
+      "gradeRefs": ["4"],
+      "contentSourceRefs": {
+        "meaning": ["fixture-public-source"],
+        "pronunciation": ["fixture-public-source"],
+        "example": ["fixture-public-source"]
+      }
+    },
+    {
+      "term": "meadow",
+      "gloss": "초원",
+      "partOfSpeech": "noun",
+      "pronunciationIpa": "ˈmedoʊ",
+      "allocationOrder": 2,
+      "schoolLevels": ["elementary"],
+      "gradeRefs": ["4"],
+      "contentSourceRefs": {
+        "meaning": ["fixture-public-source"],
+        "pronunciation": ["fixture-public-source"],
+        "example": ["fixture-public-source"]
+      }
+    }
+  ]
+}

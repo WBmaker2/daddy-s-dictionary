@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-07T00:00:00.000Z",
+  "sources": [],
+  "scopes": [
+    {
+      "scopeId": "textbook-coverage-unavailable",
+      "status": "unavailable",
+      "note": "승인된 공개 교과서 artifact가 아직 등록되지 않았습니다.",
+      "artifacts": [],
+      "termInventory": [],
+      "coverage": [],
+      "expectedArtifacts": 0,
+      "coveredArtifacts": 0,
+      "coverageRatio": 0,
+      "expectedTermCount": 0,
+      "coveredTermCount": 0,
+      "termCoverageRatio": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "artifactId": "fixture-unverified-artifact-1",
+  "scopeId": "fixture-unverified-scope",
+  "registryId": "fixture-unverified-source",
+  "artifactType": "synthetic-term-list",
+  "licenseStatus": "unknown",
+  "retrievedAt": "2026-08-07T00:00:00.000Z",
+  "terms": [
+    {
+      "term": "secret",
+      "gloss": "비밀",
+      "partOfSpeech": "noun",
+      "allocationOrder": 1,
+      "contentSourceRefs": {
+        "meaning": ["fixture-unverified-source"],
+        "pronunciation": ["fixture-unverified-source"],
+        "example": ["fixture-unverified-source"]
+      }
+    }
+  ]
+}

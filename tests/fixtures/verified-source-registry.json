@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "fixture-public-source",
+      "registryId": "fixture-public-source",
+      "title": "Synthetic public vocabulary fixture",
+      "name": "Synthetic public vocabulary fixture",
+      "publisher": "Repository test fixture",
+      "owner": "Repository test fixture",
+      "url": "https://example.invalid/fixtures/verified-textbook-artifact.json",
+      "retrievalMethod": "checked-in-fixture",
+      "retrievedAt": "2026-08-07T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "permissionEvidence": {
+        "type": "public-url",
+        "ref": "https://example.invalid/fixtures/verified-textbook-artifact.json"
+      },
+      "approvedFor": ["word", "meaning", "pronunciation", "example"]
+    }
+  ],
+  "artifacts": [
+    {
+      "artifactId": "fixture-textbook-artifact-1",
+      "scopeId": "fixture-elementary-2022",
+      "registryId": "fixture-public-source",
+      "artifactType": "synthetic-term-list",
+      "artifactSha256": "b4e76821421708889ba5c3f723bf5c5ff2273e8e665ca7380832886f00d05c0a",
+      "extractedInputSha256": "a42746726beac51ea5d0cfca0212a05f9ce3e93599f9b59ca296c7b11bb688b1",
+      "parserVersion": "textbook-import-v1",
+      "retrievedAt": "2026-08-07T00:00:00.000Z",
+      "sourceLink": "https://example.invalid/fixtures/verified-textbook-artifact.json"
+    }
+  ]
+}
