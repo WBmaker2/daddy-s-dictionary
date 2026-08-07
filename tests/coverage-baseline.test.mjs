@@ -40,6 +40,18 @@ test("keeps canonical IDs positive, unique, and append-ordered", () => {
   assert.deepEqual([...ids].sort((left, right) => left - right), ids);
 });
 
+test("preserves the repository snapshot of canonical term IDs", () => {
+  const currentCanonical = readEntries("data/words.json");
+  const expectedCanonicalIds = JSON.parse(
+    fs.readFileSync(path.join(ROOT, "tests/fixtures/canonical-id-baseline.json"), "utf8")
+  );
+  const currentCanonicalIds = Object.fromEntries(
+    currentCanonical.map((entry) => [entry.word, entry.id])
+  );
+
+  assert.deepEqual(currentCanonicalIds, expectedCanonicalIds);
+});
+
 test("has no normalized canonical duplicates across baseline files", () => {
   const entries = [
     ...readEntries("data/words.json"),
