@@ -127,5 +127,8 @@ export function buildMergedWords({ base, supplemental, textbookExpressions, exam
   ];
   if (!exampleSentences || !Array.isArray(exampleSentences.items)) return words;
   const examples = new Map(exampleSentences.items.map((item) => [item?.id, item?.exampleSentence]));
-  return words.map((word) => ({ ...word, exampleSentence: examples.get(word.id) ?? "" }));
+  return words.map((word) => {
+    if (!word || typeof word !== "object" || Array.isArray(word)) return word;
+    return { ...word, exampleSentence: examples.get(word.id) ?? "" };
+  });
 }

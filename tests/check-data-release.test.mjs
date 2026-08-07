@@ -20,6 +20,20 @@ test("strict validation reports null canonical entries without throwing", () => 
   });
 });
 
+test("strict validation preserves null entries when joining example sentences", () => {
+  assert.doesNotThrow(() => {
+    const result = validateDataSet({
+      mode: "strict",
+      base: createDictionary([null], { total: 1, elementary: 1, middle: 0, high: 0, dictUnmatched: 0, missingGlosses: 0 }),
+      supplemental: null,
+      textbookExpressions: null,
+      exampleSentences: createExamplePayload([], { total: 0 })
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => /base: entry #1 must be an object/i.test(error)));
+  });
+});
+
 test("strict mode requires committed supporting datasets to exist", () => {
   const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "check-data-strict-"));
   writeJson(path.join(tempRoot, "data", "words.json"), createDictionary([createWord({ id: 1 })], { total: 3000, elementary: 800, middle: 1200, high: 1000 }));
