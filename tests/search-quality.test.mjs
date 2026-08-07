@@ -123,6 +123,15 @@ test("searchWords returns one canonical item and alias match details", () => {
   });
 });
 
+test("verified aliases take precedence when the same term is also a dictionary form", () => {
+  const aliasIndex = buildAliasIndex(aliasPayload, { words: committedWords });
+  const result = searchWords({ words: committedWords, aliasIndex, rawQuery: "student", category: "all" });
+
+  assert.equal(result.items[0].word, "study");
+  assert.equal(result.matchDetails[0].source, "alias");
+  assert.equal(result.matchDetails[0].matchedTerm, "student");
+});
+
 test("searchWords matches alias prefixes and contains without losing relation metadata", () => {
   const aliasIndex = buildAliasIndex(aliasPayload, { words: committedWords });
   for (const [query, source] of [["talle", "prefix"], ["ook", "contains"]]) {
