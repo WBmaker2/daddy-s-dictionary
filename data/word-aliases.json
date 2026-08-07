@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "kice-2022-word-family-v1",
+  "sources": [
+    {
+      "id": "curriculum-2022-basic",
+      "name": "2022 개정 영어과 교육과정 기본 어휘",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0"
+    },
+    {
+      "id": "krdict-reader",
+      "name": "표준국어대사전 기반 영어 학습 사전 확인 자료",
+      "url": "https://krdict.korean.go.kr/"
+    }
+  ],
+  "stats": {
+    "total": 20,
+    "inflection": 18,
+    "derivation": 2,
+    "explicit-form": 0,
+    "related-form": 0
+  },
+  "aliases": [
+    {
+      "alias": "am",
+      "normalizedAlias": "am",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "are",
+      "normalizedAlias": "are",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "been",
+      "normalizedAlias": "been",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "being",
+      "normalizedAlias": "being",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "books",
+      "normalizedAlias": "books",
+      "canonicalId": 314,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "senseRef": "curriculum-2022-basic:book:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "feet",
+      "normalizedAlias": "feet",
+      "canonicalId": 1116,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "senseRef": "curriculum-2022-basic:foot:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "had",
+      "normalizedAlias": "had",
+      "canonicalId": 1291,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:have:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "has",
+      "normalizedAlias": "has",
+      "canonicalId": 1291,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:have:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "having",
+      "normalizedAlias": "having",
+      "canonicalId": 1291,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:have:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "is",
+      "normalizedAlias": "is",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "student",
+      "normalizedAlias": "student",
+      "canonicalId": 2570,
+      "relation": "derivation",
+      "verificationClass": "dictionary-verified",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "senseRef": "krdict-reader:study:student",
+      "sourceRefs": [
+        "krdict-reader"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "taller",
+      "normalizedAlias": "taller",
+      "canonicalId": 2642,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "senseRef": "curriculum-2022-basic:tall:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "tallest",
+      "normalizedAlias": "tallest",
+      "canonicalId": 2642,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "adjective"
+      ],
+      "senseRef": "curriculum-2022-basic:tall:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "teacher",
+      "normalizedAlias": "teacher",
+      "canonicalId": 2652,
+      "relation": "derivation",
+      "verificationClass": "dictionary-verified",
+      "partOfSpeech": [
+        "noun"
+      ],
+      "senseRef": "krdict-reader:teach:teacher",
+      "sourceRefs": [
+        "krdict-reader"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "was",
+      "normalizedAlias": "was",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "were",
+      "normalizedAlias": "were",
+      "canonicalId": 239,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:be:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "writes",
+      "normalizedAlias": "writes",
+      "canonicalId": 2986,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:write:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "writing",
+      "normalizedAlias": "writing",
+      "canonicalId": 2986,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:write:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "written",
+      "normalizedAlias": "written",
+      "canonicalId": 2986,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:write:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    },
+    {
+      "alias": "wrote",
+      "normalizedAlias": "wrote",
+      "canonicalId": 2986,
+      "relation": "inflection",
+      "verificationClass": "official",
+      "partOfSpeech": [
+        "verb"
+      ],
+      "senseRef": "curriculum-2022-basic:write:inflection",
+      "sourceRefs": [
+        "curriculum-2022-basic"
+      ],
+      "verified": true
+    }
+  ]
+}

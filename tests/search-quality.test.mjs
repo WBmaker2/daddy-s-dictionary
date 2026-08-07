@@ -10,6 +10,7 @@ import {
   mergeExampleSentences,
   searchWords
 } from "../lib/dictionary-logic.js";
+import { rankWordMatches } from "../scripts/word-family-rules.mjs";
 
 const TEST_DIR = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(TEST_DIR, "..");
@@ -33,6 +34,7 @@ function loadCommittedWords() {
 }
 
 const committedWords = loadCommittedWords();
+const aliasPayload = loadPayload("data/word-aliases.json");
 
 function search(query) {
   return filterWords({
@@ -143,4 +145,24 @@ test("searchWords ranks exact alternate English forms above prefix-only matches"
 
     assert.equal(result.items[0]?.word, expectedWord, query);
   }
+});
+
+test("pure alias ranking keeps one canonical result and exposes match metadata", () => {
+  const search = (query) => rankWordMatches({ words: committedWords, aliases: aliasPayload.aliases, query });
+
+  assert.equal(search("be")[0].word.word, "be");
+  assert.equal(search("data")[0].word.word, "datum");
+  assert.equal(search("teacher")[0].word.word, "teach");
+  assert.equal(search("유산")[0].word.word, "asset");
+  assert.equal(search("teacher").filter((item) => item.word.word === "teach").length, 1);
+  assert.deepEqual(search("teacher")[0].match, {
+    matchedTerm: "teacher",
+    source: "alias",
+    score: 500,
+    relation: "derivation",
+    verificationClass: "dictionary-verified"
+  });
+  assert.equal(search("teac")[0].match.source, "prefix");
+  assert.equal(search("ook")[0].match.source, "contains");
+  assert(search("book").some((item) => item.word.word === "book"));
 });

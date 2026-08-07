@@ -8,6 +8,7 @@
     "generate:data": "node scripts/generate-data.mjs",
     "generate:data:textbook-expressions": "node scripts/generate-textbook-expressions.mjs",
     "generate:data:example-sentences": "node scripts/generate-example-sentences.mjs",
+    "generate:data:aliases": "node scripts/generate-word-aliases.mjs",
     "analyze:data": "node scripts/analyze-word-coverage.mjs",
     "import:data:supplemental": "python3 scripts/import-wordbook-xls.py",
     "check:data": "node scripts/check-data.mjs",
