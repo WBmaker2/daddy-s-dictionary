@@ -4,7 +4,6 @@ import vm from "node:vm";
 
 export const DATA_PAYLOAD_BUDGET_BYTES = 6 * 1024 * 1024;
 export const PRECACHE_DATA_BUDGET_BYTES = 8 * 1024 * 1024;
-const OPTIONAL_ASSETS = new Set(["data/textbook-words.json"]);
 
 function listFiles(directory) {
   if (!fs.existsSync(directory) || !fs.statSync(directory).isDirectory()) {
@@ -95,7 +94,7 @@ function measurePrecacheAssets({ outputDirectory, precache }) {
   for (const assetPath of uniqueAssets) {
     const filePath = path.join(outputDirectory, assetPath);
     if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
-      if (optionalAssets.has(assetPath) && OPTIONAL_ASSETS.has(assetPath)) {
+      if (optionalAssets.has(assetPath)) {
         optionalMissing.push(assetPath);
       } else {
         missing.push(assetPath);
