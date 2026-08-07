@@ -44,10 +44,16 @@ test("built precache assets are copied and pinned to one release version", () =>
   const version = generateCacheVersion(ROOT);
   const { required, optional } = readPrecacheAssetRequests({ outputDirectory });
 
-  for (const asset of [...required, ...optional]) {
+  for (const asset of required) {
     const relativePath = assetWithoutQuery(asset).replace(/^\.\//, "");
     assert.equal(fs.existsSync(path.join(outputDirectory, relativePath)), true, relativePath);
     assert.equal(asset.endsWith(`?v=${version}`), true, `${asset} must use ${version}`);
+  }
+  for (const asset of optional) {
+    const relativePath = assetWithoutQuery(asset).replace(/^\.\//, "");
+    if (fs.existsSync(path.join(outputDirectory, relativePath))) {
+      assert.equal(asset.endsWith(`?v=${version}`), true, `${asset} must use ${version}`);
+    }
   }
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/textbook-words.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "styles/coverage.css")), true);

@@ -12,7 +12,7 @@ test("dictionary search renders within the 200ms budget", async ({ page }) => {
     const starts = performance.getEntriesByName("dictionary-search-start", "mark");
     const rendered = performance.getEntriesByName("dictionary-results-rendered", "mark");
     const start = starts.at(-1);
-    const end = rendered.at(-1);
+    const end = rendered.find((entry) => entry.startTime >= (start?.startTime ?? Infinity));
     if (!start || !end) {
       throw new Error("Search performance marks are missing");
     }

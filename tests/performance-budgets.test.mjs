@@ -12,14 +12,21 @@ import {
 function writeFixture(root, {
   oversized = false,
   oversizedPrecache = false,
+  exactPayloadBudget = false,
+  exactPrecacheBudget = false,
   missingWords = false,
   missingRequiredAsset = false,
-  includeOptionalAssets = false
+  includeOptionalAssets = false,
+  duplicateRequiredOptional = false,
+  unsafeAsset = false,
+  symlinkAsset = false
 } = {}) {
   const output = path.join(root, "dist-pages");
   fs.mkdirSync(path.join(output, "data"), { recursive: true });
-  fs.writeFileSync(path.join(output, "sw.js"), `const REQUIRED_ASSET_PATHS = ["./data/words.json?v=test", "./data/word-aliases.json?v=test", "./app.js?v=test"];\nconst OPTIONAL_ASSET_SOURCE_PATHS = ["./data/textbook-words.json?v=test", "./data/supplemental-words.json?v=test", "./data/textbook-expressions.json?v=test", "./data/example-sentences.json?v=test"];`);
-  if (!missingWords) fs.writeFileSync(path.join(output, "data/words.json"), oversized ? "x".repeat(6 * 1024 * 1024 + 1) : "{}");
+  const requiredWords = unsafeAsset ? "../outside.json?v=test" : "./data/words.json?v=test";
+  const optionalWords = duplicateRequiredOptional ? "./data/words.json?v=test" : "./data/textbook-words.json?v=test";
+  fs.writeFileSync(path.join(output, "sw.js"), `const REQUIRED_ASSET_PATHS = ["${requiredWords}", "./data/word-aliases.json?v=test", "./app.js?v=test"];\nconst OPTIONAL_ASSET_SOURCE_PATHS = ["${optionalWords}", "./data/supplemental-words.json?v=test", "./data/textbook-expressions.json?v=test", "./data/example-sentences.json?v=test"];`);
+  if (!missingWords) fs.writeFileSync(path.join(output, "data/words.json"), oversized ? "x".repeat(6 * 1024 * 1024 + 1) : exactPayloadBudget ? "x".repeat(6 * 1024 * 1024 - 4) : "{}");
   fs.writeFileSync(path.join(output, "data/word-aliases.json"), "{}");
   if (includeOptionalAssets) {
     for (const asset of ["textbook-words.json", "supplemental-words.json", "textbook-expressions.json", "example-sentences.json"]) {
@@ -27,7 +34,11 @@ function writeFixture(root, {
     }
   }
   if (!missingRequiredAsset) {
-    fs.writeFileSync(path.join(output, "app.js"), oversizedPrecache ? "x".repeat(8 * 1024 * 1024 + 1) : "{}");
+    fs.writeFileSync(path.join(output, "app.js"), oversizedPrecache ? "x".repeat(8 * 1024 * 1024 + 1) : exactPrecacheBudget ? "x".repeat(8 * 1024 * 1024 - 6) : "{}");
+  }
+  if (symlinkAsset) {
+    fs.rmSync(path.join(output, "app.js"));
+    fs.symlinkSync(path.join(output, "data/words.json"), path.join(output, "app.js"));
   }
 }
 
@@ -88,4 +99,30 @@ test("performance budget checker fails on missing required non-data assets", () 
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "performance-budget-"));
   writeFixture(root, { missingRequiredAsset: true });
   assert.throws(() => checkPerformanceBudgets({ rootDirectory: root }), /Missing required precache assets/);
+});
+
+test("performance budget checker allows exact payload and precache limits", () => {
+  const payloadRoot = fs.mkdtempSync(path.join(os.tmpdir(), "performance-budget-"));
+  writeFixture(payloadRoot, { exactPayloadBudget: true });
+  assert.doesNotThrow(() => checkPerformanceBudgets({ rootDirectory: payloadRoot }));
+
+  const precacheRoot = fs.mkdtempSync(path.join(os.tmpdir(), "performance-budget-"));
+  writeFixture(precacheRoot, { exactPrecacheBudget: true });
+  assert.doesNotThrow(() => checkPerformanceBudgets({ rootDirectory: precacheRoot }));
+});
+
+test("performance budget checker rejects required and optional declaration collisions", () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "performance-budget-"));
+  writeFixture(root, { duplicateRequiredOptional: true });
+  assert.throws(() => measurePerformanceBudgets({ rootDirectory: root }), /required and optional/);
+});
+
+test("performance budget checker rejects unsafe and symbolic-link precache assets", () => {
+  const unsafeRoot = fs.mkdtempSync(path.join(os.tmpdir(), "performance-budget-"));
+  writeFixture(unsafeRoot, { unsafeAsset: true });
+  assert.throws(() => measurePerformanceBudgets({ rootDirectory: unsafeRoot }), /relative \.\/ path/);
+
+  const symlinkRoot = fs.mkdtempSync(path.join(os.tmpdir(), "performance-budget-"));
+  writeFixture(symlinkRoot, { symlinkAsset: true });
+  assert.throws(() => measurePerformanceBudgets({ rootDirectory: symlinkRoot }), /symbolic link/);
 });

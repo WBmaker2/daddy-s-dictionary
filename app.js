@@ -65,6 +65,7 @@ const searchViewState = createSearchViewState({ initialLimit: 6, pageSize: 12 })
 const refs = createDomRefs();
 let eventsBound = false;
 let isRetrying = false;
+let searchRenderSequence = 0;
 const announceSearchStatus = createLiveAnnouncer({
   onAnnounce: (message) => {
     refs.searchAnnouncer.textContent = message;
@@ -249,6 +250,9 @@ function renderList(result, rawQuery) {
 
 function render() {
   const rawQuery = refs.input.value.trim();
+  const renderSequence = ++searchRenderSequence;
+  performance.clearMarks("dictionary-search-start");
+  performance.clearMarks("dictionary-results-rendered");
   performance.mark("dictionary-search-start");
   state.searchResult = searchWords({
     words: state.words,
@@ -259,7 +263,11 @@ function render() {
     limit: searchViewState.limit
   });
   renderList(state.searchResult, rawQuery);
-  requestAnimationFrame(() => performance.mark("dictionary-results-rendered"));
+  requestAnimationFrame(() => {
+    if (renderSequence === searchRenderSequence) {
+      performance.mark("dictionary-results-rendered");
+    }
+  });
   updateInfoSummary();
 
   if (!rawQuery) {

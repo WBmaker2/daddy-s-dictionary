@@ -65,9 +65,17 @@ export function readPrecacheAssetRequests({ outputDirectory }) {
 }
 
 function assetPathname(asset) {
+  if (typeof asset !== "string" || !asset.startsWith("./")) {
+    throw new Error(`Precache asset must be a relative ./ path: ${String(asset)}`);
+  }
+
   const pathname = new URL(asset, "https://performance-budget.invalid/").pathname;
   const relativePath = pathname.replace(/^\//, "");
-  return relativePath || "index.html";
+  const normalizedPath = path.posix.normalize(relativePath || "index.html");
+  if (normalizedPath === ".." || normalizedPath.startsWith("../")) {
+    throw new Error(`Precache asset escapes output directory: ${asset}`);
+  }
+  return normalizedPath;
 }
 
 function measureDataFiles({ outputDirectory, dataDirectory }) {
@@ -84,17 +92,39 @@ function measureDataFiles({ outputDirectory, dataDirectory }) {
 }
 
 function measurePrecacheAssets({ outputDirectory, precache }) {
-  const assets = [...precache.required, ...precache.optional].map(assetPathname);
+  const requiredAssets = precache.required.map(assetPathname);
+  const optionalAssets = precache.optional.map(assetPathname);
+  const requiredSet = new Set(requiredAssets);
+  const duplicateDeclarations = optionalAssets.filter((asset) => requiredSet.has(asset));
+  if (duplicateDeclarations.length > 0) {
+    throw new Error(`Precache asset declared as required and optional: ${duplicateDeclarations.join(", ")}`);
+  }
+
+  const assets = [...requiredAssets, ...optionalAssets];
   const uniqueAssets = [...new Set(assets)];
-  const optionalAssets = new Set(precache.optional.map(assetPathname));
+  const optionalAssetSet = new Set(optionalAssets);
   const missing = [];
   const optionalMissing = [];
   let bytes = 0;
 
   for (const assetPath of uniqueAssets) {
-    const filePath = path.join(outputDirectory, assetPath);
-    if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
-      if (optionalAssets.has(assetPath)) {
+    const filePath = path.resolve(outputDirectory, assetPath);
+    const relativePath = path.relative(path.resolve(outputDirectory), filePath);
+    if (relativePath.startsWith(`..${path.sep}`) || path.isAbsolute(relativePath)) {
+      throw new Error(`Precache asset escapes output directory: ${assetPath}`);
+    }
+
+    let entry;
+    try {
+      entry = fs.lstatSync(filePath);
+    } catch (error) {
+      if (error.code !== "ENOENT") throw error;
+    }
+    if (!entry || !entry.isFile()) {
+      if (entry?.isSymbolicLink()) {
+        throw new Error(`Precache asset must not be a symbolic link: ${assetPath}`);
+      }
+      if (optionalAssetSet.has(assetPath)) {
         optionalMissing.push(assetPath);
       } else {
         missing.push(assetPath);
