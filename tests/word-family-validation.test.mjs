@@ -86,3 +86,14 @@ test("alias payload sources must match the authoritative registry", () => {
   assert(result.errors.some((error) => /payload source curriculum-2022-basic.*sourceClass.*registry/i.test(error)));
   assert.equal(words[0].word, "teach");
 });
+
+test("unreferenced payload sources must still be registered", () => {
+  const payload = structuredClone(readJson("data/word-aliases.json"));
+  payload.sources.push({ ...payload.sources[0], id: "extra-unregistered", registryId: "extra-unregistered" });
+  const result = validateWordFamilyData({
+    words: allWords(),
+    payload,
+    registry: readJson("data/source-registry.json")
+  });
+  assert(result.errors.some((error) => /payload source extra-unregistered is missing from source registry/i.test(error)));
+});

@@ -18,9 +18,17 @@ function sortedValues(value) {
 }
 
 function comparePayloadSources(payload, registry, referencedSourceIds, errors) {
-  const payloadById = new Map((payload?.sources ?? []).map((source) => [source.id, source]));
+  const payloadSources = payload?.sources ?? [];
+  const payloadById = new Map();
+  for (const [index, source] of payloadSources.entries()) {
+    const sourceId = source?.id ?? source?.registryId;
+    if (payloadById.has(sourceId)) errors.push(`payload source ${sourceId} is duplicated`);
+    payloadById.set(sourceId, source);
+    if (!sourceId) errors.push(`payload source ${index} has no ID`);
+  }
   const registryById = new Map((registry?.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
-  for (const sourceId of referencedSourceIds) {
+  const sourceIds = new Set([...payloadById.keys(), ...referencedSourceIds]);
+  for (const sourceId of sourceIds) {
     const payloadSource = payloadById.get(sourceId);
     const registrySource = registryById.get(sourceId);
     if (!payloadSource) {
