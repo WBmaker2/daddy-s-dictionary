@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import { normalizeEnglish, normalizeKorean } from "../lib/dictionary-logic.js";
 import { validateExampleQuality } from "./example-quality.mjs";
+import { validateCoverageData } from "./coverage-validation.mjs";
+import { validateWordFamilyData } from "./word-family-validation.mjs";
 
 const DATA_DIR = "data";
 
@@ -27,6 +29,26 @@ const DATASET_CONFIG = {
   exampleSentences: {
     filename: "example-sentences.json",
     label: "example-sentences",
+    required: false
+  },
+  wordAliases: {
+    filename: "word-aliases.json",
+    label: "word-aliases",
+    required: false
+  },
+  coverageManifest: {
+    filename: "coverage-manifest.json",
+    label: "coverage-manifest",
+    required: false
+  },
+  sourceRegistry: {
+    filename: "source-registry.json",
+    label: "source-registry",
+    required: false
+  },
+  textbookWords: {
+    filename: "textbook-words.json",
+    label: "textbook-words",
     required: false
   }
 };
@@ -62,7 +84,8 @@ export const DEFAULT_EXPECTED_STATS = {
     supplemental: 407,
     "elementary-expressions": 50,
     "middle-expressions": 32
-  }
+  },
+  textbookWords: { total: 0, textbook: 0 }
 };
 
 export const DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS = {
@@ -536,13 +559,15 @@ function validateExamplePayload(examplePayload, knownWordCategoriesById, errors)
   validateStats(examplePayload.stats, errors, "example-sentences", categoryCounts, MERGED_CATEGORY_KEYS);
 }
 
-function summarizeDataSet({ base, supplemental, textbookExpressions, exampleSentences, exampleCoverage = null }) {
+function summarizeDataSet({ base, supplemental, textbookExpressions, exampleSentences, exampleCoverage = null, aliasValidation = null, coverageValidation = null }) {
   return {
     base: base?.stats ?? null,
     supplemental: supplemental?.stats ?? null,
     textbookExpressions: textbookExpressions?.stats ?? null,
     exampleSentences: exampleSentences?.stats ?? null,
     exampleCoverage: exampleCoverage ?? buildExampleCoverage({ base, supplemental, textbookExpressions, exampleSentences }),
+    aliasCoverage: aliasValidation?.summary ?? null,
+    coverage: coverageValidation?.summary ?? null,
     mergedTotal:
       (base?.stats?.total ?? 0) +
       (supplemental?.stats?.total ?? 0) +
@@ -581,6 +606,9 @@ export function loadRepositoryData({ rootDir = process.cwd(), mode = "strict" } 
     result[key] = loadJson(filePath);
   }
 
+  const snapshotPath = path.join(rootDir, "tests", "fixtures", "canonical-id-snapshot.json");
+  if (fs.existsSync(snapshotPath)) result.canonicalSnapshot = loadJson(snapshotPath);
+  result.rootDir = rootDir;
   return result;
 }
 
@@ -593,6 +621,10 @@ export function validateDataSet(dataSet, options = {}) {
   const supplemental = dataSet?.supplemental ?? null;
   const textbookExpressions = dataSet?.textbookExpressions ?? null;
   const exampleSentences = dataSet?.exampleSentences ?? null;
+  const wordAliases = dataSet?.wordAliases ?? null;
+  const coverageManifest = dataSet?.coverageManifest ?? null;
+  const sourceRegistry = dataSet?.sourceRegistry ?? null;
+  const textbookWords = dataSet?.textbookWords ?? null;
 
   if (!base) {
     errors.push("base dataset is required");
@@ -707,6 +739,30 @@ export function validateDataSet(dataSet, options = {}) {
     }
   }
 
+  let aliasValidation = null;
+  let coverageValidation = null;
+  const hasReleasePayloads = wordAliases && coverageManifest && sourceRegistry && textbookWords;
+  if (hasReleasePayloads || (mode === "strict" && dataSet?.rootDir)) {
+    const allCanonicalWords = mergedWords;
+    aliasValidation = validateWordFamilyData({
+      words: allCanonicalWords,
+      payload: wordAliases,
+      registry: sourceRegistry,
+      canonicalSnapshot: options.canonicalSnapshot ?? dataSet?.canonicalSnapshot ?? null
+    });
+    coverageValidation = validateCoverageData({
+      rootDir: options.rootDir ?? dataSet?.rootDir ?? process.cwd(),
+      manifest: coverageManifest,
+      registry: sourceRegistry,
+      textbook: textbookWords,
+      words: allCanonicalWords
+    });
+    errors.push(...aliasValidation.errors, ...coverageValidation.errors);
+    if (options.expectedStats?.textbookWords && textbookWords) {
+      validateExpectedStats(textbookWords.stats, options.expectedStats.textbookWords, errors, "textbook-words");
+    }
+  }
+
   return {
     ok: errors.length === 0,
     errors,
@@ -715,7 +771,11 @@ export function validateDataSet(dataSet, options = {}) {
       supplemental,
       textbookExpressions,
       exampleSentences,
-      exampleCoverage
-    })
+      exampleCoverage,
+      aliasValidation,
+      coverageValidation
+    }),
+    aliasValidation,
+    coverageValidation
   };
 }

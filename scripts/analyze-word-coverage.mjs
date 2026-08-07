@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 
 import { normalizeEnglish } from "../lib/dictionary-logic.js";
 
@@ -11,6 +12,16 @@ const DATA_FILES = {
 };
 
 const MISSING_FAMILY_CANDIDATES = ["is", "teacher", "student"];
+const REPORT_INPUTS = [
+  "data/words.json",
+  "data/supplemental-words.json",
+  "data/textbook-expressions.json",
+  "data/example-sentences.json",
+  "data/word-aliases.json",
+  "data/textbook-words.json",
+  "data/coverage-manifest.json",
+  "data/source-registry.json"
+];
 
 function readJson(rootDir, relativePath) {
   return JSON.parse(fs.readFileSync(path.join(rootDir, relativePath), "utf8"));
@@ -22,6 +33,19 @@ function getEntries(payload) {
 
 function normalizedWordKey(value) {
   return normalizeEnglish(String(value ?? ""));
+}
+
+function sha256(bytes) {
+  return createHash("sha256").update(bytes).digest("hex");
+}
+
+function fingerprintInputs(rootDir) {
+  const inputs = REPORT_INPUTS.map((relativePath) => {
+    const bytes = fs.readFileSync(path.join(rootDir, relativePath));
+    return { path: relativePath, sha256: sha256(bytes), bytes: bytes.length };
+  });
+  const inputFingerprint = sha256(Buffer.concat(inputs.map(({ path: relativePath, sha256: digest }) => Buffer.from(`${relativePath}\0${digest}\n`))));
+  return { inputFingerprint, inputs };
 }
 
 function collectDuplicateKeys(datasets) {
@@ -48,6 +72,10 @@ function buildReport(rootDir = process.cwd()) {
   const supplemental = readJson(rootDir, DATA_FILES.supplemental);
   const textbookExpressions = readJson(rootDir, DATA_FILES.textbookExpressions);
   const examples = readJson(rootDir, DATA_FILES.examples);
+  const aliases = readJson(rootDir, "data/word-aliases.json");
+  const textbook = readJson(rootDir, "data/textbook-words.json");
+  const manifest = readJson(rootDir, "data/coverage-manifest.json");
+  const registry = readJson(rootDir, "data/source-registry.json");
   const datasets = {
     base: getEntries(base),
     supplemental: getEntries(supplemental),
@@ -63,7 +91,15 @@ function buildReport(rootDir = process.cwd()) {
     (entry.forms ?? []).filter((form) => normalizedWordKey(form) !== normalizedWordKey(entry.word))
   );
 
+  const inputData = fingerprintInputs(rootDir);
+  const aliasesByClass = Object.fromEntries(["official", "dictionary-verified", "product-policy"].map((verificationClass) => [
+    verificationClass,
+    aliases.aliases.filter((entry) => entry.verificationClass === verificationClass).length
+  ]));
   return {
+    inputFingerprint: inputData.inputFingerprint,
+    inputs: inputData.inputs,
+    sourceList: registry.sources.map(({ id, registryId, name, url, sourceClass }) => ({ id, registryId, name, url, sourceClass })),
     files: {
       base: datasets.base.length,
       supplemental: datasets.supplemental.length,
@@ -95,12 +131,65 @@ function buildReport(rootDir = process.cwd()) {
     normalizedDuplicateKeys: collectDuplicateKeys(datasets),
     representativeMissingFamilyCandidates: MISSING_FAMILY_CANDIDATES.filter(
       (candidate) => !canonicalTerms.has(candidate)
-    )
+    ),
+    aliasCoverage: {
+      total: aliases.aliases.length,
+      added: aliases.aliases.length,
+      byVerificationClass: aliasesByClass,
+      byRelation: aliases.stats
+    },
+    textbookScope: {
+      status: manifest.scopes.some((scope) => scope.status === "unavailable") ? "unavailable" : "available",
+      scopes: manifest.scopes.map(({ scopeId, status, expectedArtifacts, coveredArtifacts, coverageRatio, expectedTermCount, coveredTermCount, termCoverageRatio }) => ({
+        scopeId, status: status ?? "registered", expectedArtifacts, coveredArtifacts, coverageRatio, expectedTermCount, coveredTermCount, termCoverageRatio
+      })),
+      total: textbook.words?.length ?? 0
+    },
+    unavailableSourceCaveat: "교과서 원문과 승인된 artifact가 등록되지 않아 현재 교과서 범위는 확인 불가입니다.",
+    coverageBasis: "커버리지는 등록된 artifact 범위만 계산하며 모든 출판사 교과서의 완전성을 의미하지 않습니다.",
+    nextImportableScope: {
+      required: ["승인된 공개 또는 사용 허가 artifact", "source registry 승인 근거", "artifactSha256", "extractedInputSha256", "학년·출판사·교과서·개정연도 scope"],
+      status: "awaiting-verified-source"
+    }
   };
 }
 
 export { buildReport };
 
+export function renderBaselineMarkdown(report) {
+  const scope = report.textbookScope.scopes[0];
+  return [
+    "# 학교 어휘 기준선 보고서",
+    "",
+    `- 기준선 입력 fingerprint: ${report.inputFingerprint}`,
+    `- 기본 어휘: ${report.canonical.total}개 (초등 ${report.canonical.elementary}, 중등 ${report.canonical.middle}, 고등 ${report.canonical.high})`,
+    `- 보강 어휘: ${report.supplemental}개`,
+    `- 교과서 표현: ${report.textbookExpressions}개`,
+    `- alias coverage added: ${report.aliasCoverage.total}개 (official ${report.aliasCoverage.byVerificationClass.official}, dictionary-verified ${report.aliasCoverage.byVerificationClass["dictionary-verified"]}, product-policy ${report.aliasCoverage.byVerificationClass["product-policy"]})`,
+    `- 교과서 scope: ${report.textbookScope.status} (${scope?.expectedArtifacts ?? 0} artifact, ${scope?.expectedTermCount ?? 0} term)`,
+    "",
+    report.coverageBasis,
+    "",
+    report.unavailableSourceCaveat,
+    "",
+    "## 다음 import 가능 범위",
+    "",
+    ...report.nextImportableScope.required.map((item) => `- ${item}`),
+    "",
+    "입력 파일 목록과 SHA-256은 JSON 보고서의 inputs와 sourceList에서 확인할 수 있습니다.",
+    ""
+  ].join("\n");
+}
+
+export function writeBaselineReports(rootDir = process.cwd()) {
+  const report = buildReport(rootDir);
+  fs.mkdirSync(path.join(rootDir, "reports"), { recursive: true });
+  fs.mkdirSync(path.join(rootDir, "docs", "reports"), { recursive: true });
+  fs.writeFileSync(path.join(rootDir, "reports", "school-vocabulary-baseline.json"), `${JSON.stringify(report, null, 2)}\n`);
+  fs.writeFileSync(path.join(rootDir, "docs", "reports", "2026-08-07-school-vocabulary-baseline.md"), renderBaselineMarkdown(report));
+  return report;
+}
+
 if (import.meta.url === `file://${process.argv[1]}`) {
-  console.log(JSON.stringify(buildReport(), null, 2));
+  console.log(JSON.stringify(writeBaselineReports(), null, 2));
 }

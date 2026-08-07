@@ -1,0 +1,135 @@
+{
+  "inputFingerprint": "2c17fb64b6e73778964c95628b797c774612904e37b03944d351291dde49ab77",
+  "inputs": [
+    {
+      "path": "data/words.json",
+      "sha256": "71acbffeaeaaa95845307b345a9fd35967b1c0d3a37aa17ea19e25a321a31f41",
+      "bytes": 3069701
+    },
+    {
+      "path": "data/supplemental-words.json",
+      "sha256": "df315391534c9f7aab45b4ff9926ab26f71acad02b2e109bef674c1321507720",
+      "bytes": 348517
+    },
+    {
+      "path": "data/textbook-expressions.json",
+      "sha256": "32b5e65455a39780f9370e3ace854c713ec46ae28df764f11c7cdbc4d7f72a2a",
+      "bytes": 79887
+    },
+    {
+      "path": "data/example-sentences.json",
+      "sha256": "b7e249bf9604bec3271b1f42273290015b8e1190f331b36a8fefe4656ac94b85",
+      "bytes": 362309
+    },
+    {
+      "path": "data/word-aliases.json",
+      "sha256": "7663d178e845649e1062712b1d95237be30a1c2ec0d76f3b850b35f283e050f7",
+      "bytes": 8487
+    },
+    {
+      "path": "data/textbook-words.json",
+      "sha256": "398b15877c1928747d65b887c03002d3e2a81002346938f4e69dfb567913086f",
+      "bytes": 165
+    },
+    {
+      "path": "data/coverage-manifest.json",
+      "sha256": "b498c0fc066a11b8487f4c81fef96047fb9272aa8cc9fc4bf43d3ab02bbd8707",
+      "bytes": 537
+    },
+    {
+      "path": "data/source-registry.json",
+      "sha256": "9ba7a1fc927bb5bc574a3071607dbc7c1a0e69cc6ddda7eaa1ed5f88c1be82b7",
+      "bytes": 1570
+    }
+  ],
+  "sourceList": [
+    {
+      "id": "curriculum-2022-basic",
+      "registryId": "curriculum-2022-basic",
+      "name": "2022 개정 영어과 교육과정 기본 어휘",
+      "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=141&boardSeq=93458&lev=0",
+      "sourceClass": "official-curriculum"
+    },
+    {
+      "id": "krdict-reader",
+      "registryId": "krdict-reader",
+      "name": "표준국어대사전 기반 영어 학습 사전 확인 자료",
+      "url": "https://krdict.korean.go.kr/",
+      "sourceClass": "dictionary"
+    }
+  ],
+  "files": {
+    "base": 3000,
+    "supplemental": 407,
+    "textbookExpressions": 82,
+    "examples": 3489
+  },
+  "canonical": {
+    "total": 3000,
+    "elementary": 800,
+    "middle": 1200,
+    "high": 1000
+  },
+  "supplemental": 407,
+  "textbookExpressions": 82,
+  "mergedUnique": 3489,
+  "examples": {
+    "covered": 3489,
+    "total": 3489
+  },
+  "forms": 4019,
+  "entriesWithExtraForms": 415,
+  "extraForms": 530,
+  "unmatchedBaseDictionaryEntries": 168,
+  "missingGlosses": 0,
+  "normalizedDuplicateKeys": [],
+  "representativeMissingFamilyCandidates": [
+    "is",
+    "teacher",
+    "student"
+  ],
+  "aliasCoverage": {
+    "total": 20,
+    "added": 20,
+    "byVerificationClass": {
+      "official": 18,
+      "dictionary-verified": 2,
+      "product-policy": 0
+    },
+    "byRelation": {
+      "total": 20,
+      "inflection": 18,
+      "derivation": 2,
+      "explicit-form": 0,
+      "related-form": 0
+    }
+  },
+  "textbookScope": {
+    "status": "unavailable",
+    "scopes": [
+      {
+        "scopeId": "textbook-coverage-unavailable",
+        "status": "unavailable",
+        "expectedArtifacts": 0,
+        "coveredArtifacts": 0,
+        "coverageRatio": 0,
+        "expectedTermCount": 0,
+        "coveredTermCount": 0,
+        "termCoverageRatio": 0
+      }
+    ],
+    "total": 0
+  },
+  "unavailableSourceCaveat": "교과서 원문과 승인된 artifact가 등록되지 않아 현재 교과서 범위는 확인 불가입니다.",
+  "coverageBasis": "커버리지는 등록된 artifact 범위만 계산하며 모든 출판사 교과서의 완전성을 의미하지 않습니다.",
+  "nextImportableScope": {
+    "required": [
+      "승인된 공개 또는 사용 허가 artifact",
+      "source registry 승인 근거",
+      "artifactSha256",
+      "extractedInputSha256",
+      "학년·출판사·교과서·개정연도 scope"
+    ],
+    "status": "awaiting-verified-source"
+  }
+}
