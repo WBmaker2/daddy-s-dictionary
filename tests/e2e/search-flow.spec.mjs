@@ -23,6 +23,7 @@ test("upgrades from a legacy cache-first controller without a second reload", as
   await expect(page.locator("body")).not.toHaveAttribute("data-legacy-app", "true");
   await expect(page.locator(".category-badge").first()).toHaveAttribute("data-category", /.+/);
   await expect(page.locator(".title-text")).toHaveCSS("font-family", /Noto Serif KR/);
+  await expect(page.locator('link[rel="stylesheet"]')).toHaveCount(2);
   await expect(page.locator('link[rel="stylesheet"]')).toHaveAttribute("href", /[?&]v=/);
   await expect(page.locator('script[type="module"]')).toHaveAttribute("src", /[?&]v=/);
 
@@ -47,7 +48,7 @@ test("keeps the search-first dictionary flow accessible", async ({ page }) => {
   await expect(page.locator(".word-title").first()).toHaveText("asset");
 
   await searchInput.fill("a");
-  await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,596");
+  await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,597");
   await page.getByRole("button", { name: "결과 12개 더 보기" }).click();
   await expect(page.locator(".result-card")).toHaveCount(18);
 
@@ -77,6 +78,7 @@ test("shows canonical cards and one alias match note", async ({ page }) => {
 
 test("supports one textbook filter and honest coverage status", async ({ page }) => {
   await waitForDictionary(page);
+  await page.getByText("사전 정보 보기").click();
   await expect(page.locator("#stat-textbook")).toBeVisible();
   await expect(page.locator("#coverage-manifest")).toBeVisible();
   await page.getByLabel("카테고리").selectOption("textbook");
