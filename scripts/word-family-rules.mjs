@@ -1,4 +1,7 @@
 import { normalizeEnglish, normalizeKorean } from "../lib/dictionary-logic.js";
+import { validateAliasPayload } from "../lib/alias-payload-validation.js";
+
+export { validateAliasPayload };
 
 export const RELATIONS = new Set(["inflection", "derivation", "explicit-form", "related-form"]);
 export const VERIFICATION_CLASSES = new Set(["official", "dictionary-verified", "product-policy"]);
@@ -164,52 +167,6 @@ export function buildAliasSearchIndex(entries, { words = [], allowCanonicalColli
     byAlias.set(alias, first);
   }
   return byAlias;
-}
-
-export function validateAliasPayload(payload, { words = [] } = {}) {
-  const errors = [];
-  if (payload?.schemaVersion !== 1) errors.push("schemaVersion must be 1");
-  if (payload?.policyVersion !== "kice-2022-word-family-v1") errors.push("policyVersion is invalid");
-  const expectedStats = { total: payload?.aliases?.length ?? 0, inflection: 0, derivation: 0, "explicit-form": 0, "related-form": 0 };
-  const canonicalIds = new Set(words.map((word) => word.id));
-  const canonicalTerms = new Set(words.map((word) => normalizeAlias(word.word)));
-  const sourceRefs = (payload?.aliases ?? []).flatMap((entry) => entry.sourceRefs ?? []);
-  const sourceValidation = validateSourceRegistry(payload?.sources, { referencedSourceIds: sourceRefs, requireWordApproval: true });
-  errors.push(...sourceValidation.errors);
-  const sourceIds = new Set(sourceValidation.sourceById.keys());
-  const seen = new Set();
-  for (const [index, entry] of (payload?.aliases ?? []).entries()) {
-    for (const field of ["alias", "normalizedAlias", "relation", "verificationClass", "senseRef"]) {
-      if (typeof entry?.[field] !== "string" || !entry[field].trim()) errors.push(`aliases[${index}].${field} must be non-empty`);
-    }
-    if (!Number.isInteger(entry?.canonicalId) || entry.canonicalId <= 0) {
-      errors.push(`aliases[${index}].canonicalId must be a positive integer`);
-    } else if (!canonicalIds.has(entry.canonicalId)) {
-      errors.push(`aliases[${index}].canonicalId is unresolved`);
-    }
-    if (!RELATIONS.has(entry?.relation)) errors.push(`aliases[${index}].relation is invalid`);
-    if (entry?.verified !== true) errors.push(`aliases[${index}].verified must be true`);
-    if (RELATIONS.has(entry?.relation)) expectedStats[entry.relation] += 1;
-    if (!VERIFICATION_CLASSES.has(entry?.verificationClass)) errors.push(`aliases[${index}].verificationClass is invalid`);
-    if (!Array.isArray(entry?.partOfSpeech) || entry.partOfSpeech.length === 0) errors.push(`aliases[${index}].partOfSpeech is empty`);
-    if (!Array.isArray(entry?.sourceRefs) || entry.sourceRefs.length === 0) errors.push(`aliases[${index}].sourceRefs is empty`);
-    if (entry?.sourceRefs?.some((source) => !sourceIds.has(source))) errors.push(`aliases[${index}] references unknown source`);
-    for (const sourceRef of entry?.sourceRefs ?? []) {
-      const source = sourceValidation.sourceById.get(sourceRef);
-      if (source && source.sourceClass !== SOURCE_CLASS_BY_VERIFICATION[entry.verificationClass]) {
-        errors.push(`aliases[${index}] verificationClass ${entry.verificationClass} conflicts with sourceClass ${source.sourceClass}`);
-      }
-    }
-    const key = normalizeAlias(entry?.alias);
-    if (canonicalTerms.has(key)) errors.push(`aliases[${index}] normalized alias ${key} collides with a canonical term`);
-    if (entry?.normalizedAlias !== key) errors.push(`aliases[${index}].normalizedAlias is not normalized`);
-    if (seen.has(key)) errors.push(`aliases[${index}] duplicates normalized alias ${key}`);
-    seen.add(key);
-  }
-  for (const [key, expected] of Object.entries(expectedStats)) {
-    if (payload?.stats?.[key] !== expected) errors.push(`stats.${key} must equal ${expected}`);
-  }
-  return { errors };
 }
 
 function matchRecord(word, matchedTerm, source, score, metadata = {}) {

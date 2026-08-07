@@ -17,6 +17,7 @@ const REQUIRED_ASSET_PATHS = [
   "./assets/fonts/noto-serif-kr-korean-wght-normal.woff2",
   "./lib/app-startup.js",
   "./lib/alias-index.js",
+  "./lib/alias-payload-validation.js",
   "./lib/dom-contract.js",
   "./lib/dictionary-runtime-metadata.js",
   "./lib/dictionary-logic.js",

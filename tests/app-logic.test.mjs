@@ -136,7 +136,7 @@ test("loadDictionaryData merges dictionaries and example sentences with injected
     ]
   ]);
 
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path, options = {}) => {
       calls.push({ path, optional: options.optional ?? false });
@@ -185,7 +185,7 @@ test("loadDictionaryData propagates required base file load failure", async () =
 });
 
 test("loadDictionaryData tolerates optional files returning null", async () => {
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path) => {
       if (path === "./data/words.json") {
@@ -210,7 +210,7 @@ test("loadDictionaryData reports optional null payloads while preserving the bas
   const baseDictionary = createBaseDictionary();
   const reports = [];
 
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path) => (path === "./data/words.json" ? baseDictionary : null),
     onOptionalError: (report) => reports.push(report)
@@ -237,7 +237,7 @@ test("loadDictionaryData ignores malformed optional dictionary and example paylo
     ["./data/example-sentences.json", { items: null }]
   ]);
 
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path) => (path === "./data/words.json" ? baseDictionary : malformedPayloads.get(path)),
     onOptionalError: (report) => reports.push(report)
@@ -279,7 +279,7 @@ test("loadDictionaryData isolates an optional merge exception from the base dict
     }
   });
 
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path) => {
       if (path === "./data/words.json") {
@@ -316,7 +316,7 @@ test("loadDictionaryData ignores loader exceptions for optional source files", a
     ["./data/example-sentences.json", new SyntaxError("malformed JSON")]
   ]);
 
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path) => {
       if (path === "./data/words.json") {
@@ -340,7 +340,7 @@ test("loadDictionaryData reports optional loader exceptions while returning the 
   const supplementalError = new Error("network unavailable");
   const reportedErrors = [];
 
-  const dictionary = await loadDictionaryData({
+  const { dictionary } = await loadDictionaryData({
     files: DICTIONARY_FILES,
     loadFile: async (path) => {
       if (path === "./data/words.json") {

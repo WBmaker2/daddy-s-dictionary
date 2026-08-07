@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 
 import { createAppStartup } from "../lib/app-startup.js";
 import { loadDictionaryData } from "../lib/dictionary-logic.js";
+import { renderLoadFailure } from "../lib/load-recovery.js";
 
 function word(overrides = {}) {
   const value = overrides.word ?? "be";
@@ -37,10 +38,39 @@ test("loadDictionaryData returns ready alias metadata without changing canonical
     loadFile: async (path) => path === "./words.json"
       ? basePayload()
       : path === "./word-aliases.json"
-        ? { schemaVersion: 1, aliases: [{ alias: "am", canonicalId: 1, relation: "inflection" }] }
+        ? {
+            schemaVersion: 1,
+            policyVersion: "kice-2022-word-family-v1",
+            sources: [{
+              id: "fixture",
+              registryId: "fixture",
+              name: "Fixture source",
+              url: "https://example.com/fixture",
+              sourceClass: "official-curriculum",
+              licenseStatus: "verified",
+              approvedFor: ["word"],
+              permissionEvidence: { type: "public-url", ref: "https://example.com/fixture" }
+            }],
+            stats: { total: 1, inflection: 1, derivation: 0, "explicit-form": 0, "related-form": 0 },
+            aliases: [{
+              alias: "am",
+              normalizedAlias: "am",
+              canonicalId: 1,
+              relation: "inflection",
+              verificationClass: "official",
+              partOfSpeech: ["verb"],
+              senseRef: "fixture:be:inflection",
+              sourceRefs: ["fixture"],
+              verified: true
+            }]
+          }
         : null
   });
 
+  assert.deepEqual(Object.keys(result), ["dictionary", "metadata"]);
+  assert.equal(Object.hasOwn(result.dictionary, "dictionary"), false);
+  assert.equal(Object.hasOwn(result, "dictionary"), true);
+  assert.equal(Object.hasOwn(result, "metadata"), true);
   assert.equal(result.dictionary.words[0].searchKeywords.english.includes("am"), false);
   assert.equal(result.metadata.aliasStatus, "ready");
   assert.equal(result.metadata.aliasCount, 1);
@@ -63,6 +93,25 @@ test("loadDictionaryData degrades invalid alias data while keeping canonical sea
   assert.deepEqual(reports.filter((report) => report.path === "./word-aliases.json").map((report) => report.path), ["./word-aliases.json"]);
 });
 
+test("loadDictionaryData rejects malformed alias schema and policy as unavailable", async () => {
+  for (const aliasPayload of [
+    { aliases: [] },
+    { schemaVersion: 1, policyVersion: "wrong", aliases: [] }
+  ]) {
+    const reports = [];
+    const result = await loadDictionaryData({
+      files,
+      loadFile: async (path) => path === "./words.json" ? basePayload() : path === "./word-aliases.json" ? aliasPayload : null,
+      onOptionalError: (report) => reports.push(report)
+    });
+
+    assert.equal(result.dictionary.words[0].word, "be");
+    assert.equal(result.metadata.aliasStatus, "unavailable");
+    assert.equal(result.metadata.aliasCount, 0);
+    assert.equal(reports.some((report) => report.path === "./word-aliases.json"), true);
+  }
+});
+
 test("loadDictionaryData still rejects required canonical failures", async () => {
   await assert.rejects(
     loadDictionaryData({
@@ -74,6 +123,34 @@ test("loadDictionaryData still rejects required canonical failures", async () =>
     }),
     /canonical failed/
   );
+});
+
+test("app startup invokes the recovery handler when canonical loading fails", async () => {
+  const container = {
+    children: [],
+    ownerDocument: { createElement: () => ({ setAttribute() {}, addEventListener() {}, append() {} }) },
+    replaceChildren(...children) { this.children = children; }
+  };
+  let recoveryError = null;
+  const startup = createAppStartup({
+    startOfflineReadiness() {},
+    loadDictionary: () => loadDictionaryData({
+      files,
+      loadFile: async (path) => {
+        if (path === "./words.json") throw new Error("canonical failed");
+        return null;
+      }
+    }),
+    onLoadFailure(error) {
+      recoveryError = error;
+      renderLoadFailure({ container, message: "복구", onRetry: () => {} });
+    }
+  });
+
+  await assert.rejects(startup.loadDictionary(), /canonical failed/);
+  assert.match(recoveryError.message, /canonical failed/);
+  assert.equal(container.children.length, 1);
+  assert.equal(container.children[0].className, "load-failure");
 });
 
 test("app startup begins offline readiness synchronously before loading the dictionary", async () => {

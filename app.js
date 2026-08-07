@@ -359,7 +359,16 @@ function startOfflineReadiness() {
   });
 }
 
-const appStartup = createAppStartup({ startOfflineReadiness, loadDictionary });
+function handleLoadFailure() {
+  refs.loadMoreButton.hidden = true;
+  renderLoadFailure({
+    container: refs.results,
+    message: LOAD_FAILURE_MESSAGE,
+    onRetry: retryDictionaryLoad
+  });
+}
+
+const appStartup = createAppStartup({ startOfflineReadiness, loadDictionary, onLoadFailure: handleLoadFailure });
 
 async function bootstrap() {
   try {
@@ -390,12 +399,6 @@ async function bootstrap() {
       });
     }
   } catch (error) {
-    refs.loadMoreButton.hidden = true;
-    renderLoadFailure({
-      container: refs.results,
-      message: LOAD_FAILURE_MESSAGE,
-      onRetry: retryDictionaryLoad
-    });
     updateStatus(LOAD_FAILURE_MESSAGE);
   }
 }
