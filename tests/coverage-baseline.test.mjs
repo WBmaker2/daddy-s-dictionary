@@ -12,6 +12,10 @@ function readEntries(relativePath) {
   return payload.words ?? payload.items;
 }
 
+function readJson(relativePath) {
+  return JSON.parse(fs.readFileSync(path.join(ROOT, relativePath), "utf8"));
+}
+
 test("freezes the approved vocabulary coverage counts", () => {
   const report = buildReport(ROOT);
 
@@ -40,18 +44,6 @@ test("keeps canonical IDs positive, unique, and append-ordered", () => {
   assert.deepEqual([...ids].sort((left, right) => left - right), ids);
 });
 
-test("preserves the repository snapshot of canonical term IDs", () => {
-  const currentCanonical = readEntries("data/words.json");
-  const expectedCanonicalIds = JSON.parse(
-    fs.readFileSync(path.join(ROOT, "tests/fixtures/canonical-id-baseline.json"), "utf8")
-  );
-  const currentCanonicalIds = Object.fromEntries(
-    currentCanonical.map((entry) => [entry.word, entry.id])
-  );
-
-  assert.deepEqual(currentCanonicalIds, expectedCanonicalIds);
-});
-
 test("preserves IDs across the complete canonical namespace", () => {
   const currentCanonical = [
     ...readEntries("data/words.json"),
@@ -64,6 +56,83 @@ test("preserves IDs across the complete canonical namespace", () => {
 
   assert.equal(snapshot.records.length, 3489);
   assert.deepEqual(currentCanonical, snapshot.records);
+});
+
+test("validates word-family fixtures and their source registry contract", () => {
+  const fixtures = [
+    readJson("tests/fixtures/official-word-family-cases.json"),
+    readJson("tests/fixtures/dictionary-word-family-cases.json"),
+    readJson("tests/fixtures/word-alias-collisions.json")
+  ];
+  const registry = readJson("data/source-registry.json");
+  const sources = registry.sources;
+  const sourceIds = new Set(sources.map((source) => source.id));
+  const requiredFields = [
+    "canonicalTerm",
+    "alias",
+    "relation",
+    "verificationClass",
+    "partOfSpeech",
+    "senseRef",
+    "sourceRefs"
+  ];
+  const relations = new Set(["inflection", "derivation", "explicit-form", "related-form"]);
+  const verificationClasses = new Set(["official", "dictionary-verified", "product-policy"]);
+
+  assert.equal(registry.schemaVersion, 1);
+  assert(sources.length > 0);
+  assert.equal(sourceIds.size, sources.length);
+  for (const source of sources) {
+    assert.equal(typeof source.id, "string");
+    assert.equal(source.registryId, source.id);
+    assert.equal(typeof source.sourceClass, "string");
+    assert(source.sourceClass.length > 0);
+    assert.equal(typeof source.url, "string");
+    assert.match(source.url, /^https:\/\//);
+  }
+
+  for (const fixture of fixtures) {
+    assert(Array.isArray(fixture));
+    assert(fixture.length > 0);
+    for (const entry of fixture) {
+      for (const field of requiredFields) assert(Object.hasOwn(entry, field), field);
+      assert.equal(typeof entry.canonicalTerm, "string");
+      assert(entry.canonicalTerm.trim().length > 0);
+      assert.equal(typeof entry.alias, "string");
+      assert(entry.alias.trim().length > 0);
+      assert(relations.has(entry.relation));
+      assert(verificationClasses.has(entry.verificationClass));
+      assert(Array.isArray(entry.partOfSpeech) && entry.partOfSpeech.length > 0);
+      assert(entry.partOfSpeech.every((part) => typeof part === "string" && part.length > 0));
+      assert.equal(typeof entry.senseRef, "string");
+      assert(entry.senseRef.length > 0);
+      assert(Array.isArray(entry.sourceRefs) && entry.sourceRefs.length > 0);
+      assert(entry.sourceRefs.every((sourceRef) => sourceIds.has(sourceRef)));
+    }
+  }
+
+  const official = fixtures[0];
+  const officialAliases = new Set(official.filter((entry) => entry.canonicalTerm === "be").map((entry) => entry.alias));
+  assert.deepEqual(officialAliases, new Set(["am", "is", "are", "was", "were", "been", "being"]));
+  assert(official.some((entry) => entry.canonicalTerm === "foot" && entry.alias === "feet"));
+  assert(official.every((entry) => entry.verificationClass === "official"));
+
+  const dictionary = fixtures[1];
+  assert(dictionary.some((entry) => entry.canonicalTerm === "teach" && entry.alias === "teacher"));
+  assert(dictionary.some((entry) => entry.canonicalTerm === "study" && entry.alias === "student"));
+  assert(dictionary.every((entry) => entry.relation === "derivation" && entry.verificationClass === "dictionary-verified"));
+
+  const collisionsByAlias = new Map();
+  for (const entry of fixtures[2]) {
+    const candidates = collisionsByAlias.get(entry.alias) ?? new Set();
+    candidates.add(entry.canonicalTerm);
+    collisionsByAlias.set(entry.alias, candidates);
+  }
+  const collidedAliases = [...collisionsByAlias.entries()]
+    .filter(([, canonicalTerms]) => canonicalTerms.size > 1)
+    .map(([alias]) => alias)
+    .sort();
+  assert.deepEqual(collidedAliases, ["left", "saw"]);
 });
 
 test("has no normalized canonical duplicates across baseline files", () => {
