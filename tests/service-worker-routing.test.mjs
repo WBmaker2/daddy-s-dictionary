@@ -252,11 +252,14 @@ test("built sw.js precaches exact versioned shell requests", async () => {
   for (const assetPath of [
     "app.js",
     "styles.css",
+    "styles/coverage.css",
     "lib/live-announcer.js",
     "assets/icon-192.png",
     "assets/icon-512.png",
     "assets/fonts/noto-serif-kr-korean-wght-normal.woff2",
-    "data/words.json"
+    "data/words.json",
+    "data/word-aliases.json",
+    "data/coverage-manifest.json"
   ]) {
     assert.equal(
       requestedUrls.includes(`https://example.com/${assetPath}?v=test-release`),

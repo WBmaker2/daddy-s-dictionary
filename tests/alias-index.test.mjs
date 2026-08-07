@@ -19,6 +19,10 @@ test("buildAliasIndex normalizes aliases without mutating canonical words", () =
     matchedTerm: "teacher",
     relation: "derivation"
   });
+  assert.deepEqual(result.aliasesByCanonicalId.get(2), [{
+    alias: "teacher",
+    metadata: result.metadataByAlias.get("teacher")
+  }]);
   assert.deepEqual(words, [
     { id: 1, word: "be" },
     { id: 2, word: "teach" },

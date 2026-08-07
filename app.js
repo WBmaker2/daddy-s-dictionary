@@ -249,6 +249,7 @@ function renderList(result, rawQuery) {
 
 function render() {
   const rawQuery = refs.input.value.trim();
+  performance.mark("dictionary-search-start");
   state.searchResult = searchWords({
     words: state.words,
     rawQuery,
@@ -258,6 +259,7 @@ function render() {
     limit: searchViewState.limit
   });
   renderList(state.searchResult, rawQuery);
+  requestAnimationFrame(() => performance.mark("dictionary-results-rendered"));
   updateInfoSummary();
 
   if (!rawQuery) {

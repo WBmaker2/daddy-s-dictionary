@@ -15,9 +15,10 @@
     "check:data": "node scripts/check-data.mjs",
     "check:data:strict": "node scripts/check-data.mjs --strict",
     "check:data:partial": "node scripts/check-data.mjs --partial",
+    "check:performance": "node scripts/check-performance-budgets.mjs",
     "test:data": "node --test",
     "test:e2e": "playwright test",
-    "verify": "npm run test:data && npm run check:data && npm run build:pages && npm run test:e2e"
+    "verify": "npm run test:data && npm run check:data && npm run build:pages && npm run check:performance && npm run test:e2e"
   },
   "dependencies": {
     "pdf-parse": "^1.1.1"
