@@ -17,7 +17,7 @@
     "check:data:partial": "node scripts/check-data.mjs --partial",
     "check:performance": "node scripts/check-performance-budgets.mjs",
     "test:data": "node --test",
-    "test:e2e": "playwright test",
+    "test:e2e": "playwright test --repeat-each=5",
     "verify": "npm run test:data && npm run check:data && npm run build:pages && npm run check:performance && npm run test:e2e"
   },
   "dependencies": {

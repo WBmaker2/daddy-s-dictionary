@@ -4,7 +4,7 @@ import vm from "node:vm";
 
 export const DATA_PAYLOAD_BUDGET_BYTES = 6 * 1024 * 1024;
 export const PRECACHE_DATA_BUDGET_BYTES = 8 * 1024 * 1024;
-const OPTIONAL_DATA_ASSETS = new Set(["data/textbook-words.json"]);
+const OPTIONAL_ASSETS = new Set(["data/textbook-words.json"]);
 
 function listFiles(directory) {
   if (!fs.existsSync(directory) || !fs.statSync(directory).isDirectory()) {
@@ -67,7 +67,8 @@ export function readPrecacheAssetRequests({ outputDirectory }) {
 
 function assetPathname(asset) {
   const pathname = new URL(asset, "https://performance-budget.invalid/").pathname;
-  return pathname.replace(/^\//, "");
+  const relativePath = pathname.replace(/^\//, "");
+  return relativePath || "index.html";
 }
 
 function measureDataFiles({ outputDirectory, dataDirectory }) {
@@ -84,9 +85,7 @@ function measureDataFiles({ outputDirectory, dataDirectory }) {
 }
 
 function measurePrecacheAssets({ outputDirectory, precache }) {
-  const assets = [...precache.required, ...precache.optional]
-    .map(assetPathname)
-    .filter((assetPath) => assetPath.startsWith("data/") && assetPath.endsWith(".json"));
+  const assets = [...precache.required, ...precache.optional].map(assetPathname);
   const uniqueAssets = [...new Set(assets)];
   const optionalAssets = new Set(precache.optional.map(assetPathname));
   const missing = [];
@@ -96,7 +95,7 @@ function measurePrecacheAssets({ outputDirectory, precache }) {
   for (const assetPath of uniqueAssets) {
     const filePath = path.join(outputDirectory, assetPath);
     if (!fs.existsSync(filePath) || !fs.statSync(filePath).isFile()) {
-      if (optionalAssets.has(assetPath) || OPTIONAL_DATA_ASSETS.has(assetPath)) {
+      if (optionalAssets.has(assetPath) && OPTIONAL_ASSETS.has(assetPath)) {
         optionalMissing.push(assetPath);
       } else {
         missing.push(assetPath);
@@ -107,10 +106,10 @@ function measurePrecacheAssets({ outputDirectory, precache }) {
   }
 
   if (missing.length > 0) {
-    throw new Error(`Missing required precache data assets: ${missing.join(", ")}`);
+    throw new Error(`Missing required precache assets: ${missing.join(", ")}`);
   }
   if (uniqueAssets.length === 0) {
-    throw new Error("Service worker precaches no data assets");
+    throw new Error("Service worker precaches no assets");
   }
 
   return { bytes, assets: uniqueAssets.sort(), optionalMissing };
@@ -125,9 +124,9 @@ export function measurePerformanceBudgets({ rootDirectory = process.cwd() } = {}
 
   return {
     payload,
-    precacheData: precacheAssets,
+    precache: precacheAssets,
     payloadBudgetBytes: DATA_PAYLOAD_BUDGET_BYTES,
-    precacheDataBudgetBytes: PRECACHE_DATA_BUDGET_BYTES
+    precacheBudgetBytes: PRECACHE_DATA_BUDGET_BYTES
   };
 }
 
@@ -140,8 +139,8 @@ export function checkPerformanceBudgets(options = {}) {
   if (result.payload.bytes > result.payloadBudgetBytes) {
     throw new Error(`dist-pages/data exceeds 6 MiB: ${formatBytes(result.payload.bytes)}`);
   }
-  if (result.precacheData.bytes > result.precacheDataBudgetBytes) {
-    throw new Error(`Service-worker data precache exceeds 8 MiB: ${formatBytes(result.precacheData.bytes)}`);
+  if (result.precache.bytes > result.precacheBudgetBytes) {
+    throw new Error(`Service-worker precache exceeds 8 MiB: ${formatBytes(result.precache.bytes)}`);
   }
   return result;
 }
@@ -150,9 +149,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   try {
     const result = checkPerformanceBudgets();
     console.log(`dist-pages/data: ${formatBytes(result.payload.bytes)} / 6 MiB`);
-    console.log(`service-worker data precache: ${formatBytes(result.precacheData.bytes)} / 8 MiB`);
-    if (result.precacheData.optionalMissing.length > 0) {
-      console.log(`optional missing: ${result.precacheData.optionalMissing.join(", ")}`);
+    console.log(`service-worker precache: ${formatBytes(result.precache.bytes)} / 8 MiB`);
+    if (result.precache.optionalMissing.length > 0) {
+      console.log(`optional missing: ${result.precache.optionalMissing.join(", ")}`);
     }
   } catch (error) {
     console.error(error.message);
