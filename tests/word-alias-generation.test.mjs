@@ -55,6 +55,27 @@ test("source registry semantics fail closed for mismatched verification classes"
   );
 });
 
+test("permission evidence type must be approved and non-empty", () => {
+  const registry = readJson("data/source-registry.json");
+  const words = readJson("data/words.json").words;
+  const overrides = readJson("data/word-family-overrides.json");
+
+  for (const invalidType of ["", "unsupported-evidence"]) {
+    const invalidRegistry = {
+      ...registry,
+      sources: registry.sources.map((source, index) =>
+        index === 0
+          ? { ...source, permissionEvidence: { ...source.permissionEvidence, type: invalidType } }
+          : source
+      )
+    };
+    assert.throws(
+      () => generateAliasPayload({ words, overrides, registry: invalidRegistry }),
+      /permissionEvidence\.type must be public-url or repository-record/
+    );
+  }
+});
+
 test("payload canonical IDs must be positive integers", () => {
   const words = readJson("data/words.json").words;
   const payload = readJson("data/word-aliases.json");

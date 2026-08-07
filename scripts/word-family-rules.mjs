@@ -3,6 +3,7 @@ import { normalizeEnglish, normalizeKorean } from "../lib/dictionary-logic.js";
 export const RELATIONS = new Set(["inflection", "derivation", "explicit-form", "related-form"]);
 export const VERIFICATION_CLASSES = new Set(["official", "dictionary-verified", "product-policy"]);
 const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy"]);
+const PERMISSION_EVIDENCE_TYPES = new Set(["public-url", "repository-record"]);
 const SOURCE_CLASS_BY_VERIFICATION = {
   official: "official-curriculum",
   "dictionary-verified": "dictionary",
@@ -65,9 +66,10 @@ export function validateSourceRegistry(sources, { referencedSourceIds = [], requ
     if (source?.licenseStatus !== "verified") errors.push(`${label}.licenseStatus must be verified`);
     if (!Array.isArray(source?.approvedFor) || source.approvedFor.length === 0) errors.push(`${label}.approvedFor must be non-empty`);
     if (source?.approvedFor?.some((value) => typeof value !== "string" || !value.trim())) errors.push(`${label}.approvedFor must contain strings`);
-    if (typeof source?.permissionEvidence?.type !== "string" || typeof source?.permissionEvidence?.ref !== "string" || !source.permissionEvidence.ref.trim()) {
-      errors.push(`${label}.permissionEvidence must include type and ref`);
-    }
+    const evidenceType = typeof source?.permissionEvidence?.type === "string" ? source.permissionEvidence.type.trim() : "";
+    const evidenceRef = typeof source?.permissionEvidence?.ref === "string" ? source.permissionEvidence.ref.trim() : "";
+    if (!evidenceType || !PERMISSION_EVIDENCE_TYPES.has(evidenceType)) errors.push(`${label}.permissionEvidence.type must be public-url or repository-record`);
+    if (!evidenceRef) errors.push(`${label}.permissionEvidence.ref must be non-empty`);
     if (requireWordApproval && !source?.approvedFor?.includes("word")) errors.push(`${label}.approvedFor must include word`);
   }
   const sourceById = new Map((sources ?? []).map((source) => [source.id, source]));
