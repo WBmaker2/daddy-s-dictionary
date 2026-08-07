@@ -106,6 +106,20 @@ test("partial mode allows missing supporting datasets", () => {
   assert.equal(dataset.exampleSentences, null);
 });
 
+test("strict mode requires the canonical ID snapshot while partial mode keeps it optional", () => {
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "check-data-snapshot-"));
+  fs.cpSync(path.join(path.resolve(import.meta.dirname, ".."), "data"), path.join(tempRoot, "data"), { recursive: true });
+  fs.cpSync(path.join(path.resolve(import.meta.dirname, ".."), "tests", "fixtures"), path.join(tempRoot, "tests", "fixtures"), { recursive: true });
+  fs.rmSync(path.join(tempRoot, "tests", "fixtures", "canonical-id-snapshot.json"));
+
+  assert.throws(
+    () => loadRepositoryData({ rootDir: tempRoot, mode: "strict" }),
+    /Missing required canonical ID snapshot/i
+  );
+  const partial = loadRepositoryData({ rootDir: tempRoot, mode: "partial" });
+  assert.equal(partial.canonicalSnapshot, undefined);
+});
+
 test("validateDataSet reports merged word shape, id integrity, and example join issues", () => {
   const result = validateDataSet({
     mode: "strict",

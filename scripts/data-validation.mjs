@@ -607,6 +607,9 @@ export function loadRepositoryData({ rootDir = process.cwd(), mode = "strict" } 
   }
 
   const snapshotPath = path.join(rootDir, "tests", "fixtures", "canonical-id-snapshot.json");
+  if (normalizedMode === "strict" && !fs.existsSync(snapshotPath)) {
+    throw new Error(`Missing required canonical ID snapshot: ${snapshotPath}`);
+  }
   if (fs.existsSync(snapshotPath)) result.canonicalSnapshot = loadJson(snapshotPath);
   result.rootDir = rootDir;
   return result;
@@ -625,6 +628,7 @@ export function validateDataSet(dataSet, options = {}) {
   const coverageManifest = dataSet?.coverageManifest ?? null;
   const sourceRegistry = dataSet?.sourceRegistry ?? null;
   const textbookWords = dataSet?.textbookWords ?? null;
+  const snapshotPath = path.join(dataSet?.rootDir ?? options.rootDir ?? process.cwd(), "tests", "fixtures", "canonical-id-snapshot.json");
 
   if (!base) {
     errors.push("base dataset is required");
@@ -641,6 +645,9 @@ export function validateDataSet(dataSet, options = {}) {
 
     if (!exampleSentences) {
       errors.push("example-sentences dataset is required in strict mode");
+    }
+    if ((dataSet?.rootDir || options.rootDir) && !options.canonicalSnapshot && !dataSet?.canonicalSnapshot && !fs.existsSync(snapshotPath)) {
+      errors.push(`canonical ID snapshot is required in strict mode: ${snapshotPath}`);
     }
   }
 
