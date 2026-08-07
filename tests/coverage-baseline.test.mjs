@@ -78,8 +78,15 @@ test("validates word-family fixtures and their source registry contract", () => 
   ];
   const relations = new Set(["inflection", "derivation", "explicit-form", "related-form"]);
   const verificationClasses = new Set(["official", "dictionary-verified", "product-policy"]);
+  const verificationSourceClasses = {
+    official: new Set(["official-curriculum"]),
+    "dictionary-verified": new Set(["dictionary"]),
+    "product-policy": new Set(["product-policy"])
+  };
+  const sourceById = new Map(sources.map((source) => [source.id, source]));
 
   assert.equal(registry.schemaVersion, 1);
+  assert.deepEqual(new Set(Object.keys(verificationSourceClasses)), verificationClasses);
   assert(sources.length > 0);
   assert.equal(sourceIds.size, sources.length);
   for (const source of sources) {
@@ -108,6 +115,8 @@ test("validates word-family fixtures and their source registry contract", () => 
       assert(entry.senseRef.length > 0);
       assert(Array.isArray(entry.sourceRefs) && entry.sourceRefs.length > 0);
       assert(entry.sourceRefs.every((sourceRef) => sourceIds.has(sourceRef)));
+      const allowedSourceClasses = verificationSourceClasses[entry.verificationClass];
+      assert(entry.sourceRefs.every((sourceRef) => allowedSourceClasses.has(sourceById.get(sourceRef).sourceClass)));
     }
   }
 
