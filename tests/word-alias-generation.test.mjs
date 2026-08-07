@@ -117,10 +117,40 @@ test("collision policy separates canonical exclusion, duplicate collapse, and mu
   const duplicate = [fixture[0], { ...fixture[0] }];
   const index = buildAliasSearchIndex(duplicate, { words, allowCanonicalCollisions: true });
   assert.equal(index.size, 1);
+  assert.equal(buildAliasSearchIndex([fixture[0]], { words }).size, 0);
   assert.throws(
     () => buildAliasSearchIndex(fixture, { words }),
     /multiple canonical IDs/
   );
+});
+
+test("generation rejects multi-target aliases even on canonical-term collisions", () => {
+  const words = readJson("data/words.json").words;
+  const registry = readJson("data/source-registry.json");
+  const overrides = readJson("data/word-family-overrides.json");
+  const collisionOverrides = [
+    ...overrides,
+    { ...overrides[0], canonicalTerm: "leave", alias: "left", senseRef: "fixture:leave:left", allocationOrder: 101 },
+    { ...overrides[0], canonicalTerm: "left", alias: "left", senseRef: "fixture:left:left", allocationOrder: 102 }
+  ];
+
+  assert.throws(
+    () => generateAliasPayload({ words, overrides: collisionOverrides, registry }),
+    /multiple canonical IDs.*left/
+  );
+});
+
+test("payload verification and relation stats are tamper-resistant", () => {
+  const words = readJson("data/words.json").words;
+  const payload = readJson("data/word-aliases.json");
+
+  const unverified = structuredClone(payload);
+  unverified.aliases[0].verified = false;
+  assert(validateAliasPayload(unverified, { words }).errors.some((error) => error.includes("verified must be true")));
+
+  const incorrectStats = structuredClone(payload);
+  incorrectStats.stats.inflection += 1;
+  assert(validateAliasPayload(incorrectStats, { words }).errors.some((error) => error.includes("stats.inflection")));
 });
 
 test("generation output is deterministic across consecutive writes", async () => {

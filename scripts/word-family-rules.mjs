@@ -14,12 +14,16 @@ export function normalizeAlias(value) {
   return normalizeEnglish(String(value ?? ""));
 }
 
+function compareStrings(left, right) {
+  return left < right ? -1 : left > right ? 1 : 0;
+}
+
 export function stableSortAliases(entries) {
   return [...entries].sort((left, right) =>
-    normalizeAlias(left.alias).localeCompare(normalizeAlias(right.alias), "en") ||
+    compareStrings(normalizeAlias(left.alias), normalizeAlias(right.alias)) ||
     left.canonicalId - right.canonicalId ||
-    left.relation.localeCompare(right.relation) ||
-    left.senseRef.localeCompare(right.senseRef)
+    compareStrings(left.relation, right.relation) ||
+    compareStrings(left.senseRef, right.senseRef)
   );
 }
 
@@ -137,19 +141,27 @@ function metadataKey(entry) {
 export function buildAliasSearchIndex(entries, { words = [], allowCanonicalCollisions = false } = {}) {
   const canonicalKeys = new Set(words.map((word) => normalizeAlias(word.word)));
   const canonicalLookup = buildCanonicalLookup(words);
-  const byAlias = new Map();
+  const candidatesByAlias = new Map();
   for (const entry of entries ?? []) {
     const alias = normalizeAlias(entry.alias);
-    if (!alias || (!allowCanonicalCollisions && canonicalKeys.has(alias))) continue;
+    if (!alias) continue;
     const canonicalId = entry.canonicalId ?? canonicalLookup.get(normalizeAlias(entry.canonicalTerm))?.id;
-    const existing = byAlias.get(alias);
-    if (!existing) {
-      byAlias.set(alias, canonicalId === undefined ? entry : { ...entry, canonicalId });
-      continue;
-    }
-    if (existing.canonicalId !== canonicalId) throw new Error(`alias ${alias} maps to multiple canonical IDs`);
     const candidate = canonicalId === undefined ? entry : { ...entry, canonicalId };
-    if (metadataKey(existing) !== metadataKey(candidate)) throw new Error(`alias ${alias} has conflicting metadata`);
+    const candidates = candidatesByAlias.get(alias) ?? [];
+    candidates.push(candidate);
+    candidatesByAlias.set(alias, candidates);
+  }
+
+  const byAlias = new Map();
+  for (const [alias, candidates] of candidatesByAlias) {
+    const targetIds = new Set(candidates.map((entry) => entry.canonicalId));
+    if (targetIds.size > 1) throw new Error(`alias ${alias} maps to multiple canonical IDs`);
+    if (!allowCanonicalCollisions && canonicalKeys.has(alias)) continue;
+    const [first, ...duplicates] = candidates;
+    for (const duplicate of duplicates) {
+      if (metadataKey(first) !== metadataKey(duplicate)) throw new Error(`alias ${alias} has conflicting metadata`);
+    }
+    byAlias.set(alias, first);
   }
   return byAlias;
 }
@@ -158,6 +170,7 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
   const errors = [];
   if (payload?.schemaVersion !== 1) errors.push("schemaVersion must be 1");
   if (payload?.policyVersion !== "kice-2022-word-family-v1") errors.push("policyVersion is invalid");
+  const expectedStats = { total: payload?.aliases?.length ?? 0, inflection: 0, derivation: 0, "explicit-form": 0, "related-form": 0 };
   const canonicalIds = new Set(words.map((word) => word.id));
   const sourceRefs = (payload?.aliases ?? []).flatMap((entry) => entry.sourceRefs ?? []);
   const sourceValidation = validateSourceRegistry(payload?.sources, { referencedSourceIds: sourceRefs, requireWordApproval: true });
@@ -174,6 +187,8 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
       errors.push(`aliases[${index}].canonicalId is unresolved`);
     }
     if (!RELATIONS.has(entry?.relation)) errors.push(`aliases[${index}].relation is invalid`);
+    if (entry?.verified !== true) errors.push(`aliases[${index}].verified must be true`);
+    if (RELATIONS.has(entry?.relation)) expectedStats[entry.relation] += 1;
     if (!VERIFICATION_CLASSES.has(entry?.verificationClass)) errors.push(`aliases[${index}].verificationClass is invalid`);
     if (!Array.isArray(entry?.partOfSpeech) || entry.partOfSpeech.length === 0) errors.push(`aliases[${index}].partOfSpeech is empty`);
     if (!Array.isArray(entry?.sourceRefs) || entry.sourceRefs.length === 0) errors.push(`aliases[${index}].sourceRefs is empty`);
@@ -188,6 +203,9 @@ export function validateAliasPayload(payload, { words = [] } = {}) {
     if (entry?.normalizedAlias !== key) errors.push(`aliases[${index}].normalizedAlias is not normalized`);
     if (seen.has(key)) errors.push(`aliases[${index}] duplicates normalized alias ${key}`);
     seen.add(key);
+  }
+  for (const [key, expected] of Object.entries(expectedStats)) {
+    if (payload?.stats?.[key] !== expected) errors.push(`stats.${key} must equal ${expected}`);
   }
   return { errors };
 }

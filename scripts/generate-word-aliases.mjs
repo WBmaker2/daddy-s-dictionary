@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 
 import {
   buildAliasSearchIndex,
+  detectAliasCollisions,
   normalizeAlias,
   stableSortAliases,
   validateAliasOverrides,
@@ -21,6 +22,10 @@ export function generateAliasPayload({ words, overrides, registry }) {
     ...entry,
     canonicalId: validation.canonicalLookup.get(normalizeAlias(entry.canonicalTerm)).id
   }));
+  const collisions = detectAliasCollisions(resolved, { words });
+  if (collisions.multiTargetAliases.length > 0) {
+    throw new Error(`aliases map to multiple canonical IDs: ${collisions.multiTargetAliases.join(", ")}`);
+  }
   const index = buildAliasSearchIndex(resolved, { words });
   const aliases = stableSortAliases([...index.values()]).map((entry) => ({
     alias: entry.alias,
