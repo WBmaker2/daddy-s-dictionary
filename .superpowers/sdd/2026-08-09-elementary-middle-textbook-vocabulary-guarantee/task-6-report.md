@@ -47,7 +47,7 @@ This section supersedes earlier intermediate review snapshots. The final review 
 - Final provenance code/test commits: `0425985`, `c172c0b`, `c75c38b`, `62c2306`.
 - Final review P1/P2 code/test commit: `e618fe6`.
 - Whole-branch corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
-- Whole-branch corrective report SHA-256: `35a19527f75c62b9136c92a0b3e73df4fd027d593bc0f34d6199cdbb13af65e2`.
+- Whole-branch corrective report SHA-256: `c8bbd1d85a5fecd0bb548be64e08529707aaaa9cccfd2f96131f88445da424c8`.
 
 ## Scope Guard
 
