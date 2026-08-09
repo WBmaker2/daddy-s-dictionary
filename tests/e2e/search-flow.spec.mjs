@@ -50,7 +50,7 @@ test("keeps the search-first dictionary flow accessible", async ({ page }) => {
   await expect(page.locator(".word-title").first()).toHaveText("asset");
 
   await searchInput.fill("a");
-  await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,597");
+  await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,613");
   await page.getByRole("button", { name: "결과 12개 더 보기" }).click();
   await expect(page.locator(".result-card")).toHaveCount(18);
 
@@ -76,6 +76,31 @@ test("shows canonical cards and one alias match note", async ({ page }) => {
   await searchInput.fill("student");
   await expect(page.locator(".word-title").first()).toHaveText("study");
   await expect(page.locator(".match-note").first()).toContainText("대표형: study");
+});
+
+test("searches school-core calendar vocabulary case-insensitively", async ({ page }) => {
+  await waitForDictionary(page);
+  const searchInput = page.getByLabel("검색어");
+
+  for (const query of ["january", "January", "JANUARY"]) {
+    await searchInput.fill(query);
+    await expect(page.locator(".word-title").first()).toHaveText("january");
+    await expect(page.locator(".word-title").first().locator("xpath=ancestor::*[contains(@class, 'result-card')]")).toContainText("1월");
+    await expect(page.locator(".school-core-badge").first()).toHaveText("초등 기초 보강");
+    await expect(page.locator(".textbook-badge")).toHaveCount(0);
+  }
+});
+
+test("keeps school-core terms in elementary and middle filters", async ({ page }) => {
+  await waitForDictionary(page);
+  const searchInput = page.getByLabel("검색어");
+  const category = page.getByLabel("카테고리");
+
+  await searchInput.fill("january");
+  await category.selectOption("elementary");
+  await expect(page.locator(".word-title").first()).toHaveText("january");
+  await category.selectOption("middle");
+  await expect(page.locator(".word-title").first()).toHaveText("january");
 });
 
 test("supports one textbook filter and honest coverage status", async ({ page }) => {
@@ -220,7 +245,7 @@ test("keeps the mobile first screen compact without horizontal overflow", async 
     const searchInput = page.getByLabel("검색어");
     const infoDetails = page.locator(".info-details");
     await searchInput.fill("a");
-    await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,597");
+    await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,613");
     await page.getByText("사전 정보 보기").click();
     await expect(infoDetails).toHaveAttribute("open", "");
 

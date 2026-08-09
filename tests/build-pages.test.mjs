@@ -63,6 +63,8 @@ function createFixtureProject(rootDir) {
   writeFile(rootDir, "data/words.json", '{\n  "words": []\n}\n');
   writeFile(rootDir, "data/supplemental-words.json", '{\n  "words": []\n}\n');
   writeFile(rootDir, "data/textbook-expressions.json", '{\n  "words": []\n}\n');
+  writeFile(rootDir, "data/school-core-words.json", '{\n  "words": []\n}\n');
+  writeFile(rootDir, "data/source-registry.json", '{\n  "sources": [],\n  "artifacts": []\n}\n');
   writeFile(rootDir, "data/example-sentences.json", '{\n  "items": []\n}\n');
   writeFile(rootDir, "data/nested/extra.json", '{\n  "nested": true\n}\n');
   writeFile(rootDir, "data/notes.txt", "keep this asset byte-for-byte\n");
@@ -91,6 +93,8 @@ test("build-pages minifies deployment data JSON without changing payloads or oth
     "data/words.json",
     "data/supplemental-words.json",
     "data/textbook-expressions.json",
+    "data/school-core-words.json",
+    "data/source-registry.json",
     "data/example-sentences.json",
     "data/nested/extra.json"
   ]) {
@@ -322,6 +326,8 @@ test("actual build copies and versions Task 6 coverage assets", () => {
   assert.equal(fs.existsSync(path.join(outputRoot, "styles/coverage.css")), true);
   assert.equal(fs.existsSync(path.join(outputRoot, "data/textbook-words.json")), true);
   assert.equal(fs.existsSync(path.join(outputRoot, "data/coverage-manifest.json")), true);
+  assert.equal(fs.existsSync(path.join(outputRoot, "data/school-core-words.json")), true);
+  assert.equal(fs.existsSync(path.join(outputRoot, "data/source-registry.json")), true);
   assert.match(builtIndex, new RegExp(escapeRegExp(`./styles/coverage.css?v=${version}`)));
   assert.match(builtApp, new RegExp(escapeRegExp(`./data/textbook-words.json?v=${version}`)));
   assert.match(builtApp, new RegExp(escapeRegExp(`./data/coverage-manifest.json?v=${version}`)));
@@ -329,7 +335,9 @@ test("actual build copies and versions Task 6 coverage assets", () => {
   for (const assetPath of [
     "./styles/coverage.css",
     "./data/textbook-words.json",
-    "./data/coverage-manifest.json"
+    "./data/coverage-manifest.json",
+    "./data/school-core-words.json",
+    "./data/source-registry.json"
   ]) {
     assert.match(builtSw, new RegExp(escapeRegExp(assetPath)));
   }

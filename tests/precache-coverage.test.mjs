@@ -26,6 +26,8 @@ test("service worker required precache covers offline dictionary data and runtim
     "./data/words.json",
     "./data/word-aliases.json",
     "./data/coverage-manifest.json",
+    "./data/school-core-words.json",
+    "./data/source-registry.json",
     "./styles/coverage.css"
   ]) {
     assert.equal(requiredSet.has(asset), true, `${asset} must be required for offline use`);
@@ -36,6 +38,8 @@ test("service worker required precache covers offline dictionary data and runtim
   }
   assert.match(source, /OPTIONAL_ASSET_SOURCE_PATHS/);
   assert.equal(requiredSet.has("./data/textbook-words.json"), false);
+  assert.equal(requiredSet.has("./data/school-core-words.json"), true);
+  assert.equal(requiredSet.has("./data/source-registry.json"), true);
 });
 
 test("built precache assets are copied and pinned to one release version", () => {
@@ -56,5 +60,7 @@ test("built precache assets are copied and pinned to one release version", () =>
     }
   }
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/textbook-words.json")), true);
+  assert.equal(fs.existsSync(path.join(outputDirectory, "data/school-core-words.json")), true);
+  assert.equal(fs.existsSync(path.join(outputDirectory, "data/source-registry.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "styles/coverage.css")), true);
 });

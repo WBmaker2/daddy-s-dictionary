@@ -22,6 +22,7 @@ const REQUIRED_ASSET_PATHS = [
   "./lib/dom-contract.js",
   "./lib/dictionary-runtime-metadata.js",
   "./lib/coverage-summary.js",
+  "./lib/coverage-index.js",
   "./lib/dictionary-logic.js",
   "./lib/load-recovery.js",
   "./lib/live-announcer.js",
@@ -33,7 +34,9 @@ const REQUIRED_ASSET_PATHS = [
   "./lib/status-regions.js",
   "./data/words.json",
   "./data/word-aliases.json",
-  "./data/coverage-manifest.json"
+  "./data/coverage-manifest.json",
+  "./data/school-core-words.json",
+  "./data/source-registry.json"
 ];
 const OPTIONAL_ASSET_SOURCE_PATHS = [
   "./data/textbook-words.json",
