@@ -28,6 +28,7 @@ function validateTextbook(textbook, words, registry, errors) {
       else {
         if (source.licenseStatus !== "verified") errors.push(`textbook entry ${entry.id} ${field} source ${ref} is not verified`);
         if (!source.approvedFor?.includes(approvedFor)) errors.push(`textbook entry ${entry.id} ${field} source ${ref} is not approved for ${approvedFor}`);
+        if (source.sourceClass !== "textbook") errors.push(`textbook entry ${entry.id} ${field} source ${ref} is not a textbook source`);
       }
     }
   };

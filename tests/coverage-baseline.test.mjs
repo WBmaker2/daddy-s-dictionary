@@ -25,6 +25,17 @@ test("freezes the approved vocabulary coverage counts", () => {
   assert.equal(report.textbookExpressions, 82);
   assert.equal(report.mergedUnique, 3516);
   assert.deepEqual(report.examples, { covered: 3516, total: 3516 });
+  assert.deepEqual(report.schoolCoreCoverage, {
+    requiredTotal: 90,
+    searchableTotal: 90,
+    termCoverageRatio: 1,
+    status: "ready",
+    elementary: { required: 90, searchable: 90 },
+    middle: { required: 90, searchable: 90 }
+  });
+  assert.equal(report.textbookScopeCoverage.status, "unavailable");
+  assert.equal(report.textbookScopeCoverage.artifactCount, 0);
+  assert.equal(report.textbookScopeCoverage.termCount, 0);
   assert.equal(report.forms, 4046);
   assert.equal(report.entriesWithExtraForms, 415);
   assert.equal(report.extraForms, 530);

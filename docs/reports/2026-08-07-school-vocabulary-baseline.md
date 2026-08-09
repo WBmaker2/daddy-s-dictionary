@@ -1,9 +1,10 @@
 # 학교 어휘 기준선 보고서
 
-- 기준선 입력 fingerprint: a59978941ac32698ea4db67dc81777b66ebd406d37b3a144bec744e7b713373a
+- 기준선 입력 fingerprint: f88abe8069ebfb5a3e7fd819a56a10d5d950350f837fca341ad69bcd11bc9953
 - 기본 어휘: 3000개 (초등 800, 중등 1200, 고등 1000)
 - 보강 어휘: 407개
 - 교과서 표현: 82개
+- school-core 기준선: 90개 (검색 가능 90, 초등 90/90, 중등 90/90, ready)
 - alias coverage added: 20개 (official 18, dictionary-verified 2, product-policy 0)
 - 교과서 scope: unavailable (0 artifact, 0 term)
 

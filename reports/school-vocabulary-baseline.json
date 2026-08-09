@@ -1,5 +1,5 @@
 {
-  "inputFingerprint": "a59978941ac32698ea4db67dc81777b66ebd406d37b3a144bec744e7b713373a",
+  "inputFingerprint": "f88abe8069ebfb5a3e7fd819a56a10d5d950350f837fca341ad69bcd11bc9953",
   "inputs": [
     {
       "path": "data/words.json",
@@ -18,8 +18,8 @@
     },
     {
       "path": "data/example-sentences.json",
-      "sha256": "66430151fda0939504834b288baa5a49f0cfb281e083fd07f2c47e368541b057",
-      "bytes": 271492
+      "sha256": "54c29ff57b3b2b27860c9ee755650f1cffe57b760870dd5ef4526b0c43f7198c",
+      "bytes": 273534
     },
     {
       "path": "data/word-aliases.json",
@@ -32,14 +32,19 @@
       "bytes": 105
     },
     {
+      "path": "data/school-core-words.json",
+      "sha256": "b6d2e3d431e6f99807486a4f5b9cfe4bda71c73b4eb4f1c65c0adafc31b60ca5",
+      "bytes": 95645
+    },
+    {
       "path": "data/coverage-manifest.json",
       "sha256": "9bcc96282acc90ea62f958adc7ecfc366deedf1cd8d1a1c9a5a7965480e3ebc0",
       "bytes": 369
     },
     {
       "path": "data/source-registry.json",
-      "sha256": "e045fa73234ea2d38c4c9fd0e46b45c3424031c8f54d0e1dd324629a25d0ce8d",
-      "bytes": 1256
+      "sha256": "cff98ac203af046fa4f38b25db851ab3475ddb8e70709f87e773979eec28ecbd",
+      "bytes": 2656
     }
   ],
   "sourceList": [
@@ -56,13 +61,28 @@
       "name": "표준국어대사전 기반 영어 학습 사전 확인 자료",
       "url": "https://krdict.korean.go.kr/",
       "sourceClass": "dictionary"
+    },
+    {
+      "id": "school-core-policy-v1",
+      "registryId": "school-core-policy-v1",
+      "name": "초·중등 기초 어휘 기준선 정책 v1",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-policy-v1.md",
+      "sourceClass": "product-policy"
+    },
+    {
+      "id": "school-core-authored-content-v1",
+      "registryId": "school-core-authored-content-v1",
+      "name": "학교 기초 어휘 authored fallback content v1",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-authored-content-v1.md",
+      "sourceClass": "product-policy"
     }
   ],
   "files": {
     "base": 3000,
     "supplemental": 407,
     "textbookExpressions": 82,
-    "examples": 3489
+    "examples": 3516,
+    "schoolCore": 90
   },
   "canonical": {
     "total": 3000,
@@ -72,21 +92,58 @@
   },
   "supplemental": 407,
   "textbookExpressions": 82,
-  "mergedUnique": 3489,
-  "examples": {
-    "covered": 3489,
-    "total": 3489
+  "schoolCore": {
+    "total": 90,
+    "elementary": 90,
+    "middle": 90,
+    "newRecords": 27,
+    "domains": {
+      "action": 8,
+      "calendar": 32,
+      "classroom": 6,
+      "color": 6,
+      "daily-life": 5,
+      "family": 6,
+      "number": 4,
+      "place": 5,
+      "state": 6,
+      "transport": 5,
+      "weather": 7
+    },
+    "missingRequiredTerms": [],
+    "missingRequiredTermsByLevel": {
+      "elementary": [],
+      "middle": []
+    },
+    "duplicateTerms": []
   },
-  "forms": 4019,
+  "schoolCoreCoverage": {
+    "requiredTotal": 90,
+    "searchableTotal": 90,
+    "termCoverageRatio": 1,
+    "status": "ready",
+    "elementary": {
+      "required": 90,
+      "searchable": 90
+    },
+    "middle": {
+      "required": 90,
+      "searchable": 90
+    }
+  },
+  "mergedUnique": 3516,
+  "examples": {
+    "covered": 3516,
+    "total": 3516
+  },
+  "forms": 4046,
   "entriesWithExtraForms": 415,
   "extraForms": 530,
   "unmatchedBaseDictionaryEntries": 168,
   "missingGlosses": 0,
   "normalizedDuplicateKeys": [],
   "representativeMissingFamilyCandidates": [
-    "is",
-    "teacher",
-    "student"
+    "is"
   ],
   "aliasCoverage": {
     "total": 20,
@@ -119,6 +176,15 @@
       }
     ],
     "total": 0
+  },
+  "textbookScopeCoverage": {
+    "status": "unavailable",
+    "artifactCount": 0,
+    "expectedArtifactCount": 0,
+    "termCount": 0,
+    "expectedTermCount": 0,
+    "termCoverageRatio": 0,
+    "unavailableReason": "승인된 공개 교과서 artifact가 아직 등록되지 않았습니다."
   },
   "unavailableSourceCaveat": "교과서 원문과 승인된 artifact가 등록되지 않아 현재 교과서 범위는 확인 불가입니다.",
   "coverageBasis": "커버리지는 등록된 artifact 범위만 계산하며 모든 출판사 교과서의 완전성을 의미하지 않습니다.",

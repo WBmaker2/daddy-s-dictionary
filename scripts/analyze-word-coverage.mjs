@@ -118,6 +118,10 @@ function buildReport(rootDir = process.cwd()) {
       .map(([term]) => term)
       .sort()
   ]));
+  const schoolCoreSearchableTerms = getEntries(schoolCore).filter((entry) => {
+    const keywords = new Set((entry.searchKeywords?.english ?? []).map(normalizedWordKey));
+    return keywords.has(normalizedWordKey(entry.word)) && (entry.forms ?? []).every((form) => keywords.has(normalizedWordKey(form)));
+  });
   const forms = merged.flatMap((entry) => entry.forms ?? []);
   const extraForms = merged.flatMap((entry) =>
     (entry.forms ?? []).filter((form) => normalizedWordKey(form) !== normalizedWordKey(entry.word))
@@ -157,6 +161,20 @@ function buildReport(rootDir = process.cwd()) {
       missingRequiredTermsByLevel,
       duplicateTerms: collectDuplicateKeys({ schoolCore: getEntries(schoolCore) })
     },
+    schoolCoreCoverage: {
+      requiredTotal: requiredSchoolCore.size,
+      searchableTotal: schoolCoreSearchableTerms.length,
+      termCoverageRatio: requiredSchoolCore.size ? schoolCoreSearchableTerms.length / requiredSchoolCore.size : 0,
+      status: schoolCoreSearchableTerms.length === requiredSchoolCore.size ? "ready" : "incomplete",
+      elementary: {
+        required: [...requiredSchoolCore.values()].filter((entry) => entry.schoolLevels.includes("elementary")).length,
+        searchable: schoolCoreSearchableTerms.filter((entry) => entry.schoolCoreLevels?.includes("elementary")).length
+      },
+      middle: {
+        required: [...requiredSchoolCore.values()].filter((entry) => entry.schoolLevels.includes("middle")).length,
+        searchable: schoolCoreSearchableTerms.filter((entry) => entry.schoolCoreLevels?.includes("middle")).length
+      }
+    },
     mergedUnique: new Set(merged.map((entry) => normalizedWordKey(entry.word))).size,
     examples: {
       covered: merged.filter((entry) => exampleIds.has(entry.id)).length,
@@ -188,6 +206,15 @@ function buildReport(rootDir = process.cwd()) {
       })),
       total: textbook.words?.length ?? 0
     },
+    textbookScopeCoverage: {
+      status: manifest.scopes.some((scope) => scope.status === "unavailable") ? "unavailable" : "available",
+      artifactCount: manifest.scopes.reduce((sum, scope) => sum + (scope.coveredArtifacts ?? 0), 0),
+      expectedArtifactCount: manifest.scopes.reduce((sum, scope) => sum + (scope.expectedArtifacts ?? 0), 0),
+      termCount: manifest.scopes.reduce((sum, scope) => sum + (scope.coveredTermCount ?? 0), 0),
+      expectedTermCount: manifest.scopes.reduce((sum, scope) => sum + (scope.expectedTermCount ?? 0), 0),
+      termCoverageRatio: manifest.scopes.length ? manifest.scopes.reduce((sum, scope) => sum + (scope.termCoverageRatio ?? 0), 0) / manifest.scopes.length : 0,
+      unavailableReason: manifest.scopes.find((scope) => scope.status === "unavailable")?.note ?? null
+    },
     unavailableSourceCaveat: "교과서 원문과 승인된 artifact가 등록되지 않아 현재 교과서 범위는 확인 불가입니다.",
     coverageBasis: "커버리지는 등록된 artifact 범위만 계산하며 모든 출판사 교과서의 완전성을 의미하지 않습니다.",
     nextImportableScope: {
@@ -208,6 +235,7 @@ export function renderBaselineMarkdown(report) {
     `- 기본 어휘: ${report.canonical.total}개 (초등 ${report.canonical.elementary}, 중등 ${report.canonical.middle}, 고등 ${report.canonical.high})`,
     `- 보강 어휘: ${report.supplemental}개`,
     `- 교과서 표현: ${report.textbookExpressions}개`,
+    `- school-core 기준선: ${report.schoolCoreCoverage.requiredTotal}개 (검색 가능 ${report.schoolCoreCoverage.searchableTotal}, 초등 ${report.schoolCoreCoverage.elementary.searchable}/${report.schoolCoreCoverage.elementary.required}, 중등 ${report.schoolCoreCoverage.middle.searchable}/${report.schoolCoreCoverage.middle.required}, ${report.schoolCoreCoverage.status})`,
     `- alias coverage added: ${report.aliasCoverage.total}개 (official ${report.aliasCoverage.byVerificationClass.official}, dictionary-verified ${report.aliasCoverage.byVerificationClass["dictionary-verified"]}, product-policy ${report.aliasCoverage.byVerificationClass["product-policy"]})`,
     `- 교과서 scope: ${report.textbookScope.status} (${scope?.expectedArtifacts ?? 0} artifact, ${scope?.expectedTermCount ?? 0} term)`,
     "",

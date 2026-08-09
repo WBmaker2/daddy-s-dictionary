@@ -87,3 +87,78 @@ test("strict validation rejects a school-core content source ref outside the reg
   assert.equal(result.ok, false);
   assert(result.errors.some((error) => /content source not-in-source-registry is unknown/i.test(error)));
 });
+
+function copyRepositoryFixture(prefix) {
+  const root = path.resolve(import.meta.dirname, "..");
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), prefix));
+  fs.cpSync(path.join(root, "data"), path.join(tempRoot, "data"), { recursive: true });
+  fs.cpSync(path.join(root, "tests", "fixtures"), path.join(tempRoot, "tests", "fixtures"), { recursive: true });
+  return tempRoot;
+}
+
+test("strict loading requires both school-core inventory and generated output", () => {
+  for (const relativePath of ["data/school-core-vocabulary.json", "data/school-core-words.json"]) {
+    const tempRoot = copyRepositoryFixture("check-school-core-required-");
+    fs.rmSync(path.join(tempRoot, relativePath));
+    assert.throws(() => loadRepositoryData({ rootDir: tempRoot, mode: "strict" }), /Missing required data file/);
+  }
+});
+
+test("strict validation compares school-core terms, metadata, stats, and content provenance", () => {
+  const mutations = [
+    {
+      label: "required term",
+      mutate: (inventory, output) => { output.words = output.words.filter((word) => word.word !== "january"); },
+      pattern: /required term january is missing from output/i
+    },
+    {
+      label: "level",
+      mutate: (inventory) => { inventory.terms[0].schoolLevels = ["high"]; },
+      pattern: /only elementary or middle|stats\.elementary mismatch/i
+    },
+    {
+      label: "grade",
+      mutate: (inventory) => { inventory.terms[0].gradeRefs = ["10"]; },
+      pattern: /grades 3 through 9/i
+    },
+    {
+      label: "domain",
+      mutate: (inventory) => { inventory.terms[0].domain = "science"; },
+      pattern: /domain is unsupported/i
+    },
+    {
+      label: "stats",
+      mutate: (inventory) => { inventory.stats.total -= 1; },
+      pattern: /stats\.total mismatch/i
+    },
+    {
+      label: "content source",
+      mutate: (inventory, output) => { output.words[0].contentSourceRefs.example = ["unknown-content-source"]; },
+      pattern: /content source unknown-content-source is unknown/i
+    }
+  ];
+
+  for (const { mutate, pattern } of mutations) {
+    const tempRoot = copyRepositoryFixture("check-school-core-mutation-");
+    const inventoryPath = path.join(tempRoot, "data/school-core-vocabulary.json");
+    const outputPath = path.join(tempRoot, "data/school-core-words.json");
+    const inventory = JSON.parse(fs.readFileSync(inventoryPath, "utf8"));
+    const output = JSON.parse(fs.readFileSync(outputPath, "utf8"));
+    mutate(inventory, output);
+    fs.writeFileSync(inventoryPath, `${JSON.stringify(inventory, null, 2)}\n`);
+    fs.writeFileSync(outputPath, `${JSON.stringify(output, null, 2)}\n`);
+    const result = validateDataSet(loadRepositoryData({ rootDir: tempRoot, mode: "strict" }));
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => pattern.test(error)), `${pattern} was not reported: ${result.errors.join(" | ")}`);
+  }
+});
+
+test("partial mode keeps complete school-core checks while textbook scope stays unavailable", () => {
+  const dataset = loadRepositoryData({ rootDir: path.resolve(import.meta.dirname, ".."), mode: "partial" });
+  const result = validateDataSet(dataset);
+  assert.equal(result.ok, true);
+  assert.equal(result.summary.schoolCoreCoverage.status, "ready");
+  assert.equal(result.summary.schoolCoreCoverage.termCoverageRatio, 1);
+  assert.equal(result.summary.textbookScopeCoverage.status, "unavailable");
+  assert.equal(result.summary.textbookScopeCoverage.expectedArtifactCount, 0);
+});

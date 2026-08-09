@@ -26,7 +26,7 @@ export const DEFAULT_EXPECTED_STATS = {
   exampleSentences: { total: 3516, elementary: 800, middle: 1227, high: 1000, supplemental: 407, "elementary-expressions": 50, "middle-expressions": 32 },
   textbookWords: { total: 0, textbook: 0 }
 };
-export const DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS = { base: 1, supplemental: 1, textbookExpressions: 1 };
+export const DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS = { base: 1, supplemental: 1, textbookExpressions: 1, schoolCore: 1 };
 
 export function isPlainObject(value) { return value !== null && typeof value === "object" && !Array.isArray(value); }
 export function isPositiveInteger(value) { return Number.isInteger(value) && value > 0; }

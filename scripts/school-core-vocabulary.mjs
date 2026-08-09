@@ -175,6 +175,7 @@ export function validateSchoolCoreWordsPayload(payload, { registry, rootDir = pr
     else if (source.licenseStatus !== "verified") errors.push(`school-core words source ${sourceId} is not verified`);
   }
   const ids = new Set();
+  const terms = new Set();
   for (const [index, word] of payload.words.entries()) {
     if (!word || typeof word !== "object" || Array.isArray(word)) {
       errors.push(`words[${index}] must be an object`);
@@ -183,11 +184,21 @@ export function validateSchoolCoreWordsPayload(payload, { registry, rootDir = pr
     if (!Number.isInteger(word.id) || word.id <= 0) errors.push(`words[${index}].id must be positive`);
     if (ids.has(word.id)) errors.push(`words[${index}] duplicates id ${word.id}`);
     ids.add(word.id);
+    const normalizedTerm = normalizeSchoolCoreTerm(word.word);
+    if (!normalizedTerm) errors.push(`words[${index}].word must be non-empty`);
+    if (terms.has(normalizedTerm)) errors.push(`words[${index}] duplicates normalized term ${normalizedTerm}`);
+    terms.add(normalizedTerm);
     for (const field of ["word", "pronunciationIpa", "exampleSentence"]) if (typeof word[field] !== "string" || !word[field].trim()) errors.push(`words[${index}].${field} is required`);
     for (const field of ["koreanGlosses", "koreanDefinitions", "schoolCoreLevels", "gradeRefs", "sourceRefs"]) if (!nonEmptyStrings(word[field])) errors.push(`words[${index}].${field} must be non-empty`);
+    if (!nonEmptyStrings(word.forms)) errors.push(`words[${index}].forms must be non-empty`);
+    if (!word.searchKeywords || !nonEmptyStrings(word.searchKeywords.english) || !nonEmptyStrings(word.searchKeywords.korean)) errors.push(`words[${index}].searchKeywords must contain non-empty english and korean arrays`);
+    if (word.schoolCoreLevels?.some((level) => !SCHOOL_CORE_LEVELS.has(level))) errors.push(`words[${index}].schoolCoreLevels contains an unsupported level`);
+    if (word.gradeRefs?.some((grade) => !SCHOOL_CORE_GRADES.has(grade))) errors.push(`words[${index}].gradeRefs contains an unsupported grade`);
+    if (!SCHOOL_CORE_DOMAINS.has(word.domain)) errors.push(`words[${index}].domain is unsupported`);
     if (word.sourceTier !== "school-core") errors.push(`words[${index}].sourceTier must be school-core`);
     if (!Array.isArray(word.evidenceClass) || !word.evidenceClass.includes("school-core-policy")) errors.push(`words[${index}].evidenceClass must include school-core-policy`);
-    validateOutputSourceRefs(word, index, sourceById, errors, { requireContentRefs: !existingWordIds.has(word.id) });
+    if (!word.sourceRefs?.includes(SCHOOL_CORE_POLICY_SOURCE_ID)) errors.push(`words[${index}].sourceRefs must include ${SCHOOL_CORE_POLICY_SOURCE_ID}`);
+    validateOutputSourceRefs(word, index, sourceById, errors, { requireContentRefs: true });
   }
   if (!payload.stats || payload.stats.total !== payload.words.length) errors.push("school-core words stats.total must match words length");
   return errors;

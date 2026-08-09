@@ -63,6 +63,26 @@ test("textbook words cannot collide with canonical normalized terms", () => {
   assert(result.errors.some((error) => /collides with canonical word/i.test(error)));
 });
 
+test("product-policy school-core evidence cannot be accepted as textbook provenance", () => {
+  const source = {
+    id: "school-core-policy-v1", registryId: "school-core-policy-v1", title: "Policy", sourceClass: "product-policy",
+    publisher: "Fixture", url: "https://example.invalid/policy", retrievalMethod: "fixture", retrievedAt: "2026-08-07",
+    licenseStatus: "verified", approvedFor: ["word", "meaning", "pronunciation", "example"],
+    permissionEvidence: { type: "public-url", ref: "https://example.invalid/policy" }
+  };
+  const result = validateCoverageData({
+    manifest: { schemaVersion: 1, scopes: [{ scopeId: "scope-a", status: "unavailable", artifacts: [], termInventory: [], coverage: [], expectedArtifacts: 0, coveredArtifacts: 0, coverageRatio: 0, expectedTermCount: 0, coveredTermCount: 0, termCoverageRatio: 0 }] },
+    registry: { schemaVersion: 1, sources: [source] },
+    textbook: {
+      schemaVersion: 1,
+      stats: { total: 1, textbook: 1 },
+      words: [{ id: 4000, word: "lantern", category: "textbook", schoolLevels: ["elementary"], gradeRefs: ["5"], sourceRefs: [source.id], contentSourceRefs: { meaning: [source.id], pronunciation: [source.id], example: [source.id] } }]
+    },
+    words: []
+  });
+  assert(result.errors.some((error) => /not a textbook source/i.test(error)));
+});
+
 test("manifest sources must match the authoritative registry", () => {
   const registry = readJson("data/source-registry.json");
   const manifest = { schemaVersion: 1, sources: [{ ...registry.sources[0], sourceClass: "dictionary" }], scopes: [] };

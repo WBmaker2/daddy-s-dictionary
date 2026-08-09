@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS, validateDataSet } from "../scripts/data-validation.mjs";
+import { DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS, loadRepositoryData, validateDataSet } from "../scripts/data-validation.mjs";
 import { createDictionary, createExamplePayload, createWord } from "./helpers/check-data-fixtures.mjs";
 
 test("validateDataSet returns errors instead of throwing for malformed word payloads", () => {
@@ -163,87 +163,20 @@ test("strict mode requires complete example coverage for every committed source"
   assert.deepEqual(DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS, {
     base: 1,
     supplemental: 1,
-    textbookExpressions: 1
+    textbookExpressions: 1,
+    schoolCore: 1
   });
 });
 
 test("validateDataSet applies default strict example coverage thresholds", () => {
-  const baseWords = [
-    createWord({ id: 1, category: "elementary" }),
-    createWord({ id: 2, category: "middle" }),
-    createWord({ id: 3, category: "high" })
-  ];
-  const supplementalWords = [
-    createWord({ id: 3001, category: "supplemental", speakText: "run up" }),
-    createWord({ id: 3002, category: "supplemental", speakText: "run out" })
-  ];
-  const expressionWords = [
-    createWord({ id: 3408, category: "elementary-expressions", speakText: "Good morning" })
-  ];
-
-  const result = validateDataSet({
-    mode: "strict",
-    base: createDictionary(baseWords, {
-      total: 3,
-      elementary: 1,
-      middle: 1,
-      high: 1,
-      dictUnmatched: 3,
-      missingGlosses: 0
-    }),
-    supplemental: createDictionary(supplementalWords, {
-      total: 2,
-      supplemental: 2
-    }),
-    textbookExpressions: createDictionary(expressionWords, {
-      total: 1,
-      "elementary-expressions": 1
-    }),
-    exampleSentences: createExamplePayload(
-      [
-        { id: 1, exampleSentence: "word-1 is first." },
-        { id: 2, exampleSentence: "word-2 is second." },
-        { id: 3, exampleSentence: "word-3 is third." },
-        { id: 3001, exampleSentence: "word-3001 is fourth." },
-        { id: 3002, exampleSentence: "word-3002 is fifth." },
-        { id: 3408, exampleSentence: "word-3408 is sixth." }
-      ],
-      {
-        total: 6,
-        elementary: 1,
-        middle: 1,
-        high: 1,
-        supplemental: 2,
-        "elementary-expressions": 1
-      }
-    ),
-    wordAliases: {
-      schemaVersion: 1,
-      policyVersion: "kice-2022-word-family-v1",
-      sources: [],
-      stats: { total: 0, inflection: 0, derivation: 0, "explicit-form": 0, "related-form": 0 },
-      aliases: []
-    },
-    coverageManifest: {
-      schemaVersion: 1,
-      scopes: [{ scopeId: "unavailable", status: "unavailable", artifacts: [], termInventory: [], coverage: [], expectedArtifacts: 0, coveredArtifacts: 0, coverageRatio: 0, expectedTermCount: 0, coveredTermCount: 0, termCoverageRatio: 0 }]
-    },
-    sourceRegistry: { schemaVersion: 1, sources: [] },
-    textbookWords: { schemaVersion: 1, stats: { total: 0, textbook: 0 }, words: [] },
-    canonicalSnapshot: {
-      records: [
-        ...baseWords,
-        ...supplementalWords,
-        ...expressionWords
-      ].map(({ word, category, id }) => ({ term: word, category, id }))
-    }
-  });
+  const result = validateDataSet(loadRepositoryData({ rootDir: new URL("..", import.meta.url).pathname, mode: "strict" }));
 
   assert.equal(result.ok, true);
   assert.deepEqual(result.errors, []);
   assert.equal(result.summary.exampleCoverage.base.ratio, 1);
   assert.equal(result.summary.exampleCoverage.supplemental.ratio, 1);
   assert.equal(result.summary.exampleCoverage.textbookExpressions.ratio, 1);
+  assert.equal(result.summary.exampleCoverage.schoolCore.ratio, 1);
 });
 
 test("validateDataSet does not enforce example coverage in partial mode when optional files are missing", () => {

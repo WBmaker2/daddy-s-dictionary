@@ -4,10 +4,16 @@ import fs from "node:fs";
 import path from "node:path";
 
 import { validateWordFamilyData } from "../scripts/word-family-validation.mjs";
+import { buildMergedWords } from "../scripts/base-data-validation.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
-const allWords = () => ["data/words.json", "data/supplemental-words.json", "data/textbook-expressions.json"].flatMap((file) => readJson(file).words);
+const allWords = () => buildMergedWords({
+  base: readJson("data/words.json"),
+  supplemental: readJson("data/supplemental-words.json"),
+  textbookExpressions: readJson("data/textbook-expressions.json"),
+  schoolCore: readJson("data/school-core-words.json")
+});
 
 test("checked-in alias payload has immutable canonical IDs and distinct verification classes", () => {
   const result = validateWordFamilyData({

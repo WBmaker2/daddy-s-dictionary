@@ -19,12 +19,13 @@ function coverageFor(words, lookup) {
   const covered = entries.reduce((count, word) => count + (isPositiveInteger(word?.id) && lookup.has(word.id) ? 1 : 0), 0);
   return { covered, total: entries.length, ratio: entries.length ? covered / entries.length : 0 };
 }
-export function buildExampleCoverage({ base, supplemental, textbookExpressions, exampleSentences }) {
+export function buildExampleCoverage({ base, supplemental, textbookExpressions, schoolCore, exampleSentences }) {
   const lookup = buildExampleLookup(exampleSentences);
   return {
     base: coverageFor(base?.words, lookup),
     supplemental: coverageFor(supplemental?.words, lookup),
-    textbookExpressions: coverageFor(textbookExpressions?.words, lookup)
+    textbookExpressions: coverageFor(textbookExpressions?.words, lookup),
+    schoolCore: coverageFor(schoolCore?.words, lookup)
   };
 }
 export function normalizeExampleCoverageThresholds(overrides = {}) {
