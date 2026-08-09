@@ -37,6 +37,12 @@ test("upgrades from a legacy cache-first controller without a second reload", as
   await page.reload();
   await expect(page.locator(".result-card")).toHaveCount(6);
   await expect(page.getByRole("heading", { name: "검색 결과" })).toBeVisible();
+  const offlineSearchInput = page.getByLabel("검색어");
+  await offlineSearchInput.fill("january");
+  const offlineJanuaryCard = page.locator(".result-card").first();
+  await expect(offlineJanuaryCard.locator(".word-title")).toHaveText("january");
+  await expect(offlineJanuaryCard).toContainText("1월");
+  await expect(offlineJanuaryCard.locator(".school-core-badge")).toHaveText("초등 기초 보강");
   await context.setOffline(false);
 });
 
@@ -82,13 +88,18 @@ test("searches school-core calendar vocabulary case-insensitively", async ({ pag
   await waitForDictionary(page);
   const searchInput = page.getByLabel("검색어");
 
+  const canonicalIds = [];
   for (const query of ["january", "January", "JANUARY"]) {
     await searchInput.fill(query);
-    await expect(page.locator(".word-title").first()).toHaveText("january");
-    await expect(page.locator(".word-title").first().locator("xpath=ancestor::*[contains(@class, 'result-card')]")).toContainText("1월");
-    await expect(page.locator(".school-core-badge").first()).toHaveText("초등 기초 보강");
-    await expect(page.locator(".textbook-badge")).toHaveCount(0);
+    const card = page.locator(".result-card").first();
+    await expect(card.locator(".word-title")).toHaveText("january");
+    await expect(card).toContainText("1월");
+    await expect(card.locator(".school-core-badge")).toHaveText("초등 기초 보강");
+    await expect(card.locator(".textbook-badge")).toHaveCount(0);
+    canonicalIds.push(await card.getAttribute("data-word-id"));
   }
+  expect(canonicalIds).toEqual([expect.any(String), expect.any(String), expect.any(String)]);
+  expect(new Set(canonicalIds).size).toBe(1);
 });
 
 test("keeps school-core terms in elementary and middle filters", async ({ page }) => {

@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import vm from "node:vm";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { collectRuntimeModulePaths } from "../scripts/runtime-module-graph.mjs";
@@ -15,6 +16,64 @@ const ROOT = path.resolve(fileURLToPath(new URL("..", import.meta.url)));
 
 function assetWithoutQuery(asset) {
   return asset.split(/[?#]/, 1)[0];
+}
+
+async function dispatchActivate(entryPath) {
+  const source = fs.readFileSync(entryPath, "utf8")
+    .replaceAll("__CACHE_VERSION__", "new-release")
+    .replaceAll("__ASSET_VERSION__", "new-release");
+  const helperPath = path.join(path.dirname(entryPath), "lib", "service-worker-routing.js");
+  const listeners = new Map();
+  const deletedCaches = [];
+  let waitUntilPromise;
+  const context = {
+    URL,
+    console,
+    caches: {
+      async keys() {
+        return ["daddys-dictionary-old-release", "daddys-dictionary-new-release"];
+      },
+      async delete(name) {
+        deletedCaches.push(name);
+        return true;
+      },
+      async open() {
+        return { addAll() {}, add() {}, put() {} };
+      },
+      async match() {
+        return undefined;
+      }
+    },
+    Response,
+    fetch: async () => new Response("ok"),
+    globalThis: {},
+    self: {
+      location: { href: "https://example.com/", origin: "https://example.com" },
+      registration: { scope: "https://example.com/" },
+      addEventListener(type, handler) {
+        listeners.set(type, handler);
+      },
+      skipWaiting() {},
+      clients: { claim() {} }
+    }
+  };
+  context.globalThis = context;
+  context.self.globalThis = context;
+  context.self.self = context.self;
+  context.importScripts = () => {
+    vm.runInNewContext(fs.readFileSync(helperPath, "utf8"), context, { filename: helperPath });
+  };
+  vm.runInNewContext(source, context, { filename: entryPath });
+
+  const activateHandler = listeners.get("activate");
+  assert.equal(typeof activateHandler, "function");
+  activateHandler({
+    waitUntil(value) {
+      waitUntilPromise = Promise.resolve(value);
+    }
+  });
+  await waitUntilPromise;
+  return deletedCaches;
 }
 
 test("service worker required precache covers offline dictionary data and runtime closure", () => {
@@ -63,4 +122,10 @@ test("built precache assets are copied and pinned to one release version", () =>
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/school-core-words.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/source-registry.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "styles/coverage.css")), true);
+});
+
+test("service worker activation deletes prior release caches but keeps the active cache", async () => {
+  const deletedCaches = await dispatchActivate(path.join(ROOT, "sw.js"));
+
+  assert.deepEqual(deletedCaches, ["daddys-dictionary-old-release"]);
 });
