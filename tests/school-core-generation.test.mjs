@@ -31,6 +31,20 @@ test("preserves existing IDs, appends after the complete namespace, and emits ev
   assert.equal(result.words.filter((word) => word.word === "summer").length, 1);
 });
 
+test("preserves existing canonical content provenance while authoring only new fallback content", () => {
+  const input = fixtureInputs();
+  input.existingWords[0].contentSourceRefs = {
+    meaning: ["krdict-reader"],
+    pronunciation: ["krdict-reader"],
+    example: ["krdict-reader"]
+  };
+  const result = generateSchoolCorePayload(input);
+  const existing = result.words.find((word) => word.word === "summer");
+  const created = result.words.find((word) => word.word === "january");
+  assert.deepEqual(existing.contentSourceRefs, input.existingWords[0].contentSourceRefs);
+  for (const type of ["meaning", "pronunciation", "example"]) assert.deepEqual(created.contentSourceRefs[type], ["school-core-authored-content-v1"]);
+});
+
 test("allocates after an existing school-core output ID even when canonical data is smaller", () => {
   const input = fixtureInputs();
   const result = generateSchoolCorePayload({ ...input, existingSchoolCore: [{ id: 42 }] });

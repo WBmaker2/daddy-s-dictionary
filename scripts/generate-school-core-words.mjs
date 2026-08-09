@@ -85,7 +85,14 @@ function makeRecord(entry, existing, id, exampleSentence) {
   const definitions = existing?.koreanDefinitions?.length ? existing.koreanDefinitions : [content[0]];
   const sentence = existing?.exampleSentence || exampleSentence || content[2];
   const forms = unique([...(existing?.forms ?? []), entry.term]);
-  return {
+  const contentSourceRefs = existing
+    ? existing.contentSourceRefs
+    : {
+      meaning: [CONTENT_SOURCE],
+      pronunciation: [CONTENT_SOURCE],
+      example: [CONTENT_SOURCE]
+    };
+  const record = {
     ...(existing ?? {}),
     id,
     word: existing?.word ?? entry.term,
@@ -111,13 +118,10 @@ function makeRecord(entry, existing, id, exampleSentence) {
     sourceTier: "school-core",
     evidenceClass: ["school-core-policy"],
     sourceRefs: unique(entry.sourceRefs),
-    contentSourceRefs: {
-      meaning: [CONTENT_SOURCE],
-      pronunciation: [CONTENT_SOURCE],
-      example: [CONTENT_SOURCE]
-    },
     allocationOrder: entry.allocationOrder ?? undefined
   };
+  if (contentSourceRefs !== undefined) record.contentSourceRefs = contentSourceRefs;
+  return record;
 }
 
 export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, registry = null, existingWords = null, existingSchoolCore = null, examples = null } = {}) {

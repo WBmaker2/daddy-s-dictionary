@@ -131,7 +131,7 @@ export function buildRequiredSchoolCoreLookup(payload) {
   return lookup;
 }
 
-function validateOutputSourceRefs(word, index, sourceById, errors) {
+function validateOutputSourceRefs(word, index, sourceById, errors, { requireContentRefs = true } = {}) {
   if (!nonEmptyStrings(word?.sourceRefs)) errors.push(`words[${index}].sourceRefs must be non-empty`);
   for (const sourceId of word?.sourceRefs ?? []) {
     const source = sourceById.get(sourceId);
@@ -143,7 +143,7 @@ function validateOutputSourceRefs(word, index, sourceById, errors) {
   for (const contentType of ["meaning", "pronunciation", "example"]) {
     const refs = word?.contentSourceRefs?.[contentType];
     if (!nonEmptyStrings(refs)) {
-      errors.push(`words[${index}].contentSourceRefs.${contentType} must be non-empty`);
+      if (requireContentRefs) errors.push(`words[${index}].contentSourceRefs.${contentType} must be non-empty`);
       continue;
     }
     for (const sourceId of refs) {
@@ -156,7 +156,7 @@ function validateOutputSourceRefs(word, index, sourceById, errors) {
   }
 }
 
-export function validateSchoolCoreWordsPayload(payload, { registry, rootDir = process.cwd() } = {}) {
+export function validateSchoolCoreWordsPayload(payload, { registry, rootDir = process.cwd(), existingWordIds = new Set() } = {}) {
   const errors = [];
   if (!payload || typeof payload !== "object" || Array.isArray(payload)) return ["school-core words payload must be an object"];
   if (payload.schemaVersion !== 1) errors.push("school-core words schemaVersion must be 1");
@@ -187,7 +187,7 @@ export function validateSchoolCoreWordsPayload(payload, { registry, rootDir = pr
     for (const field of ["koreanGlosses", "koreanDefinitions", "schoolCoreLevels", "gradeRefs", "sourceRefs"]) if (!nonEmptyStrings(word[field])) errors.push(`words[${index}].${field} must be non-empty`);
     if (word.sourceTier !== "school-core") errors.push(`words[${index}].sourceTier must be school-core`);
     if (!Array.isArray(word.evidenceClass) || !word.evidenceClass.includes("school-core-policy")) errors.push(`words[${index}].evidenceClass must include school-core-policy`);
-    validateOutputSourceRefs(word, index, sourceById, errors);
+    validateOutputSourceRefs(word, index, sourceById, errors, { requireContentRefs: !existingWordIds.has(word.id) });
   }
   if (!payload.stats || payload.stats.total !== payload.words.length) errors.push("school-core words stats.total must match words length");
   return errors;

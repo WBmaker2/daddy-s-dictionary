@@ -96,7 +96,14 @@ export function validateDataSet(dataSet, options = {}) {
     validateStats(textbookExpressions.stats, errors, "textbook-expressions", countWordsByCategory(textbookExpressions.words ?? []), DATASET_CONFIG.textbookExpressions.allowedCategories); validateExpectedStats(textbookExpressions.stats, expectedStats.textbookExpressions, errors, "textbook-expressions");
   }
   const mergedWords = buildMergedWords({ base, supplemental, textbookExpressions, schoolCore, exampleSentences });
-  if (schoolCore && sourceRegistry) errors.push(...validateSchoolCoreWordsPayload(schoolCore, { registry: sourceRegistry, rootDir: validationRoot }));
+  if (schoolCore && sourceRegistry) {
+    const existingWordIds = new Set([
+      ...(base?.words ?? []),
+      ...(supplemental?.words ?? []),
+      ...(textbookExpressions?.words ?? [])
+    ].map((word) => word?.id));
+    errors.push(...validateSchoolCoreWordsPayload(schoolCore, { registry: sourceRegistry, rootDir: validationRoot, existingWordIds }));
+  }
   if (mode === "strict" && canonicalSnapshot) errors.push(...validateCanonicalIdSnapshot(mergedWords, canonicalSnapshot));
   const knownWordCategoriesById = new Map(); const seenWordIds = new Set();
   for (const word of mergedWords) {
