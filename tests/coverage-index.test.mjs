@@ -40,6 +40,25 @@ test("coverage index returns verified evidence by canonical id and normalized te
   assert.equal(findCoverageForWord(index, { id: 99, word: "JANUARY" }).scopeId, "grade-4");
 });
 
+test("coverage index builder fails closed for malformed registry collections", () => {
+  for (const malformedRegistry of [
+    { ...registry, sources: {} },
+    { ...registry, artifacts: {} },
+    { ...registry, sources: null, artifacts: null }
+  ]) {
+    assert.doesNotThrow(() => {
+      const index = buildCoverageIndex({ manifest, registry: malformedRegistry, words: [word] });
+      assert.equal(index.valid, false);
+      assert.deepEqual(index.entries, []);
+      assert.equal(index.byCanonicalId.size, 0);
+      assert.equal(index.byScopeTerm.size, 0);
+      assert.equal(index.byTerm.size, 0);
+      assert.deepEqual(index.scopes, []);
+      assert.equal(findCoverageForWord(index, word), null);
+    });
+  }
+});
+
 for (const [label, change] of [
   ["partial scope", (payload) => { payload.scopes[0].status = "partial"; }],
   ["partial coverage record", (payload) => { payload.scopes[0].coverage[0].status = "partial"; }],
@@ -65,6 +84,16 @@ test("coverage index does not mutate words", () => {
   const before = structuredClone(words);
   buildCoverageIndex({ manifest, registry, words });
   assert.deepEqual(words, before);
+});
+
+test("coverage-only extracted input hash mismatch never enters the index", () => {
+  const payload = structuredClone(manifest);
+  payload.scopes[0].coverage[0].extractedInputSha256 = "c".repeat(64);
+  const index = buildCoverageIndex({ manifest: payload, registry, words: [word] });
+
+  assert.equal(index.valid, false);
+  assert.deepEqual(index.entries, []);
+  assert.equal(findCoverageForWord(index, word), null);
 });
 
 test("term-only lookup is safely ambiguous across verified scopes while canonical lookup aggregates", () => {
