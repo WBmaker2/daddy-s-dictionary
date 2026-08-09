@@ -1,44 +1,44 @@
 # Task 6 Report: Build, Offline, Mobile, and Browser Verification
 
-## Summary
+## Current Verification
+
+This section supersedes earlier intermediate review snapshots. The final review correction is code/test commit `0425985`; report hash documentation is committed separately.
+
+- `npm run test:data` - PASS, 314/314 tests. The nine additional tests cover textbook provenance and scope metadata fail-closed behavior.
+- `npm run generate:data:aliases` - PASS; `data/word-aliases.json` has no diff.
+- `npm run check:data:partial` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
+- `npm run check:data:strict` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
+- `npm run analyze:data` - PASS; school-core searchable coverage `90/90`, merged unique `3516`.
+- `node --test tests/coverage-index.test.mjs tests/precache-coverage.test.mjs tests/build-pages.test.mjs tests/performance-budgets.test.mjs` - PASS, 50/50.
+- `npm run build:pages` - PASS.
+- `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,844,664` bytes (3.67 MiB / 8 MiB).
+- Targeted desktop/mobile Playwright search flow - PASS, 12/12, including offline `january`, canonical ID case variants, school filters, focus/search-first flow, and unavailable textbook coverage.
+- Full `tests/e2e/search-flow.spec.mjs` on desktop/mobile - PASS, 23 passed, 1 skipped, 0 failed. The skip is the intentional desktop-only mobile viewport test.
+- `npm run verify` passed its data, build, and performance stages. Its repeat-E2E stage encountered the environment's macOS Mach port browser-startup permission failure; direct targeted and full search-flow runs above completed successfully, with no app assertion failures.
+
+## Task 6 Scope
 
 - Added `school-core-words.json` and `source-registry.json` to the service-worker required precache contract.
 - Kept `textbook-words.json` optional while production textbook scope remains unavailable.
-- Preserved build traversal: `scripts/build-pages.mjs` already recursively copies and version-pins every data JSON file, so no build-script change was needed.
-- Added browser contracts for case-insensitive `january` search, elementary/middle school-core filtering, school-core badge visibility without a textbook badge, focus outline, and narrow-layout overflow.
-- Strengthened the case-insensitive search contract to compare `data-word-id` across `january`, `January`, and `JANUARY`.
-- Extended the legacy/offline browser flow to search cached `january` data and verify its Korean meaning and school-core badge after offline reload.
-- Added an activation regression for deleting old release caches; existing service-worker routing tests already cover optional install continuation and required install failure.
-- Updated the existing result-count fixture from `1,597` to the observed `1,613` after the approved school-core additions.
+- Preserved recursive build copying and release-version pinning for data JSON files.
+- Added browser contracts for case-insensitive `january` search, elementary/middle school-core filtering, school-core badge visibility without a textbook badge, focus outline, offline search, and narrow-layout overflow.
+- Added service-worker activation coverage for deleting old release caches; required and optional install behavior remains covered by existing routing tests.
 
-## Changed Files
+## Final Review Correction
 
-- `sw.js`
-- `tests/build-pages.test.mjs`
-- `tests/precache-coverage.test.mjs`
-- `tests/e2e/search-flow.spec.mjs`
+- Runtime coverage now requires `sourceClass: "textbook"`, verified license, matching hashes, `approvedFor` containing `word`, allowed permission evidence (`public-url` or `repository-record`) with a non-empty ref, and non-empty scope `schoolLevels`/`gradeRefs` string arrays before creating an index entry.
+- Missing or malformed provenance metadata fails closed with `valid: false`; production textbook coverage remains `unavailable` with zero artifacts and terms.
+- Regression coverage is in `tests/coverage-index.test.mjs` and the implementation is in `lib/coverage-index.js`.
 
-No UI source, data generator/importer, coverage manifest generator, source-registry validator, or production textbook data was changed.
+## Reports and Commits
 
-## Verification
+- Original Task 6 implementation: `430187e`.
+- Task 6 test/review corrections: `19c6474`, `033f546`.
+- Whole-branch corrective code/test commit: `b8da824`.
+- Final provenance code/test commit: `0425985`.
+- Whole-branch corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
+- Whole-branch corrective report SHA-256: `1692b0d33854f1323c7467b3f880922037eb1bff9a029bdc662099ffd8b26a49`.
 
-- `node --test tests/build-pages.test.mjs tests/precache-coverage.test.mjs tests/performance-budgets.test.mjs` - PASS after review fixes, including activation cache deletion.
-- `npm run build:pages` - PASS.
-- `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,842,938` bytes (3.66 MiB / 8 MiB).
-- `npx playwright test tests/e2e/search-flow.spec.mjs --grep "school-core|legacy cache-first" --project=desktop --project=mobile` - PASS, 6 tests (desktop 3, mobile 3). This includes offline reload, `january`, Korean meaning `1월`, and the elementary school-core badge.
-- `npx playwright test tests/e2e/search-flow.spec.mjs --grep "keeps the search-first|mobile first screen compact" --project=desktop --project=mobile` - PASS, 3 tests; 1 desktop mobile-only skip. Focus outline and mobile widths `360/390/540` passed.
-- `npx playwright test tests/e2e/search-flow.spec.mjs --project=desktop --project=mobile` - 24 tests: 21 passed, 2 failed, 1 skipped. The two failures are the pre-existing alias-flow expectation `teacher -> teach` in `tests/e2e/search-flow.spec.mjs:79`; the changed badge assertions and all Task 6 school-core/offline tests pass.
-- `npm run verify` remains subject to the existing alias-generation fixture failures (`tests/word-alias-generation.test.mjs`, `sources[3].approvedFor must include word`); these are residual risk outside the Task 6 change. Task 6 targeted E2E is passing and is not being marked complete on a failed targeted run.
+## Scope Guard
 
-## Commit
-
-- Code/test commit: `033f546` (`test: scope school core badge assertions`)
-- Earlier Task 6 implementation commit: `430187e` (`test: pin school core assets in pages and offline flow`)
-- Report hash commit: recorded separately after this correction is added.
-
-## Whole-Branch Corrective Review
-
-- Corrective code/test commit: `b8da824`.
-- Focused corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
-- Report SHA-256: `10b92b1eb4ed08fcc1db4ddba069aa19c231924bbb3e9aa215e038ca237b0985`.
-- The prior `teacher -> teach` E2E expectation was corrected to the intended school-core canonical `teacher` result; full search-flow is now `23 passed, 1 skipped, 0 failed` across desktop/mobile.
+No UI source, production data, data generator/importer, coverage manifest generator, source-registry validator, service-worker implementation, user plan/spec, `.playwright-mcp/`, screenshots, or Task 1 report was staged by this correction.
