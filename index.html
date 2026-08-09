@@ -18,16 +18,16 @@
     <div class="page-shell">
       <header class="hero">
         <div class="hero-copy">
-          <p class="eyebrow">2022 개정교육과정 영어 기본 어휘 3000</p>
+          <p class="eyebrow">2022 개정교육과정 영어 기본 어휘 3000 · 주제 독해 확장</p>
           <div class="title-row">
             <h1>
               <span class="title-text">선생님의 영단어 사전</span>
               <span class="title-tail"><span class="app-version" aria-label="앱 버전">v1.1.0</span></span>
             </h1>
           </div>
-          <p class="hero-text">학교급별 영단어와 교과서형 표현을 빠르게 찾고, 뜻과 발음, 말하기 점검까지 한 번에 확인하세요.</p>
+          <p class="hero-text">학교급별 영단어와 주제 독해 어휘를 빠르게 찾고, 뜻과 발음, 말하기 점검까지 한 번에 확인하세요.</p>
           <div class="hero-chip-row" aria-label="핵심 특징">
-            <span class="hero-chip" id="hero-total-chip">3,489 단어·표현</span>
+            <span class="hero-chip" id="hero-total-chip">4,516 단어·표현</span>
             <span class="hero-chip">영·한 양방향 검색</span>
             <span class="hero-chip" id="offline-status-chip" role="status" aria-live="polite">오프라인 준비 중</span>
           </div>
@@ -54,6 +54,18 @@
             <li>
               <time datetime="2026-08-09">2026.08.09</time>
               <p><strong>초·중등 기초 어휘 보강</strong>: 학교급별 기초 기준선과 검증된 교과서 provenance를 분리해 안내합니다.</p>
+            </li>
+            <li>
+              <time datetime="2026-08-09">2026.08.09</time>
+              <p><strong>학습 확장 어휘 1차</strong>: 공식·학교 핵심·교과서 범위와 분리된 학생용 확장 어휘 500개를 출처와 예문 정보와 함께 추가했습니다.</p>
+            </li>
+            <li>
+              <time datetime="2026-08-09">2026.08.09</time>
+              <p><strong>주제 독해 어휘 2차</strong>: 과학·사회·수학·예술·디지털 독해 영역별 100개를 별도 출처와 독해 band로 제공합니다.</p>
+            </li>
+            <li>
+              <time datetime="2026-08-09">2026.08.09</time>
+              <p><strong>학습 묶음 3차</strong>: 숙어·연어·파생어·유의어 200개를 기존 단어 카드와 연결해 뜻과 예문을 함께 제공합니다.</p>
             </li>
           </ol>
         </div>
@@ -84,6 +96,8 @@
                 <option value="elementary-expressions">초등 표현·숙어</option>
                 <option value="middle-expressions">중학 표현·숙어</option>
                 <option value="supplemental">확장 어휘·표현</option>
+                <option value="learning-extension">학습 확장 어휘</option>
+                <option value="subject-reading">주제 독해 어휘</option>
                 <option value="textbook">교과서 확인 어휘</option>
               </select>
             </label>
@@ -116,6 +130,18 @@
                   <strong>음성 기능</strong>
                   <p>발음 듣기는 오프라인에서도 유용하고, 말하기 점검은 브라우저 지원 여부에 따라 동작합니다.</p>
                 </article>
+                <article class="hint-card">
+                  <strong>학습 확장 어휘</strong>
+                  <p>공식 교육과정이나 교과서 확인 범위 밖의 단어도 별도 필터로 골라 보고, 카드에서 학습 band와 출처를 확인할 수 있습니다.</p>
+                </article>
+                <article class="hint-card">
+                  <strong>주제 독해 어휘</strong>
+                  <p>과학·사회·수학·예술·디지털 글을 읽을 때 도움이 되는 어휘를 영역과 독해 band로 확인할 수 있습니다. 교과서 수록을 뜻하지는 않습니다.</p>
+                </article>
+                <article class="hint-card">
+                  <strong>학습 묶음</strong>
+                  <p>단어 카드에서 숙어·연어·파생어·유의어를 접어 보며 표현 전체의 뜻과 예문을 함께 확인할 수 있습니다.</p>
+                </article>
               </div>
 
               <section class="summary-bar info-stats" aria-label="어휘 통계">
@@ -142,6 +168,18 @@
                 <div class="summary-chip">
                   <span>확장</span>
                   <strong id="stat-supplemental">0</strong>
+                </div>
+                <div class="summary-chip">
+                  <span>학습 확장</span>
+                  <strong id="stat-learning-extension">0</strong>
+                </div>
+                <div class="summary-chip">
+                  <span>주제 독해</span>
+                  <strong id="stat-subject-reading">0</strong>
+                </div>
+                <div class="summary-chip">
+                  <span>학습 묶음</span>
+                  <strong id="stat-word-relations">0</strong>
                 </div>
                 <div class="summary-chip coverage-stat">
                   <span>교과서 확인</span>
@@ -203,6 +241,11 @@
         </div>
 
         <p class="coverage-detail" hidden></p>
+
+        <details class="relation-details" hidden>
+          <summary>학습 묶음 <span class="relation-count"></span></summary>
+          <ul class="relation-list"></ul>
+        </details>
 
         <div class="meaning-group">
           <h3>한국어 뜻</h3>

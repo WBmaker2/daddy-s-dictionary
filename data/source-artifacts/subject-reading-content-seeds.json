@@ -1,0 +1,6009 @@
+{
+  "schemaVersion": 1,
+  "dataset": "subject-reading",
+  "policyVersion": "subject-reading-v1",
+  "generatedAt": "2026-08-09",
+  "source": "subject-reading-authored-content-v1",
+  "seeds": {
+    "acceleration": {
+      "word": "acceleration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "가속도"
+      ],
+      "koreanDefinitions": [
+        "물체의 속도가 변하는 빠르기를 나타내는 양"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "accessibility": {
+      "word": "accessibility",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "접근성"
+      ],
+      "koreanDefinitions": [
+        "장애를 포함한 다양한 사용자가 정보와 서비스를 이용할 수 있는 정도"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "accountability": {
+      "word": "accountability",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "책임성"
+      ],
+      "koreanDefinitions": [
+        "결과에 대해 설명하고 책임지는 태도"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "acoustics": {
+      "word": "acoustics",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음향학"
+      ],
+      "koreanDefinitions": [
+        "소리의 발생과 전달을 연구하는 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "acrylic": {
+      "word": "acrylic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "항공기나 자동차의 창유리, 건축 재료, 장신구 등을 만드는 데 쓰는 투명한 합성수지."
+      ],
+      "koreanDefinitions": [
+        "항공기나 자동차의 창유리, 건축 재료, 장신구 등을 만드는 데 쓰는 투명한 합성수지."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "activism": {
+      "word": "activism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사회 운동"
+      ],
+      "koreanDefinitions": [
+        "사회 문제를 바꾸기 위해 행동하는 활동"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "activist": {
+      "word": "activist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일에서 좋은 결과를 거두기 위해 힘써 일하는 사람."
+      ],
+      "koreanDefinitions": [
+        "어떤 일에서 좋은 결과를 거두기 위해 힘써 일하는 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "actress": {
+      "word": "actress",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "연기하는 것이 직업인 사람."
+      ],
+      "koreanDefinitions": [
+        "연기하는 것이 직업인 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "adaptation": {
+      "word": "adaptation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떠한 조건이나 환경에 익숙해지거나 알맞게 변화함."
+      ],
+      "koreanDefinitions": [
+        "어떠한 조건이나 환경에 익숙해지거나 알맞게 변화함."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "advocacy": {
+      "word": "advocacy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사상, 이론, 주의 등을 앞장서서 주장함."
+      ],
+      "koreanDefinitions": [
+        "사상, 이론, 주의 등을 앞장서서 주장함."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "aesthetics": {
+      "word": "aesthetics",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "철학의 한 갈래로 예술 작품이 가지고 있는 아름다움의 본질과 구조에 대해 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "철학의 한 갈래로 예술 작품이 가지고 있는 아름다움의 본질과 구조에 대해 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "algebra": {
+      "word": "algebra",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "대수학"
+      ],
+      "koreanDefinitions": [
+        "문자와 기호로 수와 관계를 다루는 수학 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "algebraic": {
+      "word": "algebraic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "대수적인"
+      ],
+      "koreanDefinitions": [
+        "문자와 식으로 수학 관계를 나타내는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "algorithm": {
+      "word": "algorithm",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "알고리즘"
+      ],
+      "koreanDefinitions": [
+        "문제를 해결하기 위한 단계별 절차"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "algorithmic": {
+      "word": "algorithmic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "알고리즘의"
+      ],
+      "koreanDefinitions": [
+        "정해진 절차와 규칙에 따라 처리하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "alkaline": {
+      "word": "alkaline",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "알칼리성의"
+      ],
+      "koreanDefinitions": [
+        "염기성 성질을 가진"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "allegory": {
+      "word": "allegory",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "동식물이나 사물을 주인공으로 하여 교훈과 풍자의 뜻을 나타내는 이야기."
+      ],
+      "koreanDefinitions": [
+        "동식물이나 사물을 주인공으로 하여 교훈과 풍자의 뜻을 나타내는 이야기."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "alliance": {
+      "word": "alliance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "동맹"
+      ],
+      "koreanDefinitions": [
+        "나라나 조직이 공동의 목적을 위해 맺는 협력 관계"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "analytical": {
+      "word": "analytical",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "분석적인"
+      ],
+      "koreanDefinitions": [
+        "부분과 관계를 나누어 살펴보는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "anatomy": {
+      "word": "anatomy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물의 내부 구조를 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "생물의 내부 구조를 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "animation": {
+      "word": "animation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "만화나 인형 등을 이용하여 그것이 마치 살아서 움직이는 것처럼 보이게 촬영한 영화."
+      ],
+      "koreanDefinitions": [
+        "만화나 인형 등을 이용하여 그것이 마치 살아서 움직이는 것처럼 보이게 촬영한 영화."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "animator": {
+      "word": "animator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "애니메이터"
+      ],
+      "koreanDefinitions": [
+        "움직이는 그림이나 영상을 만드는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "antagonist": {
+      "word": "antagonist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "적대 인물"
+      ],
+      "koreanDefinitions": [
+        "주인공과 맞서는 인물"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "antibiotic": {
+      "word": "antibiotic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다른 미생물이나 생물의 세포를 선택적으로 억제하거나 죽이는 약."
+      ],
+      "koreanDefinitions": [
+        "다른 미생물이나 생물의 세포를 선택적으로 억제하거나 죽이는 약."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "antibody": {
+      "word": "antibody",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "항원의 자극에 의해 몸속에서 만들어지는 물질."
+      ],
+      "koreanDefinitions": [
+        "항원의 자극에 의해 몸속에서 만들어지는 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "app": {
+      "word": "app",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "앱, 응용 프로그램"
+      ],
+      "koreanDefinitions": [
+        "특정 기능을 수행하도록 만든 프로그램"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "approximation": {
+      "word": "approximation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "근삿값"
+      ],
+      "koreanDefinitions": [
+        "정확한 값에 가깝게 나타낸 값"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "aquatic": {
+      "word": "aquatic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물속의"
+      ],
+      "koreanDefinitions": [
+        "물이나 수중 환경에 사는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "archaeology": {
+      "word": "archaeology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "고고학"
+      ],
+      "koreanDefinitions": [
+        "옛사람의 유물과 흔적을 연구하는 학문"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "archive": {
+      "word": "archive",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "보관 자료, 아카이브"
+      ],
+      "koreanDefinitions": [
+        "오래 보존하거나 다시 사용하려고 모아 둔 자료"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "arithmetic": {
+      "word": "arithmetic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일상생활에서 실제로 쓸 수 있는, 수의 간단한 계산 방법."
+      ],
+      "koreanDefinitions": [
+        "일상생활에서 실제로 쓸 수 있는, 수의 간단한 계산 방법."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "artifact": {
+      "word": "artifact",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유물"
+      ],
+      "koreanDefinitions": [
+        "과거 사람이 만들어 사용한 물건"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "artistic": {
+      "word": "artistic",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "예술의 특성을 가진."
+      ],
+      "koreanDefinitions": [
+        "예술의 특성을 가진."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "artistry": {
+      "word": "artistry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "예술적인 성질."
+      ],
+      "koreanDefinitions": [
+        "예술적인 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "artwork": {
+      "word": "artwork",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "예술 작품"
+      ],
+      "koreanDefinitions": [
+        "예술가가 만든 그림, 조각, 작품"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "assimilation": {
+      "word": "assimilation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "동화"
+      ],
+      "koreanDefinitions": [
+        "한 집단의 문화가 다른 집단의 문화와 섞여 비슷해지는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "astronomy": {
+      "word": "astronomy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자연 과학의 한 분야로, 우주의 구조와 운동, 천체의 생성과 진화 등을 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "자연 과학의 한 분야로, 우주의 구조와 운동, 천체의 생성과 진화 등을 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "audio": {
+      "word": "audio",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "오디오, 음성 자료"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터나 인터넷에서 소리로 저장되고 재생되는 자료"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "authentication": {
+      "word": "authentication",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인증"
+      ],
+      "koreanDefinitions": [
+        "사용자나 정보가 맞는지 확인하는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "authority": {
+      "word": "authority",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "권한, 권위"
+      ],
+      "koreanDefinitions": [
+        "명령하거나 판단할 수 있는 공식적인 힘이나 자격"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "authorization": {
+      "word": "authorization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "행동이나 일을 할 수 있게 허락함."
+      ],
+      "koreanDefinitions": [
+        "행동이나 일을 할 수 있게 허락함."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "automation": {
+      "word": "automation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자동화"
+      ],
+      "koreanDefinitions": [
+        "사람이 하던 작업을 기계나 프로그램이 자동으로 처리하게 하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "autonomy": {
+      "word": "autonomy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일을 하는 데 스스로의 의지에 따라 처리하는 성질."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 하는 데 스스로의 의지에 따라 처리하는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "axiom": {
+      "word": "axiom",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "많은 사람이나 사회에 널리 통용되는 도리 또는 진리."
+      ],
+      "koreanDefinitions": [
+        "많은 사람이나 사회에 널리 통용되는 도리 또는 진리."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "axis": {
+      "word": "axis",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "축, 좌표축"
+      ],
+      "koreanDefinitions": [
+        "좌표에서 위치를 나타내는 기준이 되는 직선"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "backup": {
+      "word": "backup",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "백업"
+      ],
+      "koreanDefinitions": [
+        "자료를 잃지 않도록 복사해 보관하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "bacteria": {
+      "word": "bacteria",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람들을 병에 걸리게 하거나 음식을 썩게 하는 아주 작은 생물."
+      ],
+      "koreanDefinitions": [
+        "사람들을 병에 걸리게 하거나 음식을 썩게 하는 아주 작은 생물."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "bandwidth": {
+      "word": "bandwidth",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "대역폭"
+      ],
+      "koreanDefinitions": [
+        "통신망이 일정 시간에 전달할 수 있는 정보의 양"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "baroque": {
+      "word": "baroque",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "16세기 말부터 18세기 중엽까지 유럽에서 유행한 파격적이고 감각적인 예술 양식."
+      ],
+      "koreanDefinitions": [
+        "16세기 말부터 18세기 중엽까지 유럽에서 유행한 파격적이고 감각적인 예술 양식."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "binomial": {
+      "word": "binomial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이항의"
+      ],
+      "koreanDefinitions": [
+        "두 항으로 이루어진 식이나 관계에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "biochemistry": {
+      "word": "biochemistry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물체의 구조나 생명 현상 등을 화학적으로 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "생물체의 구조나 생명 현상 등을 화학적으로 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "biodiversity": {
+      "word": "biodiversity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물 다양성"
+      ],
+      "koreanDefinitions": [
+        "한 지역에 여러 생물 종이 함께 살아가는 정도"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "biometric": {
+      "word": "biometric",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생체 인증의"
+      ],
+      "koreanDefinitions": [
+        "지문이나 얼굴처럼 몸의 특징을 이용하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "blockchain": {
+      "word": "blockchain",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "블록체인"
+      ],
+      "koreanDefinitions": [
+        "거래 기록을 여러 컴퓨터에 나누어 저장하는 기술"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "boycott": {
+      "word": "boycott",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상품 등을 사지 않음."
+      ],
+      "koreanDefinitions": [
+        "상품 등을 사지 않음."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "browser": {
+      "word": "browser",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "웹 브라우저"
+      ],
+      "koreanDefinitions": [
+        "웹 페이지를 열어 보는 프로그램"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "building": {
+      "word": "building",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "건축물, 건축"
+      ],
+      "koreanDefinitions": [
+        "사람이 사용하도록 지은 건물이나 그것을 짓는 활동"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "bureaucracy": {
+      "word": "bureaucracy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "관료 제도"
+      ],
+      "koreanDefinitions": [
+        "공무원이 규칙과 절차에 따라 행정을 처리하는 체계"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "bureaucratic": {
+      "word": "bureaucratic",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "형식적, 권위주의적인 태도나 경향이 있는."
+      ],
+      "koreanDefinitions": [
+        "형식적, 권위주의적인 태도나 경향이 있는."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "byte": {
+      "word": "byte",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "데이터의 양을 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "데이터의 양을 나타내는 단위."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "cache": {
+      "word": "cache",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "캐시"
+      ],
+      "koreanDefinitions": [
+        "자주 쓰는 데이터를 빠르게 사용하려고 임시로 저장하는 공간"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "calculation": {
+      "word": "calculation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "꼼꼼하고 자세하게 계산함. 또는 그런 계산."
+      ],
+      "koreanDefinitions": [
+        "꼼꼼하고 자세하게 계산함. 또는 그런 계산."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "calculus": {
+      "word": "calculus",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "미적분학"
+      ],
+      "koreanDefinitions": [
+        "변화와 넓이 등을 다루는 수학 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "calligraphy": {
+      "word": "calligraphy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "붓으로 글씨를 쓰는 예술."
+      ],
+      "koreanDefinitions": [
+        "붓으로 글씨를 쓰는 예술."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "capitalism": {
+      "word": "capitalism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자본을 생산 수단으로 가진 사람이 이익을 얻기 위해 생산 활동을 하도록 보장하는 사회 경제 체제."
+      ],
+      "koreanDefinitions": [
+        "자본을 생산 수단으로 가진 사람이 이익을 얻기 위해 생산 활동을 하도록 보장하는 사회 경제 체제."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "cardinality": {
+      "word": "cardinality",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기수"
+      ],
+      "koreanDefinitions": [
+        "집합에 들어 있는 원소의 개수를 나타내는 수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "cartesian": {
+      "word": "cartesian",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "데카르트의"
+      ],
+      "koreanDefinitions": [
+        "좌표를 이용해 점과 도형을 나타내는 방식의"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "catalyst": {
+      "word": "catalyst",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "촉매가 더 빨리 작용하도록 돕는 물질."
+      ],
+      "koreanDefinitions": [
+        "촉매가 더 빨리 작용하도록 돕는 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "cellular": {
+      "word": "cellular",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "세포의"
+      ],
+      "koreanDefinitions": [
+        "세포와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "census": {
+      "word": "census",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인구 조사"
+      ],
+      "koreanDefinitions": [
+        "사람 수와 생활 정보를 조사하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "ceramic": {
+      "word": "ceramic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "도자기의"
+      ],
+      "koreanDefinitions": [
+        "흙을 빚어 굽는 재료나 작품에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "ceramics": {
+      "word": "ceramics",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "높은 온도에서 구워 만든 유리, 도자기, 시멘트 등의 고체 재료."
+      ],
+      "koreanDefinitions": [
+        "높은 온도에서 구워 만든 유리, 도자기, 시멘트 등의 고체 재료."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "chisel": {
+      "word": "chisel",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "돌에 구멍을 뚫거나 돌을 쪼아서 다듬는 데 쓰는 쇠로 만든 연장."
+      ],
+      "koreanDefinitions": [
+        "돌에 구멍을 뚫거나 돌을 쪼아서 다듬는 데 쓰는 쇠로 만든 연장."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "choreography": {
+      "word": "choreography",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음악에 맞추어 춤을 만들거나 가르침."
+      ],
+      "koreanDefinitions": [
+        "음악에 맞추어 춤을 만들거나 가르침."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "chromosome": {
+      "word": "chromosome",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "세포가 분열할 때 나타나는, 유전자로 이루어진 막대 모양의 물질."
+      ],
+      "koreanDefinitions": [
+        "세포가 분열할 때 나타나는, 유전자로 이루어진 막대 모양의 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "cinematography": {
+      "word": "cinematography",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "영화 촬영술"
+      ],
+      "koreanDefinitions": [
+        "영화의 화면과 움직임을 촬영하는 기술"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "circuit": {
+      "word": "circuit",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "회로"
+      ],
+      "koreanDefinitions": [
+        "전류가 흐르도록 연결된 전기 장치의 길"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "circulation": {
+      "word": "circulation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "순환"
+      ],
+      "koreanDefinitions": [
+        "혈액이나 물질이 몸속을 도는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "circulatory": {
+      "word": "circulatory",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "순환의"
+      ],
+      "koreanDefinitions": [
+        "혈액이나 물질이 몸속을 도는 과정과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "circumference": {
+      "word": "circumference",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원주"
+      ],
+      "koreanDefinitions": [
+        "원의 둘레를 이루는 선이나 그 길이"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "citation": {
+      "word": "citation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인용, 출처 표시"
+      ],
+      "koreanDefinitions": [
+        "다른 자료의 내용을 사용했음을 밝히는 표시나 인용문"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "citizenship": {
+      "word": "citizenship",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "국민이나 주민으로서 가지는 권리."
+      ],
+      "koreanDefinitions": [
+        "국민이나 주민으로서 가지는 권리."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "civic": {
+      "word": "civic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "시민의"
+      ],
+      "koreanDefinitions": [
+        "시민과 공동체 생활에 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "civilization": {
+      "word": "civilization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람의 물질적, 기술적, 사회적 생활이 발전한 상태."
+      ],
+      "koreanDefinitions": [
+        "사람의 물질적, 기술적, 사회적 생활이 발전한 상태."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "clickable": {
+      "word": "clickable",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "클릭할 수 있는"
+      ],
+      "koreanDefinitions": [
+        "마우스나 화면을 눌러 선택할 수 있는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "coalition": {
+      "word": "coalition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "연합"
+      ],
+      "koreanDefinitions": [
+        "여러 집단이나 정당이 공동의 목적을 위해 결합하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "coastal": {
+      "word": "coastal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "해안의"
+      ],
+      "koreanDefinitions": [
+        "바다와 맞닿은 지역에 있는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "coding": {
+      "word": "coding",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "코딩"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터가 실행할 수 있도록 명령을 작성하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "codomain": {
+      "word": "codomain",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공역"
+      ],
+      "koreanDefinitions": [
+        "함수에서 대응되는 값이 속하는 전체 집합"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "coefficient": {
+      "word": "coefficient",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "문자와 숫자로 된 수학식에서 기호 문자 앞에 붙는 숫자."
+      ],
+      "koreanDefinitions": [
+        "문자와 숫자로 된 수학식에서 기호 문자 앞에 붙는 숫자."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "collective": {
+      "word": "collective",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "어떤 일을 집단으로 하거나 집단을 이루는."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 집단으로 하거나 집단을 이루는."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "colonial": {
+      "word": "colonial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "식민지의"
+      ],
+      "koreanDefinitions": [
+        "식민지나 식민 통치와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "combinatorial": {
+      "word": "combinatorial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "조합론의"
+      ],
+      "koreanDefinitions": [
+        "대상을 고르고 배열하는 방법에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "combustion": {
+      "word": "combustion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물질이 산소와 결합하여 열과 빛을 내는 현상."
+      ],
+      "koreanDefinitions": [
+        "물질이 산소와 결합하여 열과 빛을 내는 현상."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "communal": {
+      "word": "communal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공동체의"
+      ],
+      "koreanDefinitions": [
+        "여러 사람이 함께 사용하는 공동체와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "compatibility": {
+      "word": "compatibility",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기능이나 적합성을 유지하면서 장치나 기기의 부품 등을 다른 기계의 것과 서로 바꾸어 쓸 수 있는 성질."
+      ],
+      "koreanDefinitions": [
+        "기능이나 적합성을 유지하면서 장치나 기기의 부품 등을 다른 기계의 것과 서로 바꾸어 쓸 수 있는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "compiler": {
+      "word": "compiler",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴파일러"
+      ],
+      "koreanDefinitions": [
+        "사람이 작성한 프로그램 코드를 기계가 실행할 수 있는 형태로 바꾸는 프로그램"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "composer": {
+      "word": "composer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음악의 곡조를 지은 사람."
+      ],
+      "koreanDefinitions": [
+        "음악의 곡조를 지은 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "composite": {
+      "word": "composite",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "합성수"
+      ],
+      "koreanDefinitions": [
+        "1과 자기 자신 이외의 약수도 가지는 자연수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "concerto": {
+      "word": "concerto",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "독주 악기와 관현악이 함께 연주할 때 독주 악기의 기교가 돋보일 수 있도록 작곡한 소나타 형식의 악곡."
+      ],
+      "koreanDefinitions": [
+        "독주 악기와 관현악이 함께 연주할 때 독주 악기의 기교가 돋보일 수 있도록 작곡한 소나타 형식의 악곡."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "conductivity": {
+      "word": "conductivity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전도성"
+      ],
+      "koreanDefinitions": [
+        "열이나 전기를 잘 전달하는 성질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "configuration": {
+      "word": "configuration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "구성 설정"
+      ],
+      "koreanDefinitions": [
+        "기기나 시스템의 구성과 작동 조건"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "congruent": {
+      "word": "congruent",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "합동인"
+      ],
+      "koreanDefinitions": [
+        "모양과 크기가 서로 같은"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "conjecture": {
+      "word": "conjecture",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "추측, 추정"
+      ],
+      "koreanDefinitions": [
+        "아직 증명되지는 않았지만 참일 것으로 생각하는 명제"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "connectivity": {
+      "word": "connectivity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "연결성"
+      ],
+      "koreanDefinitions": [
+        "기기나 네트워크가 서로 연결되어 정보를 주고받을 수 있는 성질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "consensus": {
+      "word": "consensus",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "합의"
+      ],
+      "koreanDefinitions": [
+        "여러 사람이 의견을 조정하여 함께 받아들이는 결론"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "conservation": {
+      "word": "conservation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "보존"
+      ],
+      "koreanDefinitions": [
+        "자연과 자원을 보호하여 오래 유지하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "console": {
+      "word": "console",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "콘솔, 명령창"
+      ],
+      "koreanDefinitions": [
+        "사용자가 명령을 입력하고 프로그램의 결과를 확인하는 화면이나 장치"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "constituency": {
+      "word": "constituency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 지역을 단위로 하여 정한 선거 구역."
+      ],
+      "koreanDefinitions": [
+        "일정한 지역을 단위로 하여 정한 선거 구역."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "constitutionalism": {
+      "word": "constitutionalism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "국민들의 합의로 만들어진 헌법에 따라 국가를 운영하는 정치사상."
+      ],
+      "koreanDefinitions": [
+        "국민들의 합의로 만들어진 헌법에 따라 국가를 운영하는 정치사상."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "contamination": {
+      "word": "contamination",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "오염"
+      ],
+      "koreanDefinitions": [
+        "물질에 해로운 물질이 섞여 깨끗하지 않게 되는 상태"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "continuity": {
+      "word": "continuity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일이나 상태를 오래 계속하는 성질."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이나 상태를 오래 계속하는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "contractor": {
+      "word": "contractor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "계약자, 도급업자"
+      ],
+      "koreanDefinitions": [
+        "공사나 서비스를 계약에 따라 맡아 수행하는 사람이나 회사"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "cooperative": {
+      "word": "cooperative",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "힘을 합쳐 서로 조화를 이루는."
+      ],
+      "koreanDefinitions": [
+        "힘을 합쳐 서로 조화를 이루는."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "corollary": {
+      "word": "corollary",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "따름정리"
+      ],
+      "koreanDefinitions": [
+        "이미 증명된 정리에서 곧바로 따라 나오는 명제"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "correlation": {
+      "word": "correlation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "둘 사이에 연관되는 성질이나 특성."
+      ],
+      "koreanDefinitions": [
+        "둘 사이에 연관되는 성질이나 특성."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "corruption": {
+      "word": "corruption",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "부패"
+      ],
+      "koreanDefinitions": [
+        "공적인 권한을 사적인 이익을 위해 부당하게 사용하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "counterexample": {
+      "word": "counterexample",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "반례"
+      ],
+      "koreanDefinitions": [
+        "어떤 주장이 항상 맞지 않음을 보여 주는 예"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "creativity": {
+      "word": "creativity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전에 없던 것이나 새로운 것을 만드는 성질."
+      ],
+      "koreanDefinitions": [
+        "전에 없던 것이나 새로운 것을 만드는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "creator": {
+      "word": "creator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전에 없던 것을 처음으로 만든 사람."
+      ],
+      "koreanDefinitions": [
+        "전에 없던 것을 처음으로 만든 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "cryptography": {
+      "word": "cryptography",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "암호학"
+      ],
+      "koreanDefinitions": [
+        "정보를 안전하게 주고받는 방법을 연구하는 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "cube": {
+      "word": "cube",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "크기와 모양이 같은 여섯 개의 정사각형으로 이루어진 정다면체."
+      ],
+      "koreanDefinitions": [
+        "크기와 모양이 같은 여섯 개의 정사각형으로 이루어진 정다면체."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "curation": {
+      "word": "curation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전시 기획"
+      ],
+      "koreanDefinitions": [
+        "작품을 골라 전시와 설명을 구성하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "curator": {
+      "word": "curator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "미술관이나 박물관에서 전시하는 작품을 모으고 관리하고 안내하는 사람."
+      ],
+      "koreanDefinitions": [
+        "미술관이나 박물관에서 전시하는 작품을 모으고 관리하고 안내하는 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "cyber": {
+      "word": "cyber",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사이버 공간의"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터 네트워크와 온라인 공간에 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "cybercrime": {
+      "word": "cybercrime",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사이버 범죄"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터 네트워크를 이용해 저지르는 범죄"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "cybersecurity": {
+      "word": "cybersecurity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사이버 보안"
+      ],
+      "koreanDefinitions": [
+        "온라인 정보와 기기를 지키는 활동"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "dashboard": {
+      "word": "dashboard",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "대시보드"
+      ],
+      "koreanDefinitions": [
+        "중요한 정보와 상태를 한 화면에서 보여 주는 화면"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "debug": {
+      "word": "debug",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "오류를 찾아 고치다"
+      ],
+      "koreanDefinitions": [
+        "프로그램의 문제를 찾아 수정하다"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "debugging": {
+      "word": "debugging",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "디버깅"
+      ],
+      "koreanDefinitions": [
+        "프로그램의 오류를 찾아 고치는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "decimal": {
+      "word": "decimal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "소수의, 십진법의"
+      ],
+      "koreanDefinitions": [
+        "소수점을 사용하여 수를 나타내는 방식과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "decryption": {
+      "word": "decryption",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "복호화"
+      ],
+      "koreanDefinitions": [
+        "암호화된 정보를 다시 읽을 수 있게 바꾸는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "deforestation": {
+      "word": "deforestation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "산림 파괴"
+      ],
+      "koreanDefinitions": [
+        "숲을 없애는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "demographic": {
+      "word": "demographic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인구 통계의"
+      ],
+      "koreanDefinitions": [
+        "인구의 구성과 변화에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "denominator": {
+      "word": "denominator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "분수나 분수식에서, 가로줄 아래에 있는 수 또는 식."
+      ],
+      "koreanDefinitions": [
+        "분수나 분수식에서, 가로줄 아래에 있는 수 또는 식."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "deployment": {
+      "word": "deployment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "배포"
+      ],
+      "koreanDefinitions": [
+        "완성한 프로그램을 실제 환경에서 사용할 수 있게 하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "derivative": {
+      "word": "derivative",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "도함수, 미분"
+      ],
+      "koreanDefinitions": [
+        "함수의 변화율을 나타내는 수학적 표현"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "desertification": {
+      "word": "desertification",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사막화"
+      ],
+      "koreanDefinitions": [
+        "땅이 점점 메마르고 사막처럼 변하는 현상"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "determinant": {
+      "word": "determinant",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "행렬식"
+      ],
+      "koreanDefinitions": [
+        "정사각행렬에서 계산되는 특별한 수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "developer": {
+      "word": "developer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "개발자"
+      ],
+      "koreanDefinitions": [
+        "프로그램이나 서비스를 만드는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "deviation": {
+      "word": "deviation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "편차"
+      ],
+      "koreanDefinitions": [
+        "자료의 값이 평균에서 얼마나 떨어져 있는지를 나타내는 차이"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "diagnosis": {
+      "word": "diagnosis",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "의사가 환자를 검사하여 건강 상태를 판단함."
+      ],
+      "koreanDefinitions": [
+        "의사가 환자를 검사하여 건강 상태를 판단함."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "diagram": {
+      "word": "diagram",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "글의 내용을 그림으로 풀이한 설명. 또는 그렇게 한 그림."
+      ],
+      "koreanDefinitions": [
+        "글의 내용을 그림으로 풀이한 설명. 또는 그렇게 한 그림."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "diameter": {
+      "word": "diameter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원이나 구의 둘레 위의 두 점이 중심을 지나도록 직선으로 이은 선."
+      ],
+      "koreanDefinitions": [
+        "원이나 구의 둘레 위의 두 점이 중심을 지나도록 직선으로 이은 선."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "digestion": {
+      "word": "digestion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "먹은 음식물을 뱃속에서 분해하여 영양분으로 흡수함."
+      ],
+      "koreanDefinitions": [
+        "먹은 음식물을 뱃속에서 분해하여 영양분으로 흡수함."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "digestive": {
+      "word": "digestive",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "소화의"
+      ],
+      "koreanDefinitions": [
+        "음식을 분해하고 흡수하는 과정과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "digitalization": {
+      "word": "digitalization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "디지털 전환"
+      ],
+      "koreanDefinitions": [
+        "아날로그 자료와 업무를 디지털 방식으로 바꾸는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "digitalize": {
+      "word": "digitalize",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "디지털화하다"
+      ],
+      "koreanDefinitions": [
+        "자료나 과정을 디지털 방식으로 바꾸다"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "diplomacy": {
+      "word": "diplomacy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다른 나라와 정치적, 경제적, 문화적 관계를 맺는 일."
+      ],
+      "koreanDefinitions": [
+        "다른 나라와 정치적, 경제적, 문화적 관계를 맺는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "diplomatic": {
+      "word": "diplomatic",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "외교에 관한."
+      ],
+      "koreanDefinitions": [
+        "외교에 관한."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "discrete": {
+      "word": "discrete",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이산적인"
+      ],
+      "koreanDefinitions": [
+        "연속되지 않고 하나씩 나뉘어 있는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "discrimination": {
+      "word": "discrimination",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "차별"
+      ],
+      "koreanDefinitions": [
+        "사람이나 집단을 합리적 이유 없이 다르게 대하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "disinformation": {
+      "word": "disinformation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "허위 정보"
+      ],
+      "koreanDefinitions": [
+        "사람을 속이려는 의도로 퍼뜨리는 거짓 정보"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "displacement": {
+      "word": "displacement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "강제 이주"
+      ],
+      "koreanDefinitions": [
+        "사람이 살던 곳에서 다른 곳으로 밀려나는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "dividend": {
+      "word": "dividend",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "피제수"
+      ],
+      "koreanDefinitions": [
+        "나눗셈에서 나누어지는 수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "divisibility": {
+      "word": "divisibility",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나누어떨어짐"
+      ],
+      "koreanDefinitions": [
+        "어떤 수를 나머지 없이 나눌 수 있는 성질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "divisor": {
+      "word": "divisor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나눗셈에서, 어떤 수를 나누는 수."
+      ],
+      "koreanDefinitions": [
+        "나눗셈에서, 어떤 수를 나누는 수."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "documentary": {
+      "word": "documentary",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "실제로 있었던 일을 사실적으로 기록한 문학 작품이나 영상물."
+      ],
+      "koreanDefinitions": [
+        "실제로 있었던 일을 사실적으로 기록한 문학 작품이나 영상물."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "download": {
+      "word": "download",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다운로드"
+      ],
+      "koreanDefinitions": [
+        "인터넷에서 파일을 기기로 받아 오는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "downloadable": {
+      "word": "downloadable",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다운로드할 수 있는"
+      ],
+      "koreanDefinitions": [
+        "기기로 내려받아 사용할 수 있는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "drawing": {
+      "word": "drawing",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "그림, 그리기"
+      ],
+      "koreanDefinitions": [
+        "선과 색으로 대상을 나타내는 미술 활동이나 작품"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "drought": {
+      "word": "drought",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "오랫동안 비가 오지 않는 날씨."
+      ],
+      "koreanDefinitions": [
+        "오랫동안 비가 오지 않는 날씨."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "dynamics": {
+      "word": "dynamics",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "셈여림, 음량 변화"
+      ],
+      "koreanDefinitions": [
+        "음악에서 소리의 세기와 그 변화를 나타내는 요소"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "earthquake": {
+      "word": "earthquake",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "화산 활동이나 땅속의 큰 변화 때문에 땅이 흔들리는 현상."
+      ],
+      "koreanDefinitions": [
+        "화산 활동이나 땅속의 큰 변화 때문에 땅이 흔들리는 현상."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "ecology": {
+      "word": "ecology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물의 생활 상태, 생물과 환경과의 관계 등을 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "생물의 생활 상태, 생물과 환경과의 관계 등을 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "ecosystem": {
+      "word": "ecosystem",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 지역이나 환경에서 여러 생물들이 서로 적응하고 관계를 맺으며 어우러진 자연의 세계."
+      ],
+      "koreanDefinitions": [
+        "일정한 지역이나 환경에서 여러 생물들이 서로 적응하고 관계를 맺으며 어우러진 자연의 세계."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "editing": {
+      "word": "editing",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 방향과 계획 아래 여러 가지 자료를 모아 신문, 잡지, 책 등을 만듦. 또는 영화 필름, 녹음테이프, 문서 등을 하나의 작품으로 완성함."
+      ],
+      "koreanDefinitions": [
+        "일정한 방향과 계획 아래 여러 가지 자료를 모아 신문, 잡지, 책 등을 만듦. 또는 영화 필름, 녹음테이프, 문서 등을 하나의 작품으로 완성함."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "electorate": {
+      "word": "electorate",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유권자 전체"
+      ],
+      "koreanDefinitions": [
+        "선거에서 투표할 권리가 있는 사람들"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "embroidery": {
+      "word": "embroidery",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "옷감이나 천에 색실로 그림, 글자, 무늬 등을 수놓는 일. 또는 그 수."
+      ],
+      "koreanDefinitions": [
+        "옷감이나 천에 색실로 그림, 글자, 무늬 등을 수놓는 일. 또는 그 수."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "emigration": {
+      "word": "emigration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이민, 국외 이주"
+      ],
+      "koreanDefinitions": [
+        "자기 나라를 떠나 다른 나라로 옮겨 가는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "encryption": {
+      "word": "encryption",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "암호화"
+      ],
+      "koreanDefinitions": [
+        "정보를 다른 사람이 바로 읽지 못하게 바꾸는 기술"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "endpoint": {
+      "word": "endpoint",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "엔드포인트"
+      ],
+      "koreanDefinitions": [
+        "네트워크에서 통신이 시작되거나 끝나는 지점"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "engraving": {
+      "word": "engraving",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건의 바탕에 글씨나 무늬 등을 파는 일."
+      ],
+      "koreanDefinitions": [
+        "물건의 바탕에 글씨나 무늬 등을 파는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "entrepreneur": {
+      "word": "entrepreneur",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전문적으로 사업을 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "전문적으로 사업을 하는 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "entrepreneurship": {
+      "word": "entrepreneurship",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기업가 정신"
+      ],
+      "koreanDefinitions": [
+        "새로운 일을 기획하고 실행하려는 태도"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "enzyme": {
+      "word": "enzyme",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물의 세포 안에서 일어나는 화학 작용을 돕는 물질."
+      ],
+      "koreanDefinitions": [
+        "생물의 세포 안에서 일어나는 화학 작용을 돕는 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "epidemic": {
+      "word": "epidemic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주로 질병이 짧은 시간 동안에 널리 퍼지는 성질."
+      ],
+      "koreanDefinitions": [
+        "주로 질병이 짧은 시간 동안에 널리 퍼지는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "equality": {
+      "word": "equality",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "권리, 의무, 자격 등이 차별 없이 고르고 똑같음."
+      ],
+      "koreanDefinitions": [
+        "권리, 의무, 자격 등이 차별 없이 고르고 똑같음."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "equity": {
+      "word": "equity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어느 한쪽으로 기울거나 치우치지 않고 균형을 이루는 성질."
+      ],
+      "koreanDefinitions": [
+        "어느 한쪽으로 기울거나 치우치지 않고 균형을 이루는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "erosion": {
+      "word": "erosion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "비, 하천, 빙하, 바람 등의 자연 현상이 땅이나 돌 등을 깎는 일."
+      ],
+      "koreanDefinitions": [
+        "비, 하천, 빙하, 바람 등의 자연 현상이 땅이나 돌 등을 깎는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "etching": {
+      "word": "etching",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "에칭, 동판화"
+      ],
+      "koreanDefinitions": [
+        "판에 선을 새겨 찍는 판화 기법"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "ethnicity": {
+      "word": "ethnicity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "한 민족이 공통적으로 지니고 있는 특성."
+      ],
+      "koreanDefinitions": [
+        "한 민족이 공통적으로 지니고 있는 특성."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "euclidean": {
+      "word": "euclidean",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유클리드 기하학의"
+      ],
+      "koreanDefinitions": [
+        "평면 도형과 공간의 기본 성질에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "exploitation": {
+      "word": "exploitation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자원이나 재산, 노동력 등을 정당한 대가를 주지 않고 빼앗아 이용함."
+      ],
+      "koreanDefinitions": [
+        "자원이나 재산, 노동력 등을 정당한 대가를 주지 않고 빼앗아 이용함."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "exponent": {
+      "word": "exponent",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "숫자나 문자의 오른쪽 위에 써서 거듭제곱을 한 횟수를 나타내는 문자나 숫자."
+      ],
+      "koreanDefinitions": [
+        "숫자나 문자의 오른쪽 위에 써서 거듭제곱을 한 횟수를 나타내는 문자나 숫자."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "exponential": {
+      "word": "exponential",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지수의"
+      ],
+      "koreanDefinitions": [
+        "거듭제곱이나 지수와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "extinction": {
+      "word": "extinction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "흔적도 없이 모두 없어짐. 또는 그렇게 없앰."
+      ],
+      "koreanDefinitions": [
+        "흔적도 없이 모두 없어짐. 또는 그렇게 없앰."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "faction": {
+      "word": "faction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이익과 손해에 따라 갈라진 사람들의 집단."
+      ],
+      "koreanDefinitions": [
+        "이익과 손해에 따라 갈라진 사람들의 집단."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "factorial": {
+      "word": "factorial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "계승"
+      ],
+      "koreanDefinitions": [
+        "어떤 자연수부터 1까지를 차례로 곱한 값"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "federalism": {
+      "word": "federalism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자치권을 가진 둘 이상의 주나 나라가 연합하여 하나의 국가를 이루는 정치 제도."
+      ],
+      "koreanDefinitions": [
+        "자치권을 가진 둘 이상의 주나 나라가 연합하여 하나의 국가를 이루는 정치 제도."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "fictional": {
+      "word": "fictional",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "사실과 다르거나 실제로는 없었던 일을 사실처럼 꾸며 만드는 성질을 띤."
+      ],
+      "koreanDefinitions": [
+        "사실과 다르거나 실제로는 없었던 일을 사실처럼 꾸며 만드는 성질을 띤."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "filament": {
+      "word": "filament",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "필라멘트, 가느다란 섬유"
+      ],
+      "koreanDefinitions": [
+        "실처럼 가늘고 긴 물질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "firewall": {
+      "word": "firewall",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "방화벽"
+      ],
+      "koreanDefinitions": [
+        "외부의 허가받지 않은 네트워크 접근을 막는 보안 장치"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "firmware": {
+      "word": "firmware",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "펌웨어"
+      ],
+      "koreanDefinitions": [
+        "기기의 기본 동작을 제어하는 내장 프로그램"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "fiscal": {
+      "word": "fiscal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "재정의"
+      ],
+      "koreanDefinitions": [
+        "정부나 기관의 수입과 지출에 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "folder": {
+      "word": "folder",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터에서 관련 있는 파일을 묶어서 하나의 아이콘으로 나타낸 것."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터에서 관련 있는 파일을 묶어서 하나의 아이콘으로 나타낸 것."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "formatting": {
+      "word": "formatting",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "서식 지정"
+      ],
+      "koreanDefinitions": [
+        "글이나 자료의 모양과 배치를 정하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "fossil": {
+      "word": "fossil",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "아주 옛날에 살았던 생물의 뼈, 활동 흔적 등이 땅속에 묻혀 굳어져 지금까지 남아 있는 것."
+      ],
+      "koreanDefinitions": [
+        "아주 옛날에 살았던 생물의 뼈, 활동 흔적 등이 땅속에 묻혀 굳어져 지금까지 남아 있는 것."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "fractional": {
+      "word": "fractional",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "분수의"
+      ],
+      "koreanDefinitions": [
+        "전체를 여러 부분으로 나눈 수와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "fresco": {
+      "word": "fresco",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "프레스코화"
+      ],
+      "koreanDefinitions": [
+        "젖은 벽에 안료를 발라 그리는 그림"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "freshwater": {
+      "word": "freshwater",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "강이나 호수와 같이 짜지 않은 물."
+      ],
+      "koreanDefinitions": [
+        "강이나 호수와 같이 짜지 않은 물."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "friction": {
+      "word": "friction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "마찰"
+      ],
+      "koreanDefinitions": [
+        "서로 맞닿은 두 물체가 움직일 때 운동을 방해하는 힘"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "galaxy": {
+      "word": "galaxy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "은하를 이루고 있는 수많은 천체의 집단."
+      ],
+      "koreanDefinitions": [
+        "은하를 이루고 있는 수많은 천체의 집단."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "geneticist": {
+      "word": "geneticist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유전학자"
+      ],
+      "koreanDefinitions": [
+        "유전 현상을 연구하는 과학자"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "genome": {
+      "word": "genome",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유전체"
+      ],
+      "koreanDefinitions": [
+        "생물의 유전 정보를 모두 담은 물질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "genre": {
+      "word": "genre",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "문학이나 예술의 갈래나 분야."
+      ],
+      "koreanDefinitions": [
+        "문학이나 예술의 갈래나 분야."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "geometric": {
+      "word": "geometric",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기하학의"
+      ],
+      "koreanDefinitions": [
+        "도형과 공간의 성질을 다루는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "geometry": {
+      "word": "geometry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "점, 선, 면, 입체의 모양이나 크기, 위치 등에 대하여 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "점, 선, 면, 입체의 모양이나 크기, 위치 등에 대하여 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "gigabyte": {
+      "word": "gigabyte",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "데이터의 양을 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "데이터의 양을 나타내는 단위."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "glacier": {
+      "word": "glacier",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "추운 지역에서 눈이 오랫동안 쌓여 만들어진, 육지를 덮고 있는 큰 얼음덩어리."
+      ],
+      "koreanDefinitions": [
+        "추운 지역에서 눈이 오랫동안 쌓여 만들어진, 육지를 덮고 있는 큰 얼음덩어리."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "governance": {
+      "word": "governance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "통치, 관리 체계"
+      ],
+      "koreanDefinitions": [
+        "조직이나 사회를 운영하는 방식"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "gravity": {
+      "word": "gravity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지구가 지구 위의 물체를 끌어당기는 힘."
+      ],
+      "koreanDefinitions": [
+        "지구가 지구 위의 물체를 끌어당기는 힘."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "hardware": {
+      "word": "hardware",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "하드웨어"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터를 이루며 손으로 만질 수 있는 물리적 장치"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "harmonic": {
+      "word": "harmonic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "화음의"
+      ],
+      "koreanDefinitions": [
+        "여러 음이 어울리는 화음과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "healthcare": {
+      "word": "healthcare",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "보건 의료"
+      ],
+      "koreanDefinitions": [
+        "사람의 건강을 돌보고 치료하는 활동"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "hereditary": {
+      "word": "hereditary",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "윗대의 생김새, 성격, 체질 등이 다음 세대에게 전해지는 성질을 띠는."
+      ],
+      "koreanDefinitions": [
+        "윗대의 생김새, 성격, 체질 등이 다음 세대에게 전해지는 성질을 띠는."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "heredity": {
+      "word": "heredity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물려받아 내려오거나 후세에 전해짐."
+      ],
+      "koreanDefinitions": [
+        "물려받아 내려오거나 후세에 전해짐."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "hormone": {
+      "word": "hormone",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몸의 한 부분에서 나와 몸 안을 돌면서 다른 조직이나 기관의 활동을 조절하는 물질."
+      ],
+      "koreanDefinitions": [
+        "몸의 한 부분에서 나와 몸 안을 돌면서 다른 조직이나 기관의 활동을 조절하는 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "humanitarian": {
+      "word": "humanitarian",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "인종, 민족, 국가, 종교 등의 차이를 뛰어넘어 사람으로서 마땅히 지켜야 할 도리에 관계되는."
+      ],
+      "koreanDefinitions": [
+        "인종, 민족, 국가, 종교 등의 차이를 뛰어넘어 사람으로서 마땅히 지켜야 할 도리에 관계되는."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "humidity": {
+      "word": "humidity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공기 속에 수증기가 포함되어 있는 정도."
+      ],
+      "koreanDefinitions": [
+        "공기 속에 수증기가 포함되어 있는 정도."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "hyperlink": {
+      "word": "hyperlink",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "하이퍼링크"
+      ],
+      "koreanDefinitions": [
+        "다른 웹 페이지나 자료로 연결되는 링크"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "illustrator": {
+      "word": "illustrator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "삽화가"
+      ],
+      "koreanDefinitions": [
+        "글의 내용을 그림으로 표현하는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "imaginary": {
+      "word": "imaginary",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "허수의"
+      ],
+      "koreanDefinitions": [
+        "제곱하여 음수가 되는 수를 포함하는 수와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "immunity": {
+      "word": "immunity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몸 밖에서 들어온 병균을 이겨 내 전염병이나 유행병 등에 걸리지 않는 성질."
+      ],
+      "koreanDefinitions": [
+        "몸 밖에서 들어온 병균을 이겨 내 전염병이나 유행병 등에 걸리지 않는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "immunology": {
+      "word": "immunology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "면역학"
+      ],
+      "koreanDefinitions": [
+        "몸이 질병을 막는 원리를 연구하는 학문"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "impressionism": {
+      "word": "impressionism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인상주의"
+      ],
+      "koreanDefinitions": [
+        "빛과 순간의 느낌을 표현한 예술 사조"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "improvisation": {
+      "word": "improvisation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "그 자리에서 바로 일어나는 느낌이나 기분에 따라 하는 것."
+      ],
+      "koreanDefinitions": [
+        "그 자리에서 바로 일어나는 느낌이나 기분에 따라 하는 것."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "indigenous": {
+      "word": "indigenous",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "토착의, 원주민의"
+      ],
+      "koreanDefinitions": [
+        "어떤 지역에서 예부터 살아온 사람이나 생물에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "induction": {
+      "word": "induction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수학적 귀납법"
+      ],
+      "koreanDefinitions": [
+        "기초 단계와 다음 단계의 성립을 보여 명제를 증명하는 방법"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "inequality": {
+      "word": "inequality",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "차별이 있어 평등하지 않음."
+      ],
+      "koreanDefinitions": [
+        "차별이 있어 평등하지 않음."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "infinite": {
+      "word": "infinite",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "수나 양, 크기, 공간이나 시간의 끝이나 제한이 없다."
+      ],
+      "koreanDefinitions": [
+        "수나 양, 크기, 공간이나 시간의 끝이나 제한이 없다."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "infinity": {
+      "word": "infinity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "제한이나 한계가 없는 성질."
+      ],
+      "koreanDefinitions": [
+        "제한이나 한계가 없는 성질."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "infrastructure": {
+      "word": "infrastructure",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사회 기반 시설"
+      ],
+      "koreanDefinitions": [
+        "교통, 통신, 전기처럼 사회 운영에 필요한 시설"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "inspiration": {
+      "word": "inspiration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "영감"
+      ],
+      "koreanDefinitions": [
+        "새로운 작품이나 생각을 떠올리게 하는 자극"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "installation": {
+      "word": "installation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "설치 미술, 설치"
+      ],
+      "koreanDefinitions": [
+        "공간에 작품을 배치하여 의미와 경험을 만드는 예술"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "instrumental": {
+      "word": "instrumental",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기악의"
+      ],
+      "koreanDefinitions": [
+        "악기를 연주해 표현하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "integer": {
+      "word": "integer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정수"
+      ],
+      "koreanDefinitions": [
+        "소수점 이하가 없는 수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "integral": {
+      "word": "integral",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "적분"
+      ],
+      "koreanDefinitions": [
+        "작은 양을 계속 더해 넓이나 양을 구하는 계산"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "interactive": {
+      "word": "interactive",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상호 작용하는"
+      ],
+      "koreanDefinitions": [
+        "사용자의 행동에 따라 반응하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "intercept": {
+      "word": "intercept",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "절편"
+      ],
+      "koreanDefinitions": [
+        "그래프가 좌표축과 만나는 점의 좌표"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "interface": {
+      "word": "interface",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사용자 화면, 인터페이스"
+      ],
+      "koreanDefinitions": [
+        "사람과 기기가 서로 명령과 결과를 주고받는 부분"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "intersection": {
+      "word": "intersection",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "길이 한 곳에서 네 방향으로 갈라진 곳."
+      ],
+      "koreanDefinitions": [
+        "길이 한 곳에서 네 방향으로 갈라진 곳."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "invasive": {
+      "word": "invasive",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "침입성의"
+      ],
+      "koreanDefinitions": [
+        "새로운 환경에 들어가 빠르게 퍼지는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "irrational": {
+      "word": "irrational",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "무리수의"
+      ],
+      "koreanDefinitions": [
+        "두 정수의 비로 정확히 나타낼 수 없는 수와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "isotope": {
+      "word": "isotope",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "동위 원소"
+      ],
+      "koreanDefinitions": [
+        "원자 번호는 같지만 질량이 다른 원자"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "journalism": {
+      "word": "journalism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "신문이나 잡지에 사회적인 글을 써서 정보와 의견을 널리 알리는 활동."
+      ],
+      "koreanDefinitions": [
+        "신문이나 잡지에 사회적인 글을 써서 정보와 의견을 널리 알리는 활동."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "jurisdiction": {
+      "word": "jurisdiction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "관할권"
+      ],
+      "koreanDefinitions": [
+        "법원이나 기관이 사건을 맡아 판단할 수 있는 권한과 범위"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "keyboard": {
+      "word": "keyboard",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "키보드"
+      ],
+      "koreanDefinitions": [
+        "문자와 명령을 입력하는 컴퓨터용 자판"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "keyword": {
+      "word": "keyword",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "핵심어, 검색어"
+      ],
+      "koreanDefinitions": [
+        "글이나 검색에서 내용을 대표하여 찾는 데 쓰는 중요한 말"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "latency": {
+      "word": "latency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지연 시간"
+      ],
+      "koreanDefinitions": [
+        "명령을 보낸 뒤 결과가 나타날 때까지 걸리는 시간"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "legislative": {
+      "word": "legislative",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "입법의"
+      ],
+      "koreanDefinitions": [
+        "법을 만들거나 법률 기관과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "legislature": {
+      "word": "legislature",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주로 국회에서 법률을 만들어 정함."
+      ],
+      "koreanDefinitions": [
+        "주로 국회에서 법률을 만들어 정함."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "lemma": {
+      "word": "lemma",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "보조 정리"
+      ],
+      "koreanDefinitions": [
+        "더 큰 정리를 증명하는 데 쓰는 작은 정리"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "libretto": {
+      "word": "libretto",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "오페라 대본"
+      ],
+      "koreanDefinitions": [
+        "오페라나 음악극의 가사와 대사"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "linear": {
+      "word": "linear",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "선형의"
+      ],
+      "koreanDefinitions": [
+        "변화가 직선 관계로 나타나거나 일차식과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "literacy": {
+      "word": "literacy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정보 활용 능력"
+      ],
+      "koreanDefinitions": [
+        "글이나 정보를 읽고 활용하는 능력"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "lithograph": {
+      "word": "lithograph",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "석판화"
+      ],
+      "koreanDefinitions": [
+        "돌이나 금속판에 그려 찍는 판화"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "logarithm": {
+      "word": "logarithm",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "로그"
+      ],
+      "koreanDefinitions": [
+        "거듭제곱 관계를 나타내는 수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "logarithmic": {
+      "word": "logarithmic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "로그의"
+      ],
+      "koreanDefinitions": [
+        "로그를 이용한 계산이나 관계에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "logical": {
+      "word": "logical",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "논리적인"
+      ],
+      "koreanDefinitions": [
+        "앞뒤 관계가 맞고 이치에 맞는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "login": {
+      "word": "login",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "로그인"
+      ],
+      "koreanDefinitions": [
+        "아이디와 비밀번호로 서비스에 들어가는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "lunar": {
+      "word": "lunar",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "달의"
+      ],
+      "koreanDefinitions": [
+        "달과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "lyric": {
+      "word": "lyric",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "운율에 맞게 지은 가사에 곡을 붙인 음악. 또는 그런 음악을 소리 내어 부름."
+      ],
+      "koreanDefinitions": [
+        "운율에 맞게 지은 가사에 곡을 붙인 음악. 또는 그런 음악을 소리 내어 부름."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "magnetic": {
+      "word": "magnetic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자석의, 자기의"
+      ],
+      "koreanDefinitions": [
+        "자석이나 자기장과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "magnitude": {
+      "word": "magnitude",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "크기"
+      ],
+      "koreanDefinitions": [
+        "수나 벡터가 나타내는 양의 크기"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "malware": {
+      "word": "malware",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "악성 소프트웨어"
+      ],
+      "koreanDefinitions": [
+        "기기나 정보를 해치도록 만든 프로그램"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "mandate": {
+      "word": "mandate",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "권한, 위임"
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 하도록 맡겨진 권한이나 명령"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "mapping": {
+      "word": "mapping",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사상, 대응"
+      ],
+      "koreanDefinitions": [
+        "한 집합의 원소를 다른 집합의 원소에 대응시키는 관계"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "marginalized": {
+      "word": "marginalized",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "소외된"
+      ],
+      "koreanDefinitions": [
+        "사회에서 기회나 목소리를 충분히 얻지 못한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "masterpiece": {
+      "word": "masterpiece",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "온 힘을 기울여 만든 뛰어난 작품."
+      ],
+      "koreanDefinitions": [
+        "온 힘을 기울여 만든 뛰어난 작품."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "matrix": {
+      "word": "matrix",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "행렬"
+      ],
+      "koreanDefinitions": [
+        "수를 직사각형 모양으로 배열한 수의 표"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "median": {
+      "word": "median",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "중앙값"
+      ],
+      "koreanDefinitions": [
+        "자료를 순서대로 놓았을 때 가운데에 있는 값"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "mediation": {
+      "word": "mediation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일에 상관없는 사람이 두 당사자 사이에 서서 일을 주선함."
+      ],
+      "koreanDefinitions": [
+        "어떤 일에 상관없는 사람이 두 당사자 사이에 서서 일을 주선함."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "megabyte": {
+      "word": "megabyte",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "데이터의 양을 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "데이터의 양을 나타내는 단위."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "meiosis": {
+      "word": "meiosis",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "감수 분열"
+      ],
+      "koreanDefinitions": [
+        "생식세포가 만들어질 때 염색체 수가 줄어드는 분열"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "melodic": {
+      "word": "melodic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "선율의"
+      ],
+      "koreanDefinitions": [
+        "노래나 음악의 가락과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "melody": {
+      "word": "melody",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "소리와 음악의 가락."
+      ],
+      "koreanDefinitions": [
+        "소리와 음악의 가락."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "memoir": {
+      "word": "memoir",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지나간 일을 돌이켜 생각하며 적은 기록."
+      ],
+      "koreanDefinitions": [
+        "지나간 일을 돌이켜 생각하며 적은 기록."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "metabolism": {
+      "word": "metabolism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물체가 섭취한 영양물을 몸 안에서 분해하고 합성하여 몸에 필요한 물질이나 에너지를 만들고 불필요한 물질을 몸 밖으로 내보내는 작용."
+      ],
+      "koreanDefinitions": [
+        "생물체가 섭취한 영양물을 몸 안에서 분해하고 합성하여 몸에 필요한 물질이나 에너지를 만들고 불필요한 물질을 몸 밖으로 내보내는 작용."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "metadata": {
+      "word": "metadata",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "메타데이터"
+      ],
+      "koreanDefinitions": [
+        "자료의 내용과 특징을 설명하는 정보"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "metaphor": {
+      "word": "metaphor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "문학에서, 직접 말하지 않고 다른 말로 바꾸어 암시적으로 나타내는 방법."
+      ],
+      "koreanDefinitions": [
+        "문학에서, 직접 말하지 않고 다른 말로 바꾸어 암시적으로 나타내는 방법."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "meteorite": {
+      "word": "meteorite",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "우주에서 지구의 대기권 안으로 들어와 다 타지 않고 땅에 떨어진 물질."
+      ],
+      "koreanDefinitions": [
+        "우주에서 지구의 대기권 안으로 들어와 다 타지 않고 땅에 떨어진 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "metric": {
+      "word": "metric",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "거리의"
+      ],
+      "koreanDefinitions": [
+        "두 점 사이의 거리를 나타내는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "microbial": {
+      "word": "microbial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "미생물의"
+      ],
+      "koreanDefinitions": [
+        "미생물과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "microbiology": {
+      "word": "microbiology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "미생물에 대해서 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "미생물에 대해서 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "microscope": {
+      "word": "microscope",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "눈으로는 볼 수 없을 만큼 작은 물체나 물질을 크게 볼 수 있게 만든 기구."
+      ],
+      "koreanDefinitions": [
+        "눈으로는 볼 수 없을 만큼 작은 물체나 물질을 크게 볼 수 있게 만든 기구."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "migration": {
+      "word": "migration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이주"
+      ],
+      "koreanDefinitions": [
+        "사람이나 동물이 한 지역에서 다른 지역으로 이동하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "misinformation": {
+      "word": "misinformation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "잘못된 정보"
+      ],
+      "koreanDefinitions": [
+        "사실과 다르거나 부정확한 정보"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "mitosis": {
+      "word": "mitosis",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유사 분열"
+      ],
+      "koreanDefinitions": [
+        "세포가 같은 유전 정보를 가진 두 세포로 나뉘는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "moderation": {
+      "word": "moderation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "콘텐츠 관리"
+      ],
+      "koreanDefinitions": [
+        "온라인에서 게시물과 대화를 점검하고 관리하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "modernism": {
+      "word": "modernism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전통에서 벗어나 과학과 합리성을 중시하고 지성과 현대적인 감각을 좇는 예술적 경향."
+      ],
+      "koreanDefinitions": [
+        "전통에서 벗어나 과학과 합리성을 중시하고 지성과 현대적인 감각을 좇는 예술적 경향."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "monarchy": {
+      "word": "monarchy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "왕이 나라의 모든 일을 맡아서 하는 정치."
+      ],
+      "koreanDefinitions": [
+        "왕이 나라의 모든 일을 맡아서 하는 정치."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "montage": {
+      "word": "montage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "영화나 사진 등에서 여러 장면을 잘 떼어 붙여 하나의 새로운 장면이나 내용으로 만드는 것."
+      ],
+      "koreanDefinitions": [
+        "영화나 사진 등에서 여러 장면을 잘 떼어 붙여 하나의 새로운 장면이나 내용으로 만드는 것."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "motif": {
+      "word": "motif",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "작곡자가 곡을 쓸 때 머릿 속에 떠오르는 가락이나 느낌."
+      ],
+      "koreanDefinitions": [
+        "작곡자가 곡을 쓸 때 머릿 속에 떠오르는 가락이나 느낌."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "multicultural": {
+      "word": "multicultural",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다문화의"
+      ],
+      "koreanDefinitions": [
+        "여러 문화가 함께 존재하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "multimedia": {
+      "word": "multimedia",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터를 통하여 영상, 음성, 문자 등과 같은 다양한 정보 매체를 복합적으로 만든 장치나 소프트웨어의 형태."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터를 통하여 영상, 음성, 문자 등과 같은 다양한 정보 매체를 복합적으로 만든 장치나 소프트웨어의 형태."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "multiplication": {
+      "word": "multiplication",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "같은 수를 두 번 곱함. 또는 그렇게 해서 얻은 수."
+      ],
+      "koreanDefinitions": [
+        "같은 수를 두 번 곱함. 또는 그렇게 해서 얻은 수."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "municipal": {
+      "word": "municipal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지방 자치 단체의"
+      ],
+      "koreanDefinitions": [
+        "시나 군 같은 지방 행정과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "mural": {
+      "word": "mural",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "벽화"
+      ],
+      "koreanDefinitions": [
+        "벽면에 그린 큰 그림"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "muscular": {
+      "word": "muscular",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "근육의"
+      ],
+      "koreanDefinitions": [
+        "근육과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "mutation": {
+      "word": "mutation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "유전자의 이상으로 이전에는 없었던 독특한 모습이나 특성이 나타나는 현상."
+      ],
+      "koreanDefinitions": [
+        "유전자의 이상으로 이전에는 없었던 독특한 모습이나 특성이 나타나는 현상."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "nationalism": {
+      "word": "nationalism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "민족의 독립과 통일을 통하여 민족을 중심으로 한 정치, 문화, 경제의 발전을 이룩하고자 하는 사상."
+      ],
+      "koreanDefinitions": [
+        "민족의 독립과 통일을 통하여 민족을 중심으로 한 정치, 문화, 경제의 발전을 이룩하고자 하는 사상."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "nationalist": {
+      "word": "nationalist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "민족주의자"
+      ],
+      "koreanDefinitions": [
+        "자기 민족이나 국가를 중요하게 여기는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "nationality": {
+      "word": "nationality",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "한 나라의 구성원이 되는 자격."
+      ],
+      "koreanDefinitions": [
+        "한 나라의 구성원이 되는 자격."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "negotiator": {
+      "word": "negotiator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "협상가"
+      ],
+      "koreanDefinitions": [
+        "서로 다른 의견을 조정해 합의를 이끌어 내는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "networking": {
+      "word": "networking",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "네트워킹"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터나 사람을 연결해 정보를 주고받는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "neural": {
+      "word": "neural",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "신경의"
+      ],
+      "koreanDefinitions": [
+        "신경이나 신경계와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "neuron": {
+      "word": "neuron",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "뉴런, 신경 세포"
+      ],
+      "koreanDefinitions": [
+        "신호를 전달하는 신경계의 세포"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "nitrogen": {
+      "word": "nitrogen",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상온에서 기체 상태로 존재하며 공기의 약 78%를 이루는, 색깔이나 냄새, 맛이 없는 원소."
+      ],
+      "koreanDefinitions": [
+        "상온에서 기체 상태로 존재하며 공기의 약 78%를 이루는, 색깔이나 냄새, 맛이 없는 원소."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "nonfiction": {
+      "word": "nonfiction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "꾸며 낸 이야기가 아닌, 사실을 바탕으로 쓴 문학 작품."
+      ],
+      "koreanDefinitions": [
+        "꾸며 낸 이야기가 아닌, 사실을 바탕으로 쓴 문학 작품."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "notation": {
+      "word": "notation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기보, 표기법"
+      ],
+      "koreanDefinitions": [
+        "음악의 소리와 리듬을 기호로 적는 방법"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "notification": {
+      "word": "notification",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "알림"
+      ],
+      "koreanDefinitions": [
+        "앱이나 기기가 새로운 소식이나 상태를 알려 주는 메시지"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "numerator": {
+      "word": "numerator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "분수나 분수식에서 가로줄 위에 있는 수 또는 식."
+      ],
+      "koreanDefinitions": [
+        "분수나 분수식에서 가로줄 위에 있는 수 또는 식."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "numerical": {
+      "word": "numerical",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "수와 관련되거나 수를 기준으로 하는."
+      ],
+      "koreanDefinitions": [
+        "수와 관련되거나 수를 기준으로 하는."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "offline": {
+      "word": "offline",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터나 통신 기기가 네트워크나 인터넷 등에 연결되어 있지 않은 상태."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터나 통신 기기가 네트워크나 인터넷 등에 연결되어 있지 않은 상태."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "operating": {
+      "word": "operating",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "작동하는, 운영의"
+      ],
+      "koreanDefinitions": [
+        "기기나 시스템이 작동하거나 운영되는 것과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "oppression": {
+      "word": "oppression",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "폭력을 써서 억지로 누름."
+      ],
+      "koreanDefinitions": [
+        "폭력을 써서 억지로 누름."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "orchestral": {
+      "word": "orchestral",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "관현악의"
+      ],
+      "koreanDefinitions": [
+        "여러 악기가 함께 연주하는 오케스트라의"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "organism": {
+      "word": "organism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "각 부분과 전체가 밀접한 관계를 맺으며 이루어진 조직체."
+      ],
+      "koreanDefinitions": [
+        "각 부분과 전체가 밀접한 관계를 맺으며 이루어진 조직체."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "ornament": {
+      "word": "ornament",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몸을 보기 좋게 꾸미는 데 쓰는 물건."
+      ],
+      "koreanDefinitions": [
+        "몸을 보기 좋게 꾸미는 데 쓰는 물건."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "oxygen": {
+      "word": "oxygen",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람이 숨을 쉬는 데 없어서는 안 되는, 공기 속에 많이 들어 있는 물질."
+      ],
+      "koreanDefinitions": [
+        "사람이 숨을 쉬는 데 없어서는 안 되는, 공기 속에 많이 들어 있는 물질."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "painting": {
+      "word": "painting",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여러 가지 선이나 색채로 평면에 그림을 그려 내는 미술의 한 분야."
+      ],
+      "koreanDefinitions": [
+        "여러 가지 선이나 색채로 평면에 그림을 그려 내는 미술의 한 분야."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "palette": {
+      "word": "palette",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "그림을 그릴 때에, 물감을 짜내어 섞는 데에 쓰는 판."
+      ],
+      "koreanDefinitions": [
+        "그림을 그릴 때에, 물감을 짜내어 섞는 데에 쓰는 판."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "pandemic": {
+      "word": "pandemic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "세계적 유행병"
+      ],
+      "koreanDefinitions": [
+        "전염병이 여러 나라에 널리 퍼지는 현상"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "parliamentarian": {
+      "word": "parliamentarian",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "국회의원"
+      ],
+      "koreanDefinitions": [
+        "의회에서 법과 정책을 논의하는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "parliamentary": {
+      "word": "parliamentary",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "의회의"
+      ],
+      "koreanDefinitions": [
+        "의회와 의회 활동에 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "participatory": {
+      "word": "participatory",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "참여형의"
+      ],
+      "koreanDefinitions": [
+        "사람들이 의사 결정에 직접 참여하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "password": {
+      "word": "password",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "비밀을 지키기 위해 관계가 있는 사람들끼리만 알 수 있게 정한 기호."
+      ],
+      "koreanDefinitions": [
+        "비밀을 지키기 위해 관계가 있는 사람들끼리만 알 수 있게 정한 기호."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "pathogen": {
+      "word": "pathogen",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "세균, 바이러스, 기생충 등 병을 일으키는 생물."
+      ],
+      "koreanDefinitions": [
+        "세균, 바이러스, 기생충 등 병을 일으키는 생물."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "pathology": {
+      "word": "pathology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "의학의 한 분야로, 병의 종류, 원인, 발생, 진행 과정 등을 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "의학의 한 분야로, 병의 종류, 원인, 발생, 진행 과정 등을 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "patronage": {
+      "word": "patronage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건이나 장소 등을 좋아하여 자주 사용함."
+      ],
+      "koreanDefinitions": [
+        "물건이나 장소 등을 좋아하여 자주 사용함."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "percentile": {
+      "word": "percentile",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "백분위수"
+      ],
+      "koreanDefinitions": [
+        "자료에서 특정 비율의 위치를 나타내는 값"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "percussion": {
+      "word": "percussion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "타악기"
+      ],
+      "koreanDefinitions": [
+        "두드리거나 흔들어 소리 내는 악기"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "performer": {
+      "word": "performer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공연자"
+      ],
+      "koreanDefinitions": [
+        "무대에서 연기하거나 음악과 춤을 보여 주는 사람"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "perimeter": {
+      "word": "perimeter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "둘레"
+      ],
+      "koreanDefinitions": [
+        "도형의 바깥쪽 선을 모두 더한 길이"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "permutation": {
+      "word": "permutation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "순열"
+      ],
+      "koreanDefinitions": [
+        "여러 대상을 순서를 정해 배열하는 방법"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "perpendicular": {
+      "word": "perpendicular",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수직인"
+      ],
+      "koreanDefinitions": [
+        "두 선이 직각으로 만나는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "petition": {
+      "word": "petition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "억울하거나 딱한 사정을 남에게 알려 도와주기를 간절히 바람."
+      ],
+      "koreanDefinitions": [
+        "억울하거나 딱한 사정을 남에게 알려 도와주기를 간절히 바람."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "phishing": {
+      "word": "phishing",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "피싱"
+      ],
+      "koreanDefinitions": [
+        "사람을 속여 개인정보를 빼내는 행위"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "photography": {
+      "word": "photography",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사진술"
+      ],
+      "koreanDefinitions": [
+        "사진을 찍고 표현하는 예술 활동"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "photosynthesis": {
+      "word": "photosynthesis",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "녹색 식물이 태양 에너지를 이용하여 이산화 탄소와 수분으로 유기물을 만들어 내는 과정."
+      ],
+      "koreanDefinitions": [
+        "녹색 식물이 태양 에너지를 이용하여 이산화 탄소와 수분으로 유기물을 만들어 내는 과정."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "photosynthetic": {
+      "word": "photosynthetic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "광합성의"
+      ],
+      "koreanDefinitions": [
+        "빛을 이용해 양분을 만드는 과정과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "physiology": {
+      "word": "physiology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생물의 목숨을 이어 나가기 위해 몸이 기능하거나 작용하는 원리."
+      ],
+      "koreanDefinitions": [
+        "생물의 목숨을 이어 나가기 위해 몸이 기능하거나 작용하는 원리."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "pigment": {
+      "word": "pigment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물체의 색깔이 나타나도록 하는 성분."
+      ],
+      "koreanDefinitions": [
+        "물체의 색깔이 나타나도록 하는 성분."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "plagiarism": {
+      "word": "plagiarism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "글, 노래 등을 지을 때 다른 사람의 작품의 일부를 몰래 따와서 씀."
+      ],
+      "koreanDefinitions": [
+        "글, 노래 등을 지을 때 다른 사람의 작품의 일부를 몰래 따와서 씀."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "plugin": {
+      "word": "plugin",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "플러그인"
+      ],
+      "koreanDefinitions": [
+        "프로그램에 기능을 더해 주는 추가 모듈"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "podcast": {
+      "word": "podcast",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "팟캐스트"
+      ],
+      "koreanDefinitions": [
+        "인터넷으로 들을 수 있는 정기 오디오 방송"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "polarization": {
+      "word": "polarization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "두 가지의 생각이나 행동 등이 서로 점점 더 달라지고 멀어짐."
+      ],
+      "koreanDefinitions": [
+        "두 가지의 생각이나 행동 등이 서로 점점 더 달라지고 멀어짐."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "policymaker": {
+      "word": "policymaker",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나라의 정치를 맡아서 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "나라의 정치를 맡아서 하는 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "polygon": {
+      "word": "polygon",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "삼각형이나 사각형 등과 같이 세 개 이상의 직선으로 둘러싸인 평면 도형."
+      ],
+      "koreanDefinitions": [
+        "삼각형이나 사각형 등과 같이 세 개 이상의 직선으로 둘러싸인 평면 도형."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "polyhedron": {
+      "word": "polyhedron",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "넷 이상의 평면으로 둘러싸인 입체."
+      ],
+      "koreanDefinitions": [
+        "넷 이상의 평면으로 둘러싸인 입체."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "polynomial": {
+      "word": "polynomial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다항식"
+      ],
+      "koreanDefinitions": [
+        "여러 항을 더하거나 뺀 식"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "portraiture": {
+      "word": "portraiture",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "초상화"
+      ],
+      "koreanDefinitions": [
+        "사람의 모습을 표현하는 그림이나 사진"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "postulate": {
+      "word": "postulate",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공리"
+      ],
+      "koreanDefinitions": [
+        "증명하지 않고 참이라고 받아들이는 기본 명제"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "pottery": {
+      "word": "pottery",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "잿물을 덮지 않은, 진흙만으로 구워 만든 윤기가 없는 그릇."
+      ],
+      "koreanDefinitions": [
+        "잿물을 덮지 않은, 진흙만으로 구워 만든 윤기가 없는 그릇."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "precedent": {
+      "word": "precedent",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이전에 있었던 사례."
+      ],
+      "koreanDefinitions": [
+        "이전에 있었던 사례."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "precipitation": {
+      "word": "precipitation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "강수"
+      ],
+      "koreanDefinitions": [
+        "비나 눈 등이 대기에서 지표로 떨어지는 현상"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "presidency": {
+      "word": "presidency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "대통령직"
+      ],
+      "koreanDefinitions": [
+        "대통령의 지위나 임기"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "printmaking": {
+      "word": "printmaking",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "판화 제작"
+      ],
+      "koreanDefinitions": [
+        "판에 그림을 새겨 여러 장 찍는 미술 활동"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "privatization": {
+      "word": "privatization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "개인의 소유가 됨. 또는 개인의 소유로 만듦."
+      ],
+      "koreanDefinitions": [
+        "개인의 소유가 됨. 또는 개인의 소유로 만듦."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "processor": {
+      "word": "processor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터에서 명령을 읽고 데이터를 처리하는 중앙 처리 장치."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터에서 명령을 읽고 데이터를 처리하는 중앙 처리 장치."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "programming": {
+      "word": "programming",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터를 사용하여 문제를 풀거나 컴퓨터에 작업을 처리하도록 시키기 위하여 필요한 절차를 컴퓨터가 이해할 수 있는 언어로 작성하는 일."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터를 사용하여 문제를 풀거나 컴퓨터에 작업을 처리하도록 시키기 위하여 필요한 절차를 컴퓨터가 이해할 수 있는 언어로 작성하는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "progression": {
+      "word": "progression",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수열, 진행"
+      ],
+      "koreanDefinitions": [
+        "일정한 규칙에 따라 차례로 이어지는 수나 상태의 흐름"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "proposition": {
+      "word": "proposition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 문제에 대한 논리적 판단 내용과 주장을 나타낸 짧은 문장."
+      ],
+      "koreanDefinitions": [
+        "어떤 문제에 대한 논리적 판단 내용과 주장을 나타낸 짧은 문장."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "prose": {
+      "word": "prose",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "글자의 수나 운율 같은 형식을 따르지 않고 소설, 수필 등과 같이 자유롭게 쓴 글."
+      ],
+      "koreanDefinitions": [
+        "글자의 수나 운율 같은 형식을 따르지 않고 소설, 수필 등과 같이 자유롭게 쓴 글."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "prosecution": {
+      "word": "prosecution",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "형사 사건에 대해, 법원에 심판을 신청하여 이를 수행하는 일."
+      ],
+      "koreanDefinitions": [
+        "형사 사건에 대해, 법원에 심판을 신청하여 이를 수행하는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "prosecutor": {
+      "word": "prosecutor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "범죄를 수사하고 범인을 고발하는 사법 공무원."
+      ],
+      "koreanDefinitions": [
+        "범죄를 수사하고 범인을 고발하는 사법 공무원."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "protagonist": {
+      "word": "protagonist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주인공"
+      ],
+      "koreanDefinitions": [
+        "이야기에서 중심이 되는 인물"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "protocol": {
+      "word": "protocol",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "통신 규약"
+      ],
+      "koreanDefinitions": [
+        "기기나 프로그램이 정보를 주고받을 때 지키는 약속"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "publicity": {
+      "word": "publicity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "널리 알림. 또는 그 소식."
+      ],
+      "koreanDefinitions": [
+        "널리 알림. 또는 그 소식."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "publicize": {
+      "word": "publicize",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "널리 알리다."
+      ],
+      "koreanDefinitions": [
+        "널리 알리다."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "quadratic": {
+      "word": "quadratic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이차의"
+      ],
+      "koreanDefinitions": [
+        "제곱 항을 포함하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "query": {
+      "word": "query",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "검색어, 질의"
+      ],
+      "koreanDefinitions": [
+        "자료를 찾거나 정보를 요청하는 말이나 명령"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "quotient": {
+      "word": "quotient",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몫"
+      ],
+      "koreanDefinitions": [
+        "나눗셈에서 피제수를 제수로 나눈 결과"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "radiation": {
+      "word": "radiation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "라듐, 우라늄 등의 방사성 원소가 작은 입자로 부서지면서 내쏘는 알파선, 감마선, 베타선 등의 전자파."
+      ],
+      "koreanDefinitions": [
+        "라듐, 우라늄 등의 방사성 원소가 작은 입자로 부서지면서 내쏘는 알파선, 감마선, 베타선 등의 전자파."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "radicalism": {
+      "word": "radicalism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "현재의 사회 질서나 정치 체제 등을 급격하게 바꾸려고 하는 주장이나 태도."
+      ],
+      "koreanDefinitions": [
+        "현재의 사회 질서나 정치 체제 등을 급격하게 바꾸려고 하는 주장이나 태도."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "radius": {
+      "word": "radius",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원이나 구의 중심에서 그 둘레나 면의 한 점까지 이어지는 선분. 또는 그 선분의 길이."
+      ],
+      "koreanDefinitions": [
+        "원이나 구의 중심에서 그 둘레나 면의 한 점까지 이어지는 선분. 또는 그 선분의 길이."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "realism": {
+      "word": "realism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "현실의 조건이나 상태를 그대로 받아들이며 그것을 바탕으로 생각하고 행동하는 태도."
+      ],
+      "koreanDefinitions": [
+        "현실의 조건이나 상태를 그대로 받아들이며 그것을 바탕으로 생각하고 행동하는 태도."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "realistic": {
+      "word": "realistic",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "사실과 꼭 같다."
+      ],
+      "koreanDefinitions": [
+        "사실과 꼭 같다."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "reasoning": {
+      "word": "reasoning",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "논리나 이치에 알맞게 함."
+      ],
+      "koreanDefinitions": [
+        "논리나 이치에 알맞게 함."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "reboot": {
+      "word": "reboot",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "재부팅하다"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터나 기기를 껐다가 다시 시작하다"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "reconciliation": {
+      "word": "reconciliation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "화해"
+      ],
+      "koreanDefinitions": [
+        "갈등하던 사람들이 다시 관계를 회복하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "recurrence": {
+      "word": "recurrence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "점화, 재귀"
+      ],
+      "koreanDefinitions": [
+        "앞의 항이나 상태를 이용해 다음 항을 정하는 관계"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "recycling": {
+      "word": "recycling",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "쓰고 버리는 물건을 다른 데에 다시 사용하거나 사용할 수 있게 함."
+      ],
+      "koreanDefinitions": [
+        "쓰고 버리는 물건을 다른 데에 다시 사용하거나 사용할 수 있게 함."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "referendum": {
+      "word": "referendum",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "국민 투표"
+      ],
+      "koreanDefinitions": [
+        "중요한 문제를 국민의 투표로 결정하는 제도"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "regression": {
+      "word": "regression",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "회귀 분석"
+      ],
+      "koreanDefinitions": [
+        "자료 사이의 관계를 이용해 값을 추정하는 통계 방법"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "rehearsal": {
+      "word": "rehearsal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "연습으로 미리 함. 또는 그런 일."
+      ],
+      "koreanDefinitions": [
+        "연습으로 미리 함. 또는 그런 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "remainder": {
+      "word": "remainder",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나머지"
+      ],
+      "koreanDefinitions": [
+        "나눗셈에서 끝까지 나누어지지 않고 남는 수"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "renaissance": {
+      "word": "renaissance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "르네상스"
+      ],
+      "koreanDefinitions": [
+        "14세기부터 유럽에서 고대 문화를 되살리며 발전한 예술과 사상의 흐름"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "renewable": {
+      "word": "renewable",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "재생 가능한"
+      ],
+      "koreanDefinitions": [
+        "다시 만들어져 계속 사용할 수 있는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "repository": {
+      "word": "repository",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "저장소"
+      ],
+      "koreanDefinitions": [
+        "코드나 자료를 모아 보관하고 관리하는 공간"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "reproduction": {
+      "word": "reproduction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생식, 번식"
+      ],
+      "koreanDefinitions": [
+        "생물이 자기와 같은 종류의 개체를 만들어 내는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "residence": {
+      "word": "residence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람이 살고 있거나 살았던 곳."
+      ],
+      "koreanDefinitions": [
+        "사람이 살고 있거나 살았던 곳."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "residential": {
+      "word": "residential",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주거의"
+      ],
+      "koreanDefinitions": [
+        "사람이 생활하는 집이나 지역에 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "respiration": {
+      "word": "respiration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "호흡"
+      ],
+      "koreanDefinitions": [
+        "생물이 산소를 이용해 에너지를 얻는 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "respiratory": {
+      "word": "respiratory",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "호흡의"
+      ],
+      "koreanDefinitions": [
+        "호흡 기관이나 호흡 과정과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "revolutionary": {
+      "word": "revolutionary",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "어떤 과정이나 분야에서 전혀 새로운 시기를 열어 놓을 만큼 이전의 것과 뚜렷이 구분되는."
+      ],
+      "koreanDefinitions": [
+        "어떤 과정이나 분야에서 전혀 새로운 시기를 열어 놓을 만큼 이전의 것과 뚜렷이 구분되는."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "rhyme": {
+      "word": "rhyme",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "한시의 운으로 다는 글자."
+      ],
+      "koreanDefinitions": [
+        "한시의 운으로 다는 글자."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "rhythmic": {
+      "word": "rhythmic",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "사람이나 물체의 움직임이 일정한 사이를 두고 조화롭게 규칙적으로 되풀이되는."
+      ],
+      "koreanDefinitions": [
+        "사람이나 물체의 움직임이 일정한 사이를 두고 조화롭게 규칙적으로 되풀이되는."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "rights": {
+      "word": "rights",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "권리"
+      ],
+      "koreanDefinitions": [
+        "사람이 마땅히 누리거나 행사할 수 있는 자격"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "robotics": {
+      "word": "robotics",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "로봇 공학"
+      ],
+      "koreanDefinitions": [
+        "로봇의 설계와 움직임을 연구하는 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "rotation": {
+      "word": "rotation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물체 자체가 빙빙 돎."
+      ],
+      "koreanDefinitions": [
+        "물체 자체가 빙빙 돎."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "router": {
+      "word": "router",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "라우터"
+      ],
+      "koreanDefinitions": [
+        "네트워크 사이에서 자료를 전달하는 장치"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "runtime": {
+      "word": "runtime",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "실행 시간 환경"
+      ],
+      "koreanDefinitions": [
+        "프로그램이 실제로 실행되는 환경"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "salinity": {
+      "word": "salinity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "염분"
+      ],
+      "koreanDefinitions": [
+        "물에 녹아 있는 소금의 양"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "satire": {
+      "word": "satire",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "풍자의 성격을 지닌 특성."
+      ],
+      "koreanDefinitions": [
+        "풍자의 성격을 지닌 특성."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "scalar": {
+      "word": "scalar",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "스칼라"
+      ],
+      "koreanDefinitions": [
+        "크기만 있고 방향은 없는 양"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "scenery": {
+      "word": "scenery",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자연이나 지역의 아름다운 모습."
+      ],
+      "koreanDefinitions": [
+        "자연이나 지역의 아름다운 모습."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "screenplay": {
+      "word": "screenplay",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "연극이나 영화에서, 대사나 장면의 설명 등을 적어 놓은 글."
+      ],
+      "koreanDefinitions": [
+        "연극이나 영화에서, 대사나 장면의 설명 등을 적어 놓은 글."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "screenshot": {
+      "word": "screenshot",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "화면 캡처"
+      ],
+      "koreanDefinitions": [
+        "화면에 보이는 모습을 이미지로 저장한 것"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "script": {
+      "word": "script",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "대본"
+      ],
+      "koreanDefinitions": [
+        "공연이나 영상에서 말과 장면을 적어 둔 글"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "sculptor": {
+      "word": "sculptor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "조각을 전문적으로 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "조각을 전문적으로 하는 사람."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "sediment": {
+      "word": "sediment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "퇴적물"
+      ],
+      "koreanDefinitions": [
+        "물이나 바람에 운반된 물질이 쌓여 생긴 물질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "segregation": {
+      "word": "segregation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다른 것과 서로 통하지 못하게 사이를 막거나 떼어 놓음."
+      ],
+      "koreanDefinitions": [
+        "다른 것과 서로 통하지 못하게 사이를 막거나 떼어 놓음."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "sensor": {
+      "word": "sensor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "소리, 빛, 온도 등의 발생이나 변화를 알아내는 기계 장치."
+      ],
+      "koreanDefinitions": [
+        "소리, 빛, 온도 등의 발생이나 변화를 알아내는 기계 장치."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "sensory": {
+      "word": "sensory",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "감각의"
+      ],
+      "koreanDefinitions": [
+        "감각 기관이나 감각을 통해 느끼는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "setting": {
+      "word": "setting",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "배경"
+      ],
+      "koreanDefinitions": [
+        "이야기나 장면이 펼쳐지는 시간과 장소"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "settings": {
+      "word": "settings",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "설정"
+      ],
+      "koreanDefinitions": [
+        "기기나 프로그램의 작동 방식을 정하는 항목"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "simulation": {
+      "word": "simulation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "실제의 사건이나 현상의 과정을 검토하고 그 결과를 예측하기 위해 해 보는 실험."
+      ],
+      "koreanDefinitions": [
+        "실제의 사건이나 현상의 과정을 검토하고 그 결과를 예측하기 위해 해 보는 실험."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "skeletal": {
+      "word": "skeletal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "뼈대의"
+      ],
+      "koreanDefinitions": [
+        "뼈나 골격과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "skeleton": {
+      "word": "skeleton",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "골격"
+      ],
+      "koreanDefinitions": [
+        "몸을 지지하고 모양을 이루는 뼈의 구조"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "sketch": {
+      "word": "sketch",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "스케치"
+      ],
+      "koreanDefinitions": [
+        "대상이나 장면의 특징을 빠르게 그린 간단한 그림"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "smartphone": {
+      "word": "smartphone",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "스마트폰"
+      ],
+      "koreanDefinitions": [
+        "통화와 인터넷 기능을 함께 갖춘 휴대 전화"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "socialism": {
+      "word": "socialism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "개인의 재산을 인정하지 않고 생산 수단을 사회화하여 자본주의를 넘어서는 사회 제도를 실현하려는 사상. 또는 그 운동."
+      ],
+      "koreanDefinitions": [
+        "개인의 재산을 인정하지 않고 생산 수단을 사회화하여 자본주의를 넘어서는 사회 제도를 실현하려는 사상. 또는 그 운동."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "solar": {
+      "word": "solar",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "태양의"
+      ],
+      "koreanDefinitions": [
+        "태양과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "solute": {
+      "word": "solute",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "용질"
+      ],
+      "koreanDefinitions": [
+        "용액에 녹아 있는 물질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "solvent": {
+      "word": "solvent",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 물질을 녹이는 데 쓰는 액체. 또는 액체를 액체에 녹일 때 양이 많은 쪽의 액체."
+      ],
+      "koreanDefinitions": [
+        "어떤 물질을 녹이는 데 쓰는 액체. 또는 액체를 액체에 녹일 때 양이 많은 쪽의 액체."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "sonata": {
+      "word": "sonata",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주로 3악장 또는 4악장으로 구성된, 기악의 독주나 합주를 위한 서양식 곡."
+      ],
+      "koreanDefinitions": [
+        "주로 3악장 또는 4악장으로 구성된, 기악의 독주나 합주를 위한 서양식 곡."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "soundtrack": {
+      "word": "soundtrack",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음악 삽입곡"
+      ],
+      "koreanDefinitions": [
+        "영화나 영상에 사용되는 음악"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "sovereignty": {
+      "word": "sovereignty",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "국민과 국토를 다스리는 권리."
+      ],
+      "koreanDefinitions": [
+        "국민과 국토를 다스리는 권리."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "spreadsheet": {
+      "word": "spreadsheet",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "스프레드시트"
+      ],
+      "koreanDefinitions": [
+        "표 형태로 자료를 계산하고 정리하는 프로그램"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "stanza": {
+      "word": "stanza",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "시에서 몇 행을 의미적으로 구분하여 한 단위로 묶은 것."
+      ],
+      "koreanDefinitions": [
+        "시에서 몇 행을 의미적으로 구분하여 한 단위로 묶은 것."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "statistical": {
+      "word": "statistical",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "통계에 따르는."
+      ],
+      "koreanDefinitions": [
+        "통계에 따르는."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "statistics": {
+      "word": "statistics",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 현상을 통계를 통해 관찰 또는 연구하는 학문."
+      ],
+      "koreanDefinitions": [
+        "어떤 현상을 통계를 통해 관찰 또는 연구하는 학문."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "statute": {
+      "word": "statute",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "법률"
+      ],
+      "koreanDefinitions": [
+        "국가나 기관이 정하여 지키도록 한 규칙"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "stochastic": {
+      "word": "stochastic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "확률적인"
+      ],
+      "koreanDefinitions": [
+        "우연과 확률에 따라 달라지는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "storyboard": {
+      "word": "storyboard",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "스토리보드"
+      ],
+      "koreanDefinitions": [
+        "영상 장면의 순서와 구도를 미리 그린 계획표"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "streaming": {
+      "word": "streaming",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "스트리밍"
+      ],
+      "koreanDefinitions": [
+        "파일을 모두 내려받지 않고 바로 재생하는 방식"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "subscription": {
+      "word": "subscription",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "구독"
+      ],
+      "koreanDefinitions": [
+        "정해진 기간 동안 콘텐츠나 서비스를 계속 이용하는 계약"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "subset": {
+      "word": "subset",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "부분집합"
+      ],
+      "koreanDefinitions": [
+        "큰 집합에 포함된 작은 집합"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "subsidy": {
+      "word": "subsidy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일을 하도록 권하기 위해 보태어 도와주는 돈."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 하도록 권하기 위해 보태어 도와주는 돈."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "subtraction": {
+      "word": "subtraction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수나 식 등을 빼서 계산함. 또는 그런 셈."
+      ],
+      "koreanDefinitions": [
+        "수나 식 등을 빼서 계산함. 또는 그런 셈."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "summation": {
+      "word": "summation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "합산"
+      ],
+      "koreanDefinitions": [
+        "여러 수를 모두 더하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "surrealism": {
+      "word": "surrealism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "현실과 이성의 제약을 벗어나 자유롭게 표현하며, 매우 주관적인 특성을 지닌 예술의 경향."
+      ],
+      "koreanDefinitions": [
+        "현실과 이성의 제약을 벗어나 자유롭게 표현하며, 매우 주관적인 특성을 지닌 예술의 경향."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "surveillance": {
+      "word": "surveillance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람을 단속하거나 상황을 통제하기 위하여 주의 깊게 지켜봄."
+      ],
+      "koreanDefinitions": [
+        "사람을 단속하거나 상황을 통제하기 위하여 주의 깊게 지켜봄."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "sustainability": {
+      "word": "sustainability",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지속 가능성"
+      ],
+      "koreanDefinitions": [
+        "환경과 사회를 오래 유지할 수 있는 성질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "sustainable": {
+      "word": "sustainable",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지속 가능한"
+      ],
+      "koreanDefinitions": [
+        "환경과 자원을 해치지 않고 오래 유지할 수 있는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "symbolism": {
+      "word": "symbolism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 감정이나 관념을 직접적으로 표현하지 않고 상징적인 방법으로 표현하려는 태도나 경향."
+      ],
+      "koreanDefinitions": [
+        "어떤 감정이나 관념을 직접적으로 표현하지 않고 상징적인 방법으로 표현하려는 태도나 경향."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "symmetry": {
+      "word": "symmetry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "두 사물이 서로 크기나 모양이 정확히 같아 한 쌍을 이룸."
+      ],
+      "koreanDefinitions": [
+        "두 사물이 서로 크기나 모양이 정확히 같아 한 쌍을 이룸."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "syntax": {
+      "word": "syntax",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "문법"
+      ],
+      "koreanDefinitions": [
+        "프로그램 명령을 작성할 때 지켜야 하는 규칙"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "tablet": {
+      "word": "tablet",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "태블릿"
+      ],
+      "koreanDefinitions": [
+        "화면을 손가락으로 눌러 조작하는 휴대용 컴퓨터"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "tapestry": {
+      "word": "tapestry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "태피스트리"
+      ],
+      "koreanDefinitions": [
+        "실로 그림이나 무늬를 짜 넣은 장식용 직물"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "tariff": {
+      "word": "tariff",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "관세"
+      ],
+      "koreanDefinitions": [
+        "나라 사이에 물건을 사고팔 때 부과하는 세금"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "technological": {
+      "word": "technological",
+      "partOfSpeech": "determiner",
+      "koreanGlosses": [
+        "기술에 관계가 있거나 기술에 의한."
+      ],
+      "koreanDefinitions": [
+        "기술에 관계가 있거나 기술에 의한."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "tectonic": {
+      "word": "tectonic",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지각 변동의"
+      ],
+      "koreanDefinitions": [
+        "지구 표면의 판 움직임과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "telescope": {
+      "word": "telescope",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "멀리 있는 물체를 크고 분명하게 볼 수 있도록 만든 기구."
+      ],
+      "koreanDefinitions": [
+        "멀리 있는 물체를 크고 분명하게 볼 수 있도록 만든 기구."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "tempo": {
+      "word": "tempo",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일이 진행되는 빠르기."
+      ],
+      "koreanDefinitions": [
+        "일이 진행되는 빠르기."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "tensor": {
+      "word": "tensor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "텐서"
+      ],
+      "koreanDefinitions": [
+        "여러 방향의 수 관계를 나타내는 수학적 대상"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "terrestrial": {
+      "word": "terrestrial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "육상의"
+      ],
+      "koreanDefinitions": [
+        "땅이나 육지에 사는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "territorial": {
+      "word": "territorial",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "영토의"
+      ],
+      "koreanDefinitions": [
+        "국가나 지역의 땅과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "textile": {
+      "word": "textile",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "직물"
+      ],
+      "koreanDefinitions": [
+        "실을 짜서 만든 천이나 섬유 재료"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "texture": {
+      "word": "texture",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 재료에서 느껴지는 독특한 느낌."
+      ],
+      "koreanDefinitions": [
+        "어떤 재료에서 느껴지는 독특한 느낌."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "theatrical": {
+      "word": "theatrical",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "연극의"
+      ],
+      "koreanDefinitions": [
+        "연극 공연이나 무대와 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "theorem": {
+      "word": "theorem",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정리"
+      ],
+      "koreanDefinitions": [
+        "증명할 수 있는 수학적 명제"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "thermal": {
+      "word": "thermal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "열의"
+      ],
+      "koreanDefinitions": [
+        "열과 관련된"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "science"
+    },
+    "timbre": {
+      "word": "timbre",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음색"
+      ],
+      "koreanDefinitions": [
+        "같은 높이의 소리도 악기나 목소리에 따라 다르게 들리는 특징"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "topology": {
+      "word": "topology",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "위상 수학"
+      ],
+      "koreanDefinitions": [
+        "모양의 연결과 연속성을 다루는 수학 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "touchscreen": {
+      "word": "touchscreen",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "터치스크린"
+      ],
+      "koreanDefinitions": [
+        "화면을 손가락으로 눌러 조작하는 장치"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "transformation": {
+      "word": "transformation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원래의 모양이나 형태를 바꿈."
+      ],
+      "koreanDefinitions": [
+        "원래의 모양이나 형태를 바꿈."
+      ],
+      "source": "krdict-reader",
+      "domain": "math"
+    },
+    "translation": {
+      "word": "translation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "평행이동"
+      ],
+      "koreanDefinitions": [
+        "도형을 모양과 크기 그대로 일정한 방향으로 옮기는 변환"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "transparency": {
+      "word": "transparency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "투명성"
+      ],
+      "koreanDefinitions": [
+        "과정과 정보를 숨김없이 공개하는 성질"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "trigonometric": {
+      "word": "trigonometric",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "삼각법의"
+      ],
+      "koreanDefinitions": [
+        "삼각형의 각과 변 관계에 관한"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "trigonometry": {
+      "word": "trigonometry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "삼각법"
+      ],
+      "koreanDefinitions": [
+        "삼각형의 변과 각 사이 관계를 다루는 분야"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "troubleshoot": {
+      "word": "troubleshoot",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "문제를 해결하다"
+      ],
+      "koreanDefinitions": [
+        "기기나 프로그램의 원인을 찾아 문제를 해결하다"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "typography": {
+      "word": "typography",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "타이포그래피"
+      ],
+      "koreanDefinitions": [
+        "글자의 모양과 배치를 디자인하는 일"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "uncertain": {
+      "word": "uncertain",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "불확실한"
+      ],
+      "koreanDefinitions": [
+        "결과나 사실을 분명히 알 수 없는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "unionize": {
+      "word": "unionize",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "노동조합을 만들다"
+      ],
+      "koreanDefinitions": [
+        "노동자들이 권리를 위해 조합을 조직하다"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "society"
+    },
+    "upload": {
+      "word": "upload",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터 통신망을 통하여 다른 컴퓨터 시스템에 파일이나 자료를 보내는 일."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터 통신망을 통하여 다른 컴퓨터 시스템에 파일이나 자료를 보내는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "urbanization": {
+      "word": "urbanization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "도시의 문화가 전해져서 도시가 아닌 곳이 도시처럼 됨. 또는 그렇게 만듦."
+      ],
+      "koreanDefinitions": [
+        "도시의 문화가 전해져서 도시가 아닌 곳이 도시처럼 됨. 또는 그렇게 만듦."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "username": {
+      "word": "username",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사용자 이름"
+      ],
+      "koreanDefinitions": [
+        "서비스에서 사용자를 구별하는 이름"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "variance": {
+      "word": "variance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "분산"
+      ],
+      "koreanDefinitions": [
+        "자료가 평균에서 얼마나 떨어져 있는지를 나타내는 값"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "vector": {
+      "word": "vector",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "벡터"
+      ],
+      "koreanDefinitions": [
+        "크기와 방향을 함께 나타내는 양"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "math"
+    },
+    "velocity": {
+      "word": "velocity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물체가 움직이거나 일이 진행되는 빠르기의 크기. 또는 그런 빠르기를 이루는 힘."
+      ],
+      "koreanDefinitions": [
+        "물체가 움직이거나 일이 진행되는 빠르기의 크기. 또는 그런 빠르기를 이루는 힘."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "verification": {
+      "word": "verification",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "틀림없이 그러한지를 알아보거나 인정함."
+      ],
+      "koreanDefinitions": [
+        "틀림없이 그러한지를 알아보거나 인정함."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "verify": {
+      "word": "verify",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "틀림없이 그러한지를 알아보거나 인정하다."
+      ],
+      "koreanDefinitions": [
+        "틀림없이 그러한지를 알아보거나 인정하다."
+      ],
+      "source": "krdict-reader",
+      "domain": "digital"
+    },
+    "virtualization": {
+      "word": "virtualization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "가상화"
+      ],
+      "koreanDefinitions": [
+        "컴퓨터 자원을 가상 환경처럼 나누어 쓰는 기술"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "visualize": {
+      "word": "visualize",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "보이지 않는 것이 일정한 형태로 나타나 보이다. 또는 그렇게 되게 하다."
+      ],
+      "koreanDefinitions": [
+        "보이지 않는 것이 일정한 형태로 나타나 보이다. 또는 그렇게 되게 하다."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "vocal": {
+      "word": "vocal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "성악의, 목소리의"
+      ],
+      "koreanDefinitions": [
+        "사람의 목소리로 노래하는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "volcano": {
+      "word": "volcano",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "땅속에 있는 가스나 용암이 땅을 뚫고 터져 나오는 것. 또는 그로 인해 생긴 산."
+      ],
+      "koreanDefinitions": [
+        "땅속에 있는 가스나 용암이 땅을 뚫고 터져 나오는 것. 또는 그로 인해 생긴 산."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "voltage": {
+      "word": "voltage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전기장이나 도체 내에 있는 두 점 사이의 전기 에너지의 차."
+      ],
+      "koreanDefinitions": [
+        "전기장이나 도체 내에 있는 두 점 사이의 전기 에너지의 차."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "watercolor": {
+      "word": "watercolor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수채화"
+      ],
+      "koreanDefinitions": [
+        "물에 물감을 풀어 그린 그림"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "arts"
+    },
+    "wavelength": {
+      "word": "wavelength",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전파나 음파의 파동에서, 같은 위상을 가진 서로 이웃한 두 점 사이의 거리."
+      ],
+      "koreanDefinitions": [
+        "전파나 음파의 파동에서, 같은 위상을 가진 서로 이웃한 두 점 사이의 거리."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "weathering": {
+      "word": "weathering",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지구 표면에 있는 암석이 햇빛, 공기, 물, 생물 등의 작용으로 조금씩 깨지고 부서지는 일."
+      ],
+      "koreanDefinitions": [
+        "지구 표면에 있는 암석이 햇빛, 공기, 물, 생물 등의 작용으로 조금씩 깨지고 부서지는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "science"
+    },
+    "weaving": {
+      "word": "weaving",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기계나 베틀 등으로 천을 짜는 일."
+      ],
+      "koreanDefinitions": [
+        "기계나 베틀 등으로 천을 짜는 일."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "webpage": {
+      "word": "webpage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "웹 페이지"
+      ],
+      "koreanDefinitions": [
+        "인터넷에서 하나의 화면으로 열리는 문서"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "widespread": {
+      "word": "widespread",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "소문 등이 널리 알려져 있다."
+      ],
+      "koreanDefinitions": [
+        "소문 등이 널리 알려져 있다."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    },
+    "wireless": {
+      "word": "wireless",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "무선의"
+      ],
+      "koreanDefinitions": [
+        "전선 없이 신호를 주고받는"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "woodcut": {
+      "word": "woodcut",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나무 판에 새겨서 찍은 그림."
+      ],
+      "koreanDefinitions": [
+        "나무 판에 새겨서 찍은 그림."
+      ],
+      "source": "krdict-reader",
+      "domain": "arts"
+    },
+    "workflow": {
+      "word": "workflow",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "작업 흐름"
+      ],
+      "koreanDefinitions": [
+        "일이 처리되는 순서와 과정"
+      ],
+      "source": "subject-reading-authored-content-v1",
+      "domain": "digital"
+    },
+    "workforce": {
+      "word": "workforce",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일을 하는 데 필요한 인원."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 하는 데 필요한 인원."
+      ],
+      "source": "krdict-reader",
+      "domain": "society"
+    }
+  }
+}

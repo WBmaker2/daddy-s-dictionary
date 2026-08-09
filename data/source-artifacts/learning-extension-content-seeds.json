@@ -1,0 +1,5551 @@
+{
+  "schemaVersion": 1,
+  "source": "krdict-reader",
+  "generatedAt": "2026-08-09",
+  "seeds": {
+    "more": {
+      "word": "more",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "비교의 대상이나 어떤 기준보다 정도가 크다."
+      ],
+      "koreanDefinitions": [
+        "비교의 대상이나 어떤 기준보다 정도가 크다."
+      ],
+      "source": "krdict-reader"
+    },
+    "most": {
+      "word": "most",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "여럿 중에서 가장."
+      ],
+      "koreanDefinitions": [
+        "여럿 중에서 가장."
+      ],
+      "source": "krdict-reader"
+    },
+    "really": {
+      "word": "really",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어떤 행동이나 상태 등을 강조함을 나타내는 말."
+      ],
+      "koreanDefinitions": [
+        "어떤 행동이나 상태 등을 강조함을 나타내는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "something": {
+      "word": "something",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "정확히 가리키는 대상이 정해지지 않은 사물이나 사실."
+      ],
+      "koreanDefinitions": [
+        "정확히 가리키는 대상이 정해지지 않은 사물이나 사실."
+      ],
+      "source": "krdict-reader"
+    },
+    "less": {
+      "word": "less",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "비교의 대상이나 어떤 기준보다 정도가 약하다."
+      ],
+      "koreanDefinitions": [
+        "비교의 대상이나 어떤 기준보다 정도가 약하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "least": {
+      "word": "least",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "(비유적으로) 아주 적거나 사소한 것."
+      ],
+      "koreanDefinitions": [
+        "(비유적으로) 아주 적거나 사소한 것."
+      ],
+      "source": "krdict-reader"
+    },
+    "actually": {
+      "word": "actually",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "사실 말하자면."
+      ],
+      "koreanDefinitions": [
+        "사실 말하자면."
+      ],
+      "source": "krdict-reader"
+    },
+    "product": {
+      "word": "product",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "재료를 사용해서 물건을 만듦. 또는 그렇게 만든 물건."
+      ],
+      "koreanDefinitions": [
+        "재료를 사용해서 물건을 만듦. 또는 그렇게 만든 물건."
+      ],
+      "source": "krdict-reader"
+    },
+    "anything": {
+      "word": "anything",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정확하게 정해지지 않은 어떤 것."
+      ],
+      "koreanDefinitions": [
+        "정확하게 정해지지 않은 어떤 것."
+      ],
+      "source": "krdict-reader"
+    },
+    "political": {
+      "word": "political",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "정치와 관련된."
+      ],
+      "koreanDefinitions": [
+        "정치와 관련된."
+      ],
+      "source": "krdict-reader"
+    },
+    "further": {
+      "word": "further",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "정도가 한층 더 심하게. 더 크게."
+      ],
+      "koreanDefinitions": [
+        "정도가 한층 더 심하게. 더 크게."
+      ],
+      "source": "krdict-reader"
+    },
+    "everything": {
+      "word": "everything",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "하나도 빠뜨리지 않고 다."
+      ],
+      "koreanDefinitions": [
+        "하나도 빠뜨리지 않고 다."
+      ],
+      "source": "krdict-reader"
+    },
+    "activity": {
+      "word": "activity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "활발히 활동하는 모습."
+      ],
+      "koreanDefinitions": [
+        "활발히 활동하는 모습."
+      ],
+      "source": "krdict-reader"
+    },
+    "someone": {
+      "word": "someone",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 사람."
+      ],
+      "koreanDefinitions": [
+        "어떤 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "himself": {
+      "word": "himself",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "그 사람 자신."
+      ],
+      "koreanDefinitions": [
+        "그 사람 자신."
+      ],
+      "source": "krdict-reader"
+    },
+    "action": {
+      "word": "action",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람이 의지를 가지고 하는 짓."
+      ],
+      "koreanDefinitions": [
+        "사람이 의지를 가지고 하는 짓."
+      ],
+      "source": "krdict-reader"
+    },
+    "themselves": {
+      "word": "themselves",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "그들 자신",
+        "그들 스스로"
+      ],
+      "koreanDefinitions": [
+        "그들 자신을 가리키는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "outside": {
+      "word": "outside",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "겉으로 나타나거나 눈에 띄는 부분."
+      ],
+      "koreanDefinitions": [
+        "겉으로 나타나거나 눈에 띄는 부분."
+      ],
+      "source": "krdict-reader"
+    },
+    "finally": {
+      "word": "finally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "마지막에 가서는."
+      ],
+      "koreanDefinitions": [
+        "마지막에 가서는."
+      ],
+      "source": "krdict-reader"
+    },
+    "organization": {
+      "word": "organization",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "예산, 조직, 무리 등을 짜서 이룸."
+      ],
+      "koreanDefinitions": [
+        "예산, 조직, 무리 등을 짜서 이룸."
+      ],
+      "source": "krdict-reader"
+    },
+    "education": {
+      "word": "education",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "성품이나 도덕 등을 가르쳐 기름."
+      ],
+      "koreanDefinitions": [
+        "성품이나 도덕 등을 가르쳐 기름."
+      ],
+      "source": "krdict-reader"
+    },
+    "certainly": {
+      "word": "certainly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "실제와 꼭 같거나 틀림없이 그러하게."
+      ],
+      "koreanDefinitions": [
+        "실제와 꼭 같거나 틀림없이 그러하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "itself": {
+      "word": "itself",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "그것 자체",
+        "그 자체로"
+      ],
+      "koreanDefinitions": [
+        "앞에서 말한 사물이나 일을 가리키는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "security": {
+      "word": "security",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사회의 안전과 질서를 유지함."
+      ],
+      "koreanDefinitions": [
+        "사회의 안전과 질서를 유지함."
+      ],
+      "source": "krdict-reader"
+    },
+    "percent": {
+      "word": "percent",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "전체 수량을 100으로 하여 그것에 대해 가지는 비율을 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "전체 수량을 100으로 하여 그것에 대해 가지는 비율을 나타내는 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "usually": {
+      "word": "usually",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "보통보다 더 자주."
+      ],
+      "koreanDefinitions": [
+        "보통보다 더 자주."
+      ],
+      "source": "krdict-reader"
+    },
+    "personal": {
+      "word": "personal",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "공적이 아닌 개인적인 성질이 있다."
+      ],
+      "koreanDefinitions": [
+        "공적이 아닌 개인적인 성질이 있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "leader": {
+      "word": "leader",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 단체나 동아리의 주장이나 대표가 되는 사람."
+      ],
+      "koreanDefinitions": [
+        "어떤 단체나 동아리의 주장이나 대표가 되는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "simply": {
+      "word": "simply",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "갑자기 자꾸 부러지거나 끊어지는 소리. 또는 그 모양."
+      ],
+      "koreanDefinitions": [
+        "갑자기 자꾸 부러지거나 끊어지는 소리. 또는 그 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "recently": {
+      "word": "recently",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "얼마 전부터 지금까지의 시기."
+      ],
+      "koreanDefinitions": [
+        "얼마 전부터 지금까지의 시기."
+      ],
+      "source": "krdict-reader"
+    },
+    "everyone": {
+      "word": "everyone",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "서로 뒤지거나 빠지지 않으려고 모두 다."
+      ],
+      "koreanDefinitions": [
+        "서로 뒤지거나 빠지지 않으려고 모두 다."
+      ],
+      "source": "krdict-reader"
+    },
+    "manager": {
+      "word": "manager",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주인을 대신하여 영업에 관한 모든 업무를 처리하는 권한을 가진 최고 책임자."
+      ],
+      "koreanDefinitions": [
+        "주인을 대신하여 영업에 관한 모든 업무를 처리하는 권한을 가진 최고 책임자."
+      ],
+      "source": "krdict-reader"
+    },
+    "myself": {
+      "word": "myself",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "나 자신",
+        "직접"
+      ],
+      "koreanDefinitions": [
+        "말하는 사람 자신을 가리키는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "exactly": {
+      "word": "exactly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어떤 일이나 대상에 대해 잘 알고 있는 상태로."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이나 대상에 대해 잘 알고 있는 상태로."
+      ],
+      "source": "krdict-reader"
+    },
+    "worker": {
+      "word": "worker",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "직장에 다니는 사람."
+      ],
+      "koreanDefinitions": [
+        "직장에 다니는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "whatever": {
+      "word": "whatever",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "구체적으로 정하지 않은 어떤 상태나 조건에 놓여 있다."
+      ],
+      "koreanDefinitions": [
+        "구체적으로 정하지 않은 어떤 상태나 조건에 놓여 있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "addition": {
+      "word": "addition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "둘 이상의 수나 식을 더함. 또는 그렇게 얻은 값."
+      ],
+      "koreanDefinitions": [
+        "둘 이상의 수나 식을 더함. 또는 그렇게 얻은 값."
+      ],
+      "source": "krdict-reader"
+    },
+    "player": {
+      "word": "player",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "운동 경기에서 대표로 뽑힌 사람. 또는 스포츠가 직업인 사람."
+      ],
+      "koreanDefinitions": [
+        "운동 경기에서 대표로 뽑힌 사람. 또는 스포츠가 직업인 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "director": {
+      "word": "director",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "구청, 경찰청 등과 같이 ‘-청’자가 붙은 기관에서 가장 지위가 높은 사람."
+      ],
+      "koreanDefinitions": [
+        "구청, 경찰청 등과 같이 ‘-청’자가 붙은 기관에서 가장 지위가 높은 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "clearly": {
+      "word": "clearly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "시원스럽게 솟아 있거나 확 트인 모양."
+      ],
+      "koreanDefinitions": [
+        "시원스럽게 솟아 있거나 확 트인 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "cent": {
+      "word": "cent",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "미국의 화폐 단위."
+      ],
+      "koreanDefinitions": [
+        "미국의 화폐 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "anyone": {
+      "word": "anyone",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정해지지 않은 어떤 사람을 가리키는 말."
+      ],
+      "koreanDefinitions": [
+        "정해지지 않은 어떤 사람을 가리키는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "election": {
+      "word": "election",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여럿 가운데서 가려 뽑음."
+      ],
+      "koreanDefinitions": [
+        "여럿 가운데서 가려 뽑음."
+      ],
+      "source": "krdict-reader"
+    },
+    "nearly": {
+      "word": "nearly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "조금만 잘못했더라면."
+      ],
+      "koreanDefinitions": [
+        "조금만 잘못했더라면."
+      ],
+      "source": "krdict-reader"
+    },
+    "statement": {
+      "word": "statement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "의견이나 감정 등을 겉으로 드러내 보임."
+      ],
+      "koreanDefinitions": [
+        "의견이나 감정 등을 겉으로 드러내 보임."
+      ],
+      "source": "krdict-reader"
+    },
+    "mile": {
+      "word": "mile",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "거리의 단위."
+      ],
+      "koreanDefinitions": [
+        "거리의 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "quickly": {
+      "word": "quickly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "눈에 잠깐 띄는 모양."
+      ],
+      "koreanDefinitions": [
+        "눈에 잠깐 띄는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "agreement": {
+      "word": "agreement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "서로 의논하여 결정함."
+      ],
+      "koreanDefinitions": [
+        "서로 의논하여 결정함."
+      ],
+      "source": "krdict-reader"
+    },
+    "solution": {
+      "word": "solution",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어렵거나 곤란한 일을 푸는 방법."
+      ],
+      "koreanDefinitions": [
+        "어렵거나 곤란한 일을 푸는 방법."
+      ],
+      "source": "krdict-reader"
+    },
+    "beautiful": {
+      "word": "beautiful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "생긴 모양이 눈으로 보기에 좋을 만큼 아름답다."
+      ],
+      "koreanDefinitions": [
+        "생긴 모양이 눈으로 보기에 좋을 만큼 아름답다."
+      ],
+      "source": "krdict-reader"
+    },
+    "movement": {
+      "word": "movement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몸을 움직여 행동함."
+      ],
+      "koreanDefinitions": [
+        "몸을 움직여 행동함."
+      ],
+      "source": "krdict-reader"
+    },
+    "pressure": {
+      "word": "pressure",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "힘으로 억지로 눌러 꼼짝 못하게 함."
+      ],
+      "koreanDefinitions": [
+        "힘으로 억지로 눌러 꼼짝 못하게 함."
+      ],
+      "source": "krdict-reader"
+    },
+    "treatment": {
+      "word": "treatment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "치료하여 병을 낫게 함."
+      ],
+      "koreanDefinitions": [
+        "치료하여 병을 낫게 함."
+      ],
+      "source": "krdict-reader"
+    },
+    "conference": {
+      "word": "conference",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여럿이 모여 의논함. 또는 그런 모임."
+      ],
+      "koreanDefinitions": [
+        "여럿이 모여 의논함. 또는 그런 모임."
+      ],
+      "source": "krdict-reader"
+    },
+    "yourself": {
+      "word": "yourself",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "너 자신",
+        "직접"
+      ],
+      "koreanDefinitions": [
+        "듣는 사람 자신을 가리키는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "natural": {
+      "word": "natural",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "억지로 꾸미지 않아 이상함이 없다."
+      ],
+      "koreanDefinitions": [
+        "억지로 꾸미지 않아 이상함이 없다."
+      ],
+      "source": "krdict-reader"
+    },
+    "investment": {
+      "word": "investment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물자나 돈이나 노력 등을 필요한 곳에 넣음."
+      ],
+      "koreanDefinitions": [
+        "물자나 돈이나 노력 등을 필요한 곳에 넣음."
+      ],
+      "source": "krdict-reader"
+    },
+    "successful": {
+      "word": "successful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "성공한",
+        "성공적인"
+      ],
+      "koreanDefinitions": [
+        "원하는 결과를 이루어 낸 상태의"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "competition": {
+      "word": "competition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음악, 미술, 영화 제작 등의 실력을 겨루기 위해 여는 대회."
+      ],
+      "koreanDefinitions": [
+        "음악, 미술, 영화 제작 등의 실력을 겨루기 위해 여는 대회."
+      ],
+      "source": "krdict-reader"
+    },
+    "reference": {
+      "word": "reference",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일을 그와 관련된 다른 일과 참고로 비교하고 대조해 봄."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 그와 관련된 다른 일과 참고로 비교하고 대조해 봄."
+      ],
+      "source": "krdict-reader"
+    },
+    "application": {
+      "word": "application",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원서나 신청서를 냄."
+      ],
+      "koreanDefinitions": [
+        "원서나 신청서를 냄."
+      ],
+      "source": "krdict-reader"
+    },
+    "unclear": {
+      "word": "unclear",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "뚜렷하지 않고 어렴풋하다."
+      ],
+      "koreanDefinitions": [
+        "뚜렷하지 않고 어렴풋하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "central": {
+      "word": "central",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "가장 중심이 되거나 중요한."
+      ],
+      "koreanDefinitions": [
+        "가장 중심이 되거나 중요한."
+      ],
+      "source": "krdict-reader"
+    },
+    "anyway": {
+      "word": "anyway",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "무엇이 어떻게 되어 있든."
+      ],
+      "koreanDefinitions": [
+        "무엇이 어떻게 되어 있든."
+      ],
+      "source": "krdict-reader"
+    },
+    "throughout": {
+      "word": "throughout",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "처음부터 끝까지 계속해서."
+      ],
+      "koreanDefinitions": [
+        "처음부터 끝까지 계속해서."
+      ],
+      "source": "krdict-reader"
+    },
+    "basic": {
+      "word": "basic",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "사물이나 일 등의 기본이 되는."
+      ],
+      "koreanDefinitions": [
+        "사물이나 일 등의 기본이 되는."
+      ],
+      "source": "krdict-reader"
+    },
+    "useful": {
+      "word": "useful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "쓸모가 있다."
+      ],
+      "koreanDefinitions": [
+        "쓸모가 있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "everybody": {
+      "word": "everybody",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "서로 뒤지거나 빠지지 않으려고 모두 다."
+      ],
+      "koreanDefinitions": [
+        "서로 뒤지거나 빠지지 않으려고 모두 다."
+      ],
+      "source": "krdict-reader"
+    },
+    "professional": {
+      "word": "professional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "직업으로 하는."
+      ],
+      "koreanDefinitions": [
+        "직업으로 하는."
+      ],
+      "source": "krdict-reader"
+    },
+    "possibility": {
+      "word": "possibility",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "어떤 일을 할 수 있는 방법이나 어떤 일이 일어날 가능성."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 할 수 있는 방법이나 어떤 일이 일어날 가능성."
+      ],
+      "source": "krdict-reader"
+    },
+    "direction": {
+      "word": "direction",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "무엇이 나아가거나 향하는 방향."
+      ],
+      "koreanDefinitions": [
+        "무엇이 나아가거나 향하는 방향."
+      ],
+      "source": "krdict-reader"
+    },
+    "variety": {
+      "word": "variety",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "모양과 색깔이 서로 다른 여러 가지."
+      ],
+      "koreanDefinitions": [
+        "모양과 색깔이 서로 다른 여러 가지."
+      ],
+      "source": "krdict-reader"
+    },
+    "daily": {
+      "word": "daily",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "날마다 찍어 내는 신문."
+      ],
+      "koreanDefinitions": [
+        "날마다 찍어 내는 신문."
+      ],
+      "source": "krdict-reader"
+    },
+    "completely": {
+      "word": "completely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "물에 푹 젖은 모양."
+      ],
+      "koreanDefinitions": [
+        "물에 푹 젖은 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "responsibility": {
+      "word": "responsibility",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "맡은 일이나 의무."
+      ],
+      "koreanDefinitions": [
+        "맡은 일이나 의무."
+      ],
+      "source": "krdict-reader"
+    },
+    "easily": {
+      "word": "easily",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "아주 쉽게 뛰어넘거나 들어 올리는 모양."
+      ],
+      "koreanDefinitions": [
+        "아주 쉽게 뛰어넘거나 들어 올리는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "dollar": {
+      "word": "dollar",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "미국의 화폐 단위."
+      ],
+      "koreanDefinitions": [
+        "미국의 화폐 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "proposal": {
+      "word": "proposal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "윗사람에게 자신의 의견을 말하는 것. 또는 그런 말."
+      ],
+      "koreanDefinitions": [
+        "윗사람에게 자신의 의견을 말하는 것. 또는 그런 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "somebody": {
+      "word": "somebody",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 사람."
+      ],
+      "koreanDefinitions": [
+        "어떤 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "pound": {
+      "word": "pound",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "무게의 단위."
+      ],
+      "koreanDefinitions": [
+        "무게의 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "traditional": {
+      "word": "traditional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 집단이나 공동체에서 지난 시대부터 전해 내려오는."
+      ],
+      "koreanDefinitions": [
+        "어떤 집단이나 공동체에서 지난 시대부터 전해 내려오는."
+      ],
+      "source": "krdict-reader"
+    },
+    "herself": {
+      "word": "herself",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "그 사람 자신."
+      ],
+      "koreanDefinitions": [
+        "그 사람 자신."
+      ],
+      "source": "krdict-reader"
+    },
+    "suddenly": {
+      "word": "suddenly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "갑자기 매우 세게 던지거나 뿌리치는 모양."
+      ],
+      "koreanDefinitions": [
+        "갑자기 매우 세게 던지거나 뿌리치는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "writer": {
+      "word": "writer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "글이나 곡을 지은 사람."
+      ],
+      "koreanDefinitions": [
+        "글이나 곡을 지은 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "directly": {
+      "word": "directly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "다른 곳에 머물거나 들르지 않고 바로."
+      ],
+      "koreanDefinitions": [
+        "다른 곳에 머물거나 들르지 않고 바로."
+      ],
+      "source": "krdict-reader"
+    },
+    "highly": {
+      "word": "highly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "타고난 마음씨나 인품, 의지 등이 훌륭히."
+      ],
+      "koreanDefinitions": [
+        "타고난 마음씨나 인품, 의지 등이 훌륭히."
+      ],
+      "source": "krdict-reader"
+    },
+    "wonderful": {
+      "word": "wonderful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "업적이나 활약이 매우 대단하다."
+      ],
+      "koreanDefinitions": [
+        "업적이나 활약이 매우 대단하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "absolutely": {
+      "word": "absolutely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어떤 경우라도 반드시."
+      ],
+      "koreanDefinitions": [
+        "어떤 경우라도 반드시."
+      ],
+      "source": "krdict-reader"
+    },
+    "additional": {
+      "word": "additional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "중심이 되거나 기본적인 것에 붙어서 따르는."
+      ],
+      "koreanDefinitions": [
+        "중심이 되거나 기본적인 것에 붙어서 따르는."
+      ],
+      "source": "krdict-reader"
+    },
+    "collection": {
+      "word": "collection",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "내주었거나 빌려주었던 것을 도로 거두어들임."
+      ],
+      "koreanDefinitions": [
+        "내주었거나 빌려주었던 것을 도로 거두어들임."
+      ],
+      "source": "krdict-reader"
+    },
+    "nobody": {
+      "word": "nobody",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "(비유적으로) 하찮고 보잘것없는 존재."
+      ],
+      "koreanDefinitions": [
+        "(비유적으로) 하찮고 보잘것없는 존재."
+      ],
+      "source": "krdict-reader"
+    },
+    "slightly": {
+      "word": "slightly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "심하지 않게 약간씩."
+      ],
+      "koreanDefinitions": [
+        "심하지 않게 약간씩."
+      ],
+      "source": "krdict-reader"
+    },
+    "user": {
+      "word": "user",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 물건이나 시설, 제도 등을 이용하는 사람."
+      ],
+      "koreanDefinitions": [
+        "어떤 물건이나 시설, 제도 등을 이용하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "percentage": {
+      "word": "percentage",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "술에 들어 있는 알코올의 비율을 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "술에 들어 있는 알코올의 비율을 나타내는 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "reader": {
+      "word": "reader",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기계적으로나 전기적으로 기록된 기호나 인쇄된 글자 등을 식별하여 컴퓨터에 이용할 수 있는 신호로 바꾸는 장치."
+      ],
+      "koreanDefinitions": [
+        "기계적으로나 전기적으로 기록된 기호나 인쇄된 글자 등을 식별하여 컴퓨터에 이용할 수 있는 신호로 바꾸는 장치."
+      ],
+      "source": "krdict-reader"
+    },
+    "email": {
+      "word": "email",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이메일",
+        "전자 우편"
+      ],
+      "koreanDefinitions": [
+        "인터넷으로 주고받는 편지나 메시지"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "fully": {
+      "word": "fully",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "꽉 차고도 남을 만큼 넉넉하게."
+      ],
+      "koreanDefinitions": [
+        "꽉 차고도 남을 만큼 넉넉하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "reality": {
+      "word": "reality",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "현재 실제로 있는 사실이나 상태."
+      ],
+      "koreanDefinitions": [
+        "현재 실제로 있는 사실이나 상태."
+      ],
+      "source": "krdict-reader"
+    },
+    "artist": {
+      "word": "artist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "(낮잡아 이르는 말로) 그림을 전문적으로 그리는 사람."
+      ],
+      "koreanDefinitions": [
+        "(낮잡아 이르는 말로) 그림을 전문적으로 그리는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "driver": {
+      "word": "driver",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기계나 기구 등을 다루어 움직이게 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "기계나 기구 등을 다루어 움직이게 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "introduction": {
+      "word": "introduction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "논문이나 책의 첫머리에 그 논문이나 책의 큰 줄거리를 적은 글."
+      ],
+      "koreanDefinitions": [
+        "논문이나 책의 첫머리에 그 논문이나 책의 큰 줄거리를 적은 글."
+      ],
+      "source": "krdict-reader"
+    },
+    "consequence": {
+      "word": "consequence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일이 있은 뒤에 일어날 일."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 있은 뒤에 일어날 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "funny": {
+      "word": "funny",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "우습고 재미있다."
+      ],
+      "koreanDefinitions": [
+        "우습고 재미있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "speaker": {
+      "word": "speaker",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "소리를 크게 하여 멀리까지 들리게 하는 기구."
+      ],
+      "koreanDefinitions": [
+        "소리를 크게 하여 멀리까지 들리게 하는 기구."
+      ],
+      "source": "krdict-reader"
+    },
+    "expression": {
+      "word": "expression",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람이나 사물의 모양, 상태 또는 사람의 감정 등을 말로 표현함."
+      ],
+      "koreanDefinitions": [
+        "사람이나 사물의 모양, 상태 또는 사람의 감정 등을 말로 표현함."
+      ],
+      "source": "krdict-reader"
+    },
+    "extremely": {
+      "word": "extremely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어떤 행동이나 상태 등을 강조함을 나타내는 말."
+      ],
+      "koreanDefinitions": [
+        "어떤 행동이나 상태 등을 강조함을 나타내는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "owner": {
+      "word": "owner",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 단체나 물건의 중심이 되는 부분."
+      ],
+      "koreanDefinitions": [
+        "어떤 단체나 물건의 중심이 되는 부분."
+      ],
+      "source": "krdict-reader"
+    },
+    "commercial": {
+      "word": "commercial",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "상품을 파는 경제 활동을 통하여 이익을 얻는."
+      ],
+      "koreanDefinitions": [
+        "상품을 파는 경제 활동을 통하여 이익을 얻는."
+      ],
+      "source": "krdict-reader"
+    },
+    "cultural": {
+      "word": "cultural",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "문화와 관련된."
+      ],
+      "koreanDefinitions": [
+        "문화와 관련된."
+      ],
+      "source": "krdict-reader"
+    },
+    "unfortunately": {
+      "word": "unfortunately",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "재수 없게."
+      ],
+      "koreanDefinitions": [
+        "재수 없게."
+      ],
+      "source": "krdict-reader"
+    },
+    "chapter": {
+      "word": "chapter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일이 벌어지거나 행해지는 곳."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 벌어지거나 행해지는 곳."
+      ],
+      "source": "krdict-reader"
+    },
+    "apparently": {
+      "word": "apparently",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "보기에",
+        "겉보기에는"
+      ],
+      "koreanDefinitions": [
+        "겉으로 보아 판단할 때"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "suggestion": {
+      "word": "suggestion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "겉으로 드러내지 않고 속에 간직함."
+      ],
+      "koreanDefinitions": [
+        "겉으로 드러내지 않고 속에 간직함."
+      ],
+      "source": "krdict-reader"
+    },
+    "mostly": {
+      "word": "mostly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "전체적으로. 또는 일반적으로."
+      ],
+      "koreanDefinitions": [
+        "전체적으로. 또는 일반적으로."
+      ],
+      "source": "krdict-reader"
+    },
+    "currently": {
+      "word": "currently",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "지금 바로 이 시간에."
+      ],
+      "koreanDefinitions": [
+        "지금 바로 이 시간에."
+      ],
+      "source": "krdict-reader"
+    },
+    "powerful": {
+      "word": "powerful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "힘이 있고 씩씩하다."
+      ],
+      "koreanDefinitions": [
+        "힘이 있고 씩씩하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "safety": {
+      "word": "safety",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "야구에서, 타자가 한 베이스 이상을 갈 수 있도록 공을 치는 일."
+      ],
+      "koreanDefinitions": [
+        "야구에서, 타자가 한 베이스 이상을 갈 수 있도록 공을 치는 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "investigation": {
+      "word": "investigation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "알려지지 않은 사물이나 사실을 빠짐없이 조사함."
+      ],
+      "koreanDefinitions": [
+        "알려지지 않은 사물이나 사실을 빠짐없이 조사함."
+      ],
+      "source": "krdict-reader"
+    },
+    "package": {
+      "word": "package",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건을 싸거나 꾸림. 또는 싸거나 꾸리는 데 사용하는 재료."
+      ],
+      "koreanDefinitions": [
+        "물건을 싸거나 꾸림. 또는 싸거나 꾸리는 데 사용하는 재료."
+      ],
+      "source": "krdict-reader"
+    },
+    "somewhere": {
+      "word": "somewhere",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "특별히 정해지지 않거나 불확실하거나 밝히기 어려운 어떤 곳."
+      ],
+      "koreanDefinitions": [
+        "특별히 정해지지 않거나 불확실하거나 밝히기 어려운 어떤 곳."
+      ],
+      "source": "krdict-reader"
+    },
+    "relatively": {
+      "word": "relatively",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "일정한 수준이나 보통의 것보다 꽤."
+      ],
+      "koreanDefinitions": [
+        "일정한 수준이나 보통의 것보다 꽤."
+      ],
+      "source": "krdict-reader"
+    },
+    "possibly": {
+      "word": "possibly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "(강조하는 말로) 어쩌다가 혹시."
+      ],
+      "koreanDefinitions": [
+        "(강조하는 말로) 어쩌다가 혹시."
+      ],
+      "source": "krdict-reader"
+    },
+    "impossible": {
+      "word": "impossible",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 일이 가능하지 않다."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 가능하지 않다."
+      ],
+      "source": "krdict-reader"
+    },
+    "revenue": {
+      "word": "revenue",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "벌어들인 돈의 액수."
+      ],
+      "koreanDefinitions": [
+        "벌어들인 돈의 액수."
+      ],
+      "source": "krdict-reader"
+    },
+    "enable": {
+      "word": "enable",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "가능하게 하다",
+        "할 수 있게 하다"
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 할 수 있도록 만들다"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "active": {
+      "word": "active",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 일이 많이 이루어지거나 벌어지다."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 많이 이루어지거나 벌어지다."
+      ],
+      "source": "krdict-reader"
+    },
+    "religious": {
+      "word": "religious",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "종교에 딸리거나 종교와 관련이 있는."
+      ],
+      "koreanDefinitions": [
+        "종교에 딸리거나 종교와 관련이 있는."
+      ],
+      "source": "krdict-reader"
+    },
+    "location": {
+      "word": "location",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "알려지지 않은 사물이나 현상을 찾아내거나 밝히기 위해 살피어 찾음."
+      ],
+      "koreanDefinitions": [
+        "알려지지 않은 사물이나 현상을 찾아내거나 밝히기 위해 살피어 찾음."
+      ],
+      "source": "krdict-reader"
+    },
+    "actor": {
+      "word": "actor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "영화, 방송, 공연 등에 출연하는 사람."
+      ],
+      "koreanDefinitions": [
+        "영화, 방송, 공연 등에 출연하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "carefully": {
+      "word": "carefully",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "좋지 않은 일을 겪지 않도록 말이나 행동 등에 주의를 하며."
+      ],
+      "koreanDefinitions": [
+        "좋지 않은 일을 겪지 않도록 말이나 행동 등에 주의를 하며."
+      ],
+      "source": "krdict-reader"
+    },
+    "recall": {
+      "word": "recall",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 상품에 결함이 있을 때 생산 업체에서 그 상품을 회수하여 점검이나 수리, 또는 교환을 해 주는 제도."
+      ],
+      "koreanDefinitions": [
+        "어떤 상품에 결함이 있을 때 생산 업체에서 그 상품을 회수하여 점검이나 수리, 또는 교환을 해 주는 제도."
+      ],
+      "source": "krdict-reader"
+    },
+    "totally": {
+      "word": "totally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어찌할 수 없이 아주."
+      ],
+      "koreanDefinitions": [
+        "어찌할 수 없이 아주."
+      ],
+      "source": "krdict-reader"
+    },
+    "visitor": {
+      "word": "visitor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "축하해 주러 온 손님."
+      ],
+      "koreanDefinitions": [
+        "축하해 주러 온 손님."
+      ],
+      "source": "krdict-reader"
+    },
+    "freedom": {
+      "word": "freedom",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람의 마음을 얽매고 있는 화, 욕망, 유혹, 괴로움 등에서 벗어남."
+      ],
+      "koreanDefinitions": [
+        "사람의 마음을 얽매고 있는 화, 욕망, 유혹, 괴로움 등에서 벗어남."
+      ],
+      "source": "krdict-reader"
+    },
+    "dear": {
+      "word": "dear",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "사랑하는",
+        "소중한"
+      ],
+      "koreanDefinitions": [
+        "사랑하거나 소중하게 여기는"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "onto": {
+      "word": "onto",
+      "partOfSpeech": "prep",
+      "koreanGlosses": [
+        "~위로",
+        "~에 올라"
+      ],
+      "koreanDefinitions": [
+        "어떤 곳의 위쪽으로 이동하는 것을 나타내는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "scientist": {
+      "word": "scientist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "과학의 한 분야에서 전문적으로 연구하는 사람."
+      ],
+      "koreanDefinitions": [
+        "과학의 한 분야에서 전문적으로 연구하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "dangerous": {
+      "word": "dangerous",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "해를 입거나 다칠 가능성이 있어 안전하지 못하다."
+      ],
+      "koreanDefinitions": [
+        "해를 입거나 다칠 가능성이 있어 안전하지 못하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "editor": {
+      "word": "editor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "컴퓨터에서 원시 프로그램을 수정하여 새로운 원시 프로그램을 만들거나, 문장을 편집하는 기능을 갖는 프로그램."
+      ],
+      "koreanDefinitions": [
+        "컴퓨터에서 원시 프로그램을 수정하여 새로운 원시 프로그램을 만들거나, 문장을 편집하는 기능을 갖는 프로그램."
+      ],
+      "source": "krdict-reader"
+    },
+    "delivery": {
+      "word": "delivery",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "아이를 낳음."
+      ],
+      "koreanDefinitions": [
+        "아이를 낳음."
+      ],
+      "source": "krdict-reader"
+    },
+    "anybody": {
+      "word": "anybody",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정해지지 않은 어떤 사람을 가리키는 말."
+      ],
+      "koreanDefinitions": [
+        "정해지지 않은 어떤 사람을 가리키는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "bedroom": {
+      "word": "bedroom",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "집에서 주로 잠을 자는 방."
+      ],
+      "koreanDefinitions": [
+        "집에서 주로 잠을 자는 방."
+      ],
+      "source": "krdict-reader"
+    },
+    "basically": {
+      "word": "basically",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "원래부터."
+      ],
+      "koreanDefinitions": [
+        "원래부터."
+      ],
+      "source": "krdict-reader"
+    },
+    "violence": {
+      "word": "violence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "버릇이 없고 도리에 어긋나는 난폭한 말이나 행동."
+      ],
+      "koreanDefinitions": [
+        "버릇이 없고 도리에 어긋나는 난폭한 말이나 행동."
+      ],
+      "source": "krdict-reader"
+    },
+    "minister": {
+      "word": "minister",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나라의 일을 맡아서 하는 각 행정 부서의 최고 책임자."
+      ],
+      "koreanDefinitions": [
+        "나라의 일을 맡아서 하는 각 행정 부서의 최고 책임자."
+      ],
+      "source": "krdict-reader"
+    },
+    "technical": {
+      "word": "technical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "기술에 관계가 있거나 기술에 의한."
+      ],
+      "koreanDefinitions": [
+        "기술에 관계가 있거나 기술에 의한."
+      ],
+      "source": "krdict-reader"
+    },
+    "arrangement": {
+      "word": "arrangement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "만들어 놓은 곡을 다른 형식으로 바꾸거나 다른 악기를 써서 연주 효과를 다르게 함. 또는 그렇게 만든 곡."
+      ],
+      "koreanDefinitions": [
+        "만들어 놓은 곡을 다른 형식으로 바꾸거나 다른 악기를 써서 연주 효과를 다르게 함. 또는 그렇게 만든 곡."
+      ],
+      "source": "krdict-reader"
+    },
+    "fairly": {
+      "word": "fairly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "이치에 맞아 올바르게."
+      ],
+      "koreanDefinitions": [
+        "이치에 맞아 올바르게."
+      ],
+      "source": "krdict-reader"
+    },
+    "representative": {
+      "word": "representative",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 집단이나 분야를 대표할 만큼 가장 두드러지거나 뛰어난."
+      ],
+      "koreanDefinitions": [
+        "어떤 집단이나 분야를 대표할 만큼 가장 두드러지거나 뛰어난."
+      ],
+      "source": "krdict-reader"
+    },
+    "capacity": {
+      "word": "capacity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "남을 넓은 마음으로 감싸 주거나 받아들이는 힘."
+      ],
+      "koreanDefinitions": [
+        "남을 넓은 마음으로 감싸 주거나 받아들이는 힘."
+      ],
+      "source": "krdict-reader"
+    },
+    "assessment": {
+      "word": "assessment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "자세하게 조사하고 심사하여 결정함."
+      ],
+      "koreanDefinitions": [
+        "자세하게 조사하고 심사하여 결정함."
+      ],
+      "source": "krdict-reader"
+    },
+    "ad": {
+      "word": "ad",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "광고"
+      ],
+      "koreanDefinitions": [
+        "상품이나 행사를 알리는 글이나 영상"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "regulation": {
+      "word": "regulation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "권력이나 힘으로 언론이나 경제 활동 등을 하지 못하게 막음."
+      ],
+      "koreanDefinitions": [
+        "권력이나 힘으로 언론이나 경제 활동 등을 하지 못하게 막음."
+      ],
+      "source": "krdict-reader"
+    },
+    "tourist": {
+      "word": "tourist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여러 곳을 돌아다니며 구경하는 사람."
+      ],
+      "koreanDefinitions": [
+        "여러 곳을 돌아다니며 구경하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "confidence": {
+      "word": "confidence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "용기나 자신감."
+      ],
+      "koreanDefinitions": [
+        "용기나 자신감."
+      ],
+      "source": "krdict-reader"
+    },
+    "signal": {
+      "word": "signal",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물체 안에서 전류가 진동함으로써 밖으로 퍼지는 파동."
+      ],
+      "koreanDefinitions": [
+        "물체 안에서 전류가 진동함으로써 밖으로 퍼지는 파동."
+      ],
+      "source": "krdict-reader"
+    },
+    "leadership": {
+      "word": "leadership",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "집단이나 사람들을 거느려 다스리는 능력."
+      ],
+      "koreanDefinitions": [
+        "집단이나 사람들을 거느려 다스리는 능력."
+      ],
+      "source": "krdict-reader"
+    },
+    "commitment": {
+      "word": "commitment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몸과 마음을 바쳐 모든 정성과 노력을 다함."
+      ],
+      "koreanDefinitions": [
+        "몸과 마음을 바쳐 모든 정성과 노력을 다함."
+      ],
+      "source": "krdict-reader"
+    },
+    "necessarily": {
+      "word": "necessarily",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "이치를 따져 보아 마땅히."
+      ],
+      "koreanDefinitions": [
+        "이치를 따져 보아 마땅히."
+      ],
+      "source": "krdict-reader"
+    },
+    "slowly": {
+      "word": "slowly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "힘없이 늘어져 느리게 자꾸 흔들리는 모양."
+      ],
+      "koreanDefinitions": [
+        "힘없이 늘어져 느리게 자꾸 흔들리는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "threaten": {
+      "word": "threaten",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "겁을 주고 위협하여 남에게 억지로 어떤 일을 하도록 하다."
+      ],
+      "koreanDefinitions": [
+        "겁을 주고 위협하여 남에게 억지로 어떤 일을 하도록 하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "division": {
+      "word": "division",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여럿으로 자세히 나누어짐. 또는 그렇게 되게 함."
+      ],
+      "koreanDefinitions": [
+        "여럿으로 자세히 나누어짐. 또는 그렇게 되게 함."
+      ],
+      "source": "krdict-reader"
+    },
+    "recommendation": {
+      "word": "recommendation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 조건에 알맞은 사람이나 물건을 책임지고 소개함."
+      ],
+      "koreanDefinitions": [
+        "어떤 조건에 알맞은 사람이나 물건을 책임지고 소개함."
+      ],
+      "source": "krdict-reader"
+    },
+    "typical": {
+      "word": "typical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "낡아서 새롭지 못하다."
+      ],
+      "koreanDefinitions": [
+        "낡아서 새롭지 못하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "friendly": {
+      "word": "friendly",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "따뜻하고 화목한 분위기가 가득하다."
+      ],
+      "koreanDefinitions": [
+        "따뜻하고 화목한 분위기가 가득하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "provision": {
+      "word": "provision",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "법률이나 규정 등의 각각의 부분."
+      ],
+      "koreanDefinitions": [
+        "법률이나 규정 등의 각각의 부분."
+      ],
+      "source": "krdict-reader"
+    },
+    "entirely": {
+      "word": "entirely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "모든 것을 전부 다."
+      ],
+      "koreanDefinitions": [
+        "모든 것을 전부 다."
+      ],
+      "source": "krdict-reader"
+    },
+    "strongly": {
+      "word": "strongly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "바람이나 입김 등이 갑자기 세게 불어오는 모양."
+      ],
+      "koreanDefinitions": [
+        "바람이나 입김 등이 갑자기 세게 불어오는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "combination": {
+      "word": "combination",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원자, 분자 등의 물질을 이루는 요소 둘 이상이 결합하여 본래의 성질을 잃고 새로운 성질을 가진 물질이 됨."
+      ],
+      "koreanDefinitions": [
+        "원자, 분자 등의 물질을 이루는 요소 둘 이상이 결합하여 본래의 성질을 잃고 새로운 성질을 가진 물질이 됨."
+      ],
+      "source": "krdict-reader"
+    },
+    "definitely": {
+      "word": "definitely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "아주 확실하게."
+      ],
+      "koreanDefinitions": [
+        "아주 확실하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "previously": {
+      "word": "previously",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "지금보다 이른 때에."
+      ],
+      "koreanDefinitions": [
+        "지금보다 이른 때에."
+      ],
+      "source": "krdict-reader"
+    },
+    "largely": {
+      "word": "largely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "절반이 훨씬 넘어 전체에 가깝게."
+      ],
+      "koreanDefinitions": [
+        "절반이 훨씬 넘어 전체에 가깝게."
+      ],
+      "source": "krdict-reader"
+    },
+    "wed": {
+      "word": "wed",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "결혼이 이루어지다. 또는 결혼을 하다."
+      ],
+      "koreanDefinitions": [
+        "결혼이 이루어지다. 또는 결혼을 하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "shot": {
+      "word": "shot",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "총이나 대포를 쏘거나 폭약 등을 터뜨리는 횟수를 세는 단위."
+      ],
+      "koreanDefinitions": [
+        "총이나 대포를 쏘거나 폭약 등을 터뜨리는 횟수를 세는 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "appearance": {
+      "word": "appearance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람의 생긴 모양이나 모습."
+      ],
+      "koreanDefinitions": [
+        "사람의 생긴 모양이나 모습."
+      ],
+      "source": "krdict-reader"
+    },
+    "definition": {
+      "word": "definition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 말이나 사물의 뜻을 명확히 밝혀 분명하게 정함. 또는 그 뜻."
+      ],
+      "koreanDefinitions": [
+        "어떤 말이나 사물의 뜻을 명확히 밝혀 분명하게 정함. 또는 그 뜻."
+      ],
+      "source": "krdict-reader"
+    },
+    "farmer": {
+      "word": "farmer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "농사 짓는 일을 직업으로 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "농사 짓는 일을 직업으로 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "comparison": {
+      "word": "comparison",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "비교할 데가 없을 만큼 정도가 매우 심함을 나타내는 말."
+      ],
+      "koreanDefinitions": [
+        "비교할 데가 없을 만큼 정도가 매우 심함을 나타내는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "seriously": {
+      "word": "seriously",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "몹시 중요하고 크게."
+      ],
+      "koreanDefinitions": [
+        "몹시 중요하고 크게."
+      ],
+      "source": "krdict-reader"
+    },
+    "association": {
+      "word": "association",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "같은 목적을 가진 사람들이 만든 모임."
+      ],
+      "koreanDefinitions": [
+        "같은 목적을 가진 사람들이 만든 모임."
+      ],
+      "source": "krdict-reader"
+    },
+    "investor": {
+      "word": "investor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이익을 얻기 위해 어떤 일이나 사업에 돈을 대거나 시간이나 정성을 쏟는 사람."
+      ],
+      "koreanDefinitions": [
+        "이익을 얻기 위해 어떤 일이나 사업에 돈을 대거나 시간이나 정성을 쏟는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "lovely": {
+      "word": "lovely",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "꽤 예쁘다."
+      ],
+      "koreanDefinitions": [
+        "꽤 예쁘다."
+      ],
+      "source": "krdict-reader"
+    },
+    "youth": {
+      "word": "youth",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람의 일생에서 초기인 젊은 시절."
+      ],
+      "koreanDefinitions": [
+        "사람의 일생에서 초기인 젊은 시절."
+      ],
+      "source": "krdict-reader"
+    },
+    "expectation": {
+      "word": "expectation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "잘되기를 바라고 기다림. 또는 그런 대상."
+      ],
+      "koreanDefinitions": [
+        "잘되기를 바라고 기다림. 또는 그런 대상."
+      ],
+      "source": "krdict-reader"
+    },
+    "sexual": {
+      "word": "sexual",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "남녀의 성에 관계되는."
+      ],
+      "koreanDefinitions": [
+        "남녀의 성에 관계되는."
+      ],
+      "source": "krdict-reader"
+    },
+    "increasingly": {
+      "word": "increasingly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "시간이 지나면서 점점 더."
+      ],
+      "koreanDefinitions": [
+        "시간이 지나면서 점점 더."
+      ],
+      "source": "krdict-reader"
+    },
+    "ourselves": {
+      "word": "ourselves",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "우리 자신",
+        "우리 스스로"
+      ],
+      "koreanDefinitions": [
+        "말하는 사람을 포함한 우리 자신을 가리키는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "conservative": {
+      "word": "conservative",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "오래된 생각이나 방식에 익숙하여 새로운 것이나 변화를 받아들이지 않다."
+      ],
+      "koreanDefinitions": [
+        "오래된 생각이나 방식에 익숙하여 새로운 것이나 변화를 받아들이지 않다."
+      ],
+      "source": "krdict-reader"
+    },
+    "opposition": {
+      "word": "opposition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 상태나 행동 등에 대하여 반대함."
+      ],
+      "koreanDefinitions": [
+        "어떤 상태나 행동 등에 대하여 반대함."
+      ],
+      "source": "krdict-reader"
+    },
+    "explanation": {
+      "word": "explanation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람이나 사물의 모양, 상태 또는 사람의 감정 등을 말로 표현함."
+      ],
+      "koreanDefinitions": [
+        "사람이나 사물의 모양, 상태 또는 사람의 감정 등을 말로 표현함."
+      ],
+      "source": "krdict-reader"
+    },
+    "musical": {
+      "word": "musical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "음악의 특성을 가지고 있거나 음악과 관련된."
+      ],
+      "koreanDefinitions": [
+        "음악의 특성을 가지고 있거나 음악과 관련된."
+      ],
+      "source": "krdict-reader"
+    },
+    "careful": {
+      "word": "careful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "잘못이나 실수를 하지 않도록 말이나 행동 등에 주의를 하는 태도가 있다."
+      ],
+      "koreanDefinitions": [
+        "잘못이나 실수를 하지 않도록 말이나 행동 등에 주의를 하는 태도가 있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "suitable": {
+      "word": "suitable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 기준이나 조건 등에 꼭 들어맞다."
+      ],
+      "koreanDefinitions": [
+        "어떤 기준이나 조건 등에 꼭 들어맞다."
+      ],
+      "source": "krdict-reader"
+    },
+    "researcher": {
+      "word": "researcher",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "학문 등을 깊이 파고들어 연구하는 사람."
+      ],
+      "koreanDefinitions": [
+        "학문 등을 깊이 파고들어 연구하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "selection": {
+      "word": "selection",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여럿 가운데서 쓸 만한 것은 쓰고 버릴 것은 버림."
+      ],
+      "koreanDefinitions": [
+        "여럿 가운데서 쓸 만한 것은 쓰고 버릴 것은 버림."
+      ],
+      "source": "krdict-reader"
+    },
+    "anywhere": {
+      "word": "anywhere",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정해져 있지 않거나 정확하게 말할 수 없는 어느 곳을 가리키는 말."
+      ],
+      "koreanDefinitions": [
+        "정해져 있지 않거나 정확하게 말할 수 없는 어느 곳을 가리키는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "specifically": {
+      "word": "specifically",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "보통의 것과는 달리 특별하게."
+      ],
+      "koreanDefinitions": [
+        "보통의 것과는 달리 특별하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "yard": {
+      "word": "yard",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "길이의 단위."
+      ],
+      "koreanDefinitions": [
+        "길이의 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "significantly": {
+      "word": "significantly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "사이가 많이 벌어져 있는 상태로. 또는 차이가 매우 심하게."
+      ],
+      "koreanDefinitions": [
+        "사이가 많이 벌어져 있는 상태로. 또는 차이가 매우 심하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "instruction": {
+      "word": "instruction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "교훈이나 가르침을 주는 말을 함. 또는 그런 말."
+      ],
+      "koreanDefinitions": [
+        "교훈이나 가르침을 주는 말을 함. 또는 그런 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "surely": {
+      "word": "surely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "실제와 꼭 같거나 틀림없이 그러하게."
+      ],
+      "koreanDefinitions": [
+        "실제와 꼭 같거나 틀림없이 그러하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "presentation": {
+      "word": "presentation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공식적으로 증서, 상장, 훈장 등을 줌."
+      ],
+      "koreanDefinitions": [
+        "공식적으로 증서, 상장, 훈장 등을 줌."
+      ],
+      "source": "krdict-reader"
+    },
+    "reduction": {
+      "word": "reduction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "철학에서, 잡다한 사물이나 현상을 근본적인 것으로 바꿈."
+      ],
+      "koreanDefinitions": [
+        "철학에서, 잡다한 사물이나 현상을 근본적인 것으로 바꿈."
+      ],
+      "source": "krdict-reader"
+    },
+    "complaint": {
+      "word": "complaint",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일이 올바르지 않거나 마음에 들지 않아 반대하는 뜻을 주장함."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 올바르지 않거나 마음에 들지 않아 반대하는 뜻을 주장함."
+      ],
+      "source": "krdict-reader"
+    },
+    "somehow": {
+      "word": "somehow",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "정한 방법이 따로 없이 이렇게 저렇게 되어 가는 대로."
+      ],
+      "koreanDefinitions": [
+        "정한 방법이 따로 없이 이렇게 저렇게 되어 가는 대로."
+      ],
+      "source": "krdict-reader"
+    },
+    "neighborhood": {
+      "word": "neighborhood",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "가까운 곳."
+      ],
+      "koreanDefinitions": [
+        "가까운 곳."
+      ],
+      "source": "krdict-reader"
+    },
+    "helpful": {
+      "word": "helpful",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "도움이나 이익이 되다."
+      ],
+      "koreanDefinitions": [
+        "도움이나 이익이 되다."
+      ],
+      "source": "krdict-reader"
+    },
+    "attractive": {
+      "word": "attractive",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "재주와 슬기, 용모가 빼어나다."
+      ],
+      "koreanDefinitions": [
+        "재주와 슬기, 용모가 빼어나다."
+      ],
+      "source": "krdict-reader"
+    },
+    "unable": {
+      "word": "unable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 일이 가능하지 않다."
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 가능하지 않다."
+      ],
+      "source": "krdict-reader"
+    },
+    "properly": {
+      "word": "properly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "옳고 바르게."
+      ],
+      "koreanDefinitions": [
+        "옳고 바르게."
+      ],
+      "source": "krdict-reader"
+    },
+    "closely": {
+      "word": "closely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "둘의 힘이 서로 비슷하게."
+      ],
+      "koreanDefinitions": [
+        "둘의 힘이 서로 비슷하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "legislation": {
+      "word": "legislation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "규칙 등이 법률이 됨. 또는 법률이 되게 함."
+      ],
+      "koreanDefinitions": [
+        "규칙 등이 법률이 됨. 또는 법률이 되게 함."
+      ],
+      "source": "krdict-reader"
+    },
+    "unlike": {
+      "word": "unlike",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "다르게."
+      ],
+      "koreanDefinitions": [
+        "다르게."
+      ],
+      "source": "krdict-reader"
+    },
+    "everywhere": {
+      "word": "everywhere",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "넓은 범위나 여러 갈래로 흩어져 퍼지는 모양."
+      ],
+      "koreanDefinitions": [
+        "넓은 범위나 여러 갈래로 흩어져 퍼지는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "academic": {
+      "word": "academic",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "학문과 기술에 관한."
+      ],
+      "koreanDefinitions": [
+        "학문과 기술에 관한."
+      ],
+      "source": "krdict-reader"
+    },
+    "voter": {
+      "word": "voter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "투표하는 사람."
+      ],
+      "koreanDefinitions": [
+        "투표하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "scientific": {
+      "word": "scientific",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "학문과 기술에 관한."
+      ],
+      "koreanDefinitions": [
+        "학문과 기술에 관한."
+      ],
+      "source": "krdict-reader"
+    },
+    "absence": {
+      "word": "absence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 자리에 참가하지 않거나 참석하지 않음."
+      ],
+      "koreanDefinitions": [
+        "어떤 자리에 참가하지 않거나 참석하지 않음."
+      ],
+      "source": "krdict-reader"
+    },
+    "settlement": {
+      "word": "settlement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "빚을 갚거나 물건값, 월급 등을 줌."
+      ],
+      "koreanDefinitions": [
+        "빚을 갚거나 물건값, 월급 등을 줌."
+      ],
+      "source": "krdict-reader"
+    },
+    "widely": {
+      "word": "widely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "입이나 구멍 등이 여럿이 다 또는 자꾸 속이 들여다보일 정도로 넓게 벌어진 모양."
+      ],
+      "koreanDefinitions": [
+        "입이나 구멍 등이 여럿이 다 또는 자꾸 속이 들여다보일 정도로 넓게 벌어진 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "northern": {
+      "word": "northern",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "북쪽의",
+        "북부의"
+      ],
+      "koreanDefinitions": [
+        "북쪽에 있는 지역이나 방향의"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "equally": {
+      "word": "equally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "그보다 못하거나 다른 점이 없이."
+      ],
+      "koreanDefinitions": [
+        "그보다 못하거나 다른 점이 없이."
+      ],
+      "source": "krdict-reader"
+    },
+    "variable": {
+      "word": "variable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "변할 수 있거나 변하는."
+      ],
+      "koreanDefinitions": [
+        "변할 수 있거나 변하는."
+      ],
+      "source": "krdict-reader"
+    },
+    "priority": {
+      "word": "priority",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 것을 먼저 차지하거나 사용할 수 있는 차례나 위치."
+      ],
+      "koreanDefinitions": [
+        "어떤 것을 먼저 차지하거나 사용할 수 있는 차례나 위치."
+      ],
+      "source": "krdict-reader"
+    },
+    "online": {
+      "word": "online",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인터넷을 통해 다른 컴퓨터와 연결되거나 다른 컴퓨터에 접근이 가능한 상태."
+      ],
+      "koreanDefinitions": [
+        "인터넷을 통해 다른 컴퓨터와 연결되거나 다른 컴퓨터에 접근이 가능한 상태."
+      ],
+      "source": "krdict-reader"
+    },
+    "merely": {
+      "word": "merely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "아무리 한다고 해야 대단한 것 없이 다만."
+      ],
+      "koreanDefinitions": [
+        "아무리 한다고 해야 대단한 것 없이 다만."
+      ],
+      "source": "krdict-reader"
+    },
+    "resolution": {
+      "word": "resolution",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어려운 일이나 좋지 않은 상태를 해결하여 없애 버림."
+      ],
+      "koreanDefinitions": [
+        "어려운 일이나 좋지 않은 상태를 해결하여 없애 버림."
+      ],
+      "source": "krdict-reader"
+    },
+    "injury": {
+      "word": "injury",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "병이 들거나 몸의 일부분이 다침."
+      ],
+      "koreanDefinitions": [
+        "병이 들거나 몸의 일부분이 다침."
+      ],
+      "source": "krdict-reader"
+    },
+    "exhibition": {
+      "word": "exhibition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건이나 작품의 좋고 나쁨을 평가하는 모임."
+      ],
+      "koreanDefinitions": [
+        "물건이나 작품의 좋고 나쁨을 평가하는 모임."
+      ],
+      "source": "krdict-reader"
+    },
+    "regional": {
+      "word": "regional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "일정한 지역에 한정되는."
+      ],
+      "koreanDefinitions": [
+        "일정한 지역에 한정되는."
+      ],
+      "source": "krdict-reader"
+    },
+    "childhood": {
+      "word": "childhood",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어린이가 성장, 발달하는 단계의 하나로 유아기와 소년기의 중간에 있으며 유치원 교육과 초등학교 저학년 교육이 이루어지는 시기."
+      ],
+      "koreanDefinitions": [
+        "어린이가 성장, 발달하는 단계의 하나로 유아기와 소년기의 중간에 있으며 유치원 교육과 초등학교 저학년 교육이 이루어지는 시기."
+      ],
+      "source": "krdict-reader"
+    },
+    "politician": {
+      "word": "politician",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정치를 맡아서 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "정치를 맡아서 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "angry": {
+      "word": "angry",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "화난",
+        "성난"
+      ],
+      "koreanDefinitions": [
+        "기분이 상해 화가 난"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "competitive": {
+      "word": "competitive",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "어떤 분야에서 이기거나 앞서려고 서로 겨루는."
+      ],
+      "koreanDefinitions": [
+        "어떤 분야에서 이기거나 앞서려고 서로 겨루는."
+      ],
+      "source": "krdict-reader"
+    },
+    "truly": {
+      "word": "truly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "충성스럽고 정직하며 성실하게."
+      ],
+      "koreanDefinitions": [
+        "충성스럽고 정직하며 성실하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "aircraft": {
+      "word": "aircraft",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람이나 물건을 싣고 공중을 날아다닐 수 있는 교통수단."
+      ],
+      "koreanDefinitions": [
+        "사람이나 물건을 싣고 공중을 날아다닐 수 있는 교통수단."
+      ],
+      "source": "krdict-reader"
+    },
+    "existence": {
+      "word": "existence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "현재 살아 있음."
+      ],
+      "koreanDefinitions": [
+        "현재 살아 있음."
+      ],
+      "source": "krdict-reader"
+    },
+    "appointment": {
+      "word": "appointment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일을 시키기 위하여 사람을 뽑음."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 시키기 위하여 사람을 뽑음."
+      ],
+      "source": "krdict-reader"
+    },
+    "effectively": {
+      "word": "effectively",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "효과적으로"
+      ],
+      "koreanDefinitions": [
+        "원하는 결과가 잘 나타나도록"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "elsewhere": {
+      "word": "elsewhere",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "다른 곳에",
+        "다른 곳에서"
+      ],
+      "koreanDefinitions": [
+        "현재 말한 곳이 아닌 다른 곳에"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "initiative": {
+      "word": "initiative",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "목적을 위하여 일을 계속 이루어 나아가는 힘."
+      ],
+      "koreanDefinitions": [
+        "목적을 위하여 일을 계속 이루어 나아가는 힘."
+      ],
+      "source": "krdict-reader"
+    },
+    "assumption": {
+      "word": "assumption",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "미루어 생각하여 판단하고 정함."
+      ],
+      "koreanDefinitions": [
+        "미루어 생각하여 판단하고 정함."
+      ],
+      "source": "krdict-reader"
+    },
+    "negotiation": {
+      "word": "negotiation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건을 사거나 팔기 위해 품질이나 가격 등을 의논함."
+      ],
+      "koreanDefinitions": [
+        "물건을 사거나 팔기 위해 품질이나 가격 등을 의논함."
+      ],
+      "source": "krdict-reader"
+    },
+    "lucky": {
+      "word": "lucky",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "매우 다행스럽다."
+      ],
+      "koreanDefinitions": [
+        "매우 다행스럽다."
+      ],
+      "source": "krdict-reader"
+    },
+    "concentration": {
+      "word": "concentration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여러 가지 생각을 버리고 정신이나 마음을 집중함."
+      ],
+      "koreanDefinitions": [
+        "여러 가지 생각을 버리고 정신이나 마음을 집중함."
+      ],
+      "source": "krdict-reader"
+    },
+    "interaction": {
+      "word": "interaction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "서로 오고 감. 또는 소식이나 정보를 주고받음."
+      ],
+      "koreanDefinitions": [
+        "서로 오고 감. 또는 소식이나 정보를 주고받음."
+      ],
+      "source": "krdict-reader"
+    },
+    "presidential": {
+      "word": "presidential",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "대통령의"
+      ],
+      "koreanDefinitions": [
+        "대통령과 관련된"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "educational": {
+      "word": "educational",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "교육과 관련되거나 교육에 도움이 되는."
+      ],
+      "koreanDefinitions": [
+        "교육과 관련되거나 교육에 도움이 되는."
+      ],
+      "source": "krdict-reader"
+    },
+    "nearby": {
+      "word": "nearby",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "가까이에",
+        "근처에"
+      ],
+      "koreanDefinitions": [
+        "멀지 않은 곳에"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "manufacturer": {
+      "word": "manufacturer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "원료를 가공하여 물건을 만드는 사업을 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "원료를 가공하여 물건을 만드는 사업을 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "valuable": {
+      "word": "valuable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "신분이나 지위가 높고 귀하다."
+      ],
+      "koreanDefinitions": [
+        "신분이나 지위가 높고 귀하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "personally": {
+      "word": "personally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "공적이 아닌 개인적인 성질이 있게."
+      ],
+      "koreanDefinitions": [
+        "공적이 아닌 개인적인 성질이 있게."
+      ],
+      "source": "krdict-reader"
+    },
+    "approximately": {
+      "word": "approximately",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어지간한 정도로 대충."
+      ],
+      "koreanDefinitions": [
+        "어지간한 정도로 대충."
+      ],
+      "source": "krdict-reader"
+    },
+    "accommodation": {
+      "word": "accommodation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "숙박 시설",
+        "숙소"
+      ],
+      "koreanDefinitions": [
+        "여행 중 머무는 곳이나 시설"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "reporter": {
+      "word": "reporter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "신문, 방송, 잡지 등에서 현장의 소식을 보도하는 기자."
+      ],
+      "koreanDefinitions": [
+        "신문, 방송, 잡지 등에서 현장의 소식을 보도하는 기자."
+      ],
+      "source": "krdict-reader"
+    },
+    "exception": {
+      "word": "exception",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "보통과 다른 특별한 예."
+      ],
+      "koreanDefinitions": [
+        "보통과 다른 특별한 예."
+      ],
+      "source": "krdict-reader"
+    },
+    "winner": {
+      "word": "winner",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "시험, 검사, 심사 등을 통과하여 어떤 자격이나 지위를 얻은 사람."
+      ],
+      "koreanDefinitions": [
+        "시험, 검사, 심사 등을 통과하여 어떤 자격이나 지위를 얻은 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "partly": {
+      "word": "partly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "부분적으로"
+      ],
+      "koreanDefinitions": [
+        "전체가 아니라 일부만"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "southern": {
+      "word": "southern",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "남쪽의",
+        "남부의"
+      ],
+      "koreanDefinitions": [
+        "남쪽에 있는 지역이나 방향의"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "massive": {
+      "word": "massive",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "크고 둔하고 무겁다."
+      ],
+      "koreanDefinitions": [
+        "크고 둔하고 무겁다."
+      ],
+      "source": "krdict-reader"
+    },
+    "illness": {
+      "word": "illness",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "몸에 생기는 온갖 병."
+      ],
+      "koreanDefinitions": [
+        "몸에 생기는 온갖 병."
+      ],
+      "source": "krdict-reader"
+    },
+    "originally": {
+      "word": "originally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "맨 처음부터. 또는 근본부터."
+      ],
+      "koreanDefinitions": [
+        "맨 처음부터. 또는 근본부터."
+      ],
+      "source": "krdict-reader"
+    },
+    "secondly": {
+      "word": "secondly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "둘째로",
+        "두 번째로"
+      ],
+      "koreanDefinitions": [
+        "순서상 두 번째로"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "criteria": {
+      "word": "criteria",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기준들",
+        "판단 기준"
+      ],
+      "koreanDefinitions": [
+        "무엇을 판단하거나 선택할 때 사용하는 기준들"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "primarily": {
+      "word": "primarily",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "맨 처음부터. 또는 근본부터."
+      ],
+      "koreanDefinitions": [
+        "맨 처음부터. 또는 근본부터."
+      ],
+      "source": "krdict-reader"
+    },
+    "silence": {
+      "word": "silence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "입을 다물고, 말하지 않음."
+      ],
+      "koreanDefinitions": [
+        "입을 다물고, 말하지 않음."
+      ],
+      "source": "krdict-reader"
+    },
+    "rapidly": {
+      "word": "rapidly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "일을 계속 빠르게 해치우는 모양."
+      ],
+      "koreanDefinitions": [
+        "일을 계속 빠르게 해치우는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "premise": {
+      "word": "premise",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전제"
+      ],
+      "koreanDefinitions": [
+        "어떤 생각이나 주장의 바탕이 되는 조건"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "dramatic": {
+      "word": "dramatic",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "연극의 특성이 있는."
+      ],
+      "koreanDefinitions": [
+        "연극의 특성이 있는."
+      ],
+      "source": "krdict-reader"
+    },
+    "unemployment": {
+      "word": "unemployment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "직업을 잃음."
+      ],
+      "koreanDefinitions": [
+        "직업을 잃음."
+      ],
+      "source": "krdict-reader"
+    },
+    "minority": {
+      "word": "minority",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 모임이나 단체 등에서 의견이 갈릴 때 더 적은 수를 차지하는 쪽."
+      ],
+      "koreanDefinitions": [
+        "어떤 모임이나 단체 등에서 의견이 갈릴 때 더 적은 수를 차지하는 쪽."
+      ],
+      "source": "krdict-reader"
+    },
+    "interpretation": {
+      "word": "interpretation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어려운 문제나 사건의 내용 등을 알기 쉽게 풀어 설명함. 또는 그런 글이나 책."
+      ],
+      "koreanDefinitions": [
+        "어려운 문제나 사건의 내용 등을 알기 쉽게 풀어 설명함. 또는 그런 글이나 책."
+      ],
+      "source": "krdict-reader"
+    },
+    "supplier": {
+      "word": "supplier",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건이나 서비스, 용역을 공급하는 사람이나 단체."
+      ],
+      "koreanDefinitions": [
+        "물건이나 서비스, 용역을 공급하는 사람이나 단체."
+      ],
+      "source": "krdict-reader"
+    },
+    "typically": {
+      "word": "typically",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "전형적으로",
+        "보통"
+      ],
+      "koreanDefinitions": [
+        "일반적으로 흔히 나타나는 방식으로"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "pension": {
+      "word": "pension",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "호텔 정도의 고급 시설을 갖추고 분위기는 가정적으로 꾸민 작은 규모의 숙박 시설."
+      ],
+      "koreanDefinitions": [
+        "호텔 정도의 고급 시설을 갖추고 분위기는 가정적으로 꾸민 작은 규모의 숙박 시설."
+      ],
+      "source": "krdict-reader"
+    },
+    "laughter": {
+      "word": "laughter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "웃는 행동. 또는 웃는 모양이나 소리."
+      ],
+      "koreanDefinitions": [
+        "웃는 행동. 또는 웃는 모양이나 소리."
+      ],
+      "source": "krdict-reader"
+    },
+    "deeply": {
+      "word": "deeply",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "몹시 반하여 마음을 빼앗기거나 조금의 의심도 없이 속아 넘어가는 모양."
+      ],
+      "koreanDefinitions": [
+        "몹시 반하여 마음을 빼앗기거나 조금의 의심도 없이 속아 넘어가는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "recognition": {
+      "word": "recognition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 사람이나 물건, 지역, 국가 등을 알아보는 정도."
+      ],
+      "koreanDefinitions": [
+        "어떤 사람이나 물건, 지역, 국가 등을 알아보는 정도."
+      ],
+      "source": "krdict-reader"
+    },
+    "electricity": {
+      "word": "electricity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전류가 일정한 시간 동안 하는 일. 또는 일정한 시간 동안 사용되는 에너지의 양."
+      ],
+      "koreanDefinitions": [
+        "전류가 일정한 시간 동안 하는 일. 또는 일정한 시간 동안 사용되는 에너지의 양."
+      ],
+      "source": "krdict-reader"
+    },
+    "assistance": {
+      "word": "assistance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어려움을 겪는 사람이나 단체에 물건이나 돈 등을 주어 도움."
+      ],
+      "koreanDefinitions": [
+        "어려움을 겪는 사람이나 단체에 물건이나 돈 등을 주어 도움."
+      ],
+      "source": "krdict-reader"
+    },
+    "retirement": {
+      "word": "retirement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 조직의 구성원 전체나 그 책임자가 물러남."
+      ],
+      "koreanDefinitions": [
+        "어떤 조직의 구성원 전체나 그 책임자가 물러남."
+      ],
+      "source": "krdict-reader"
+    },
+    "respectively": {
+      "word": "respectively",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "각각"
+      ],
+      "koreanDefinitions": [
+        "앞에서 말한 대상에 차례로 대응하여"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "variation": {
+      "word": "variation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "음악 연주나 예술 창작에서, 하나의 주제를 바탕으로 가락, 리듬, 내용, 성질 등을 조금씩 바꾸어 연주하거나 만듦. 또는 그런 연주나 작품."
+      ],
+      "koreanDefinitions": [
+        "음악 연주나 예술 창작에서, 하나의 주제를 바탕으로 가락, 리듬, 내용, 성질 등을 조금씩 바꾸어 연주하거나 만듦. 또는 그런 연주나 작품."
+      ],
+      "source": "krdict-reader"
+    },
+    "ultimately": {
+      "word": "ultimately",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "마지막에 가서 드디어."
+      ],
+      "koreanDefinitions": [
+        "마지막에 가서 드디어."
+      ],
+      "source": "krdict-reader"
+    },
+    "representation": {
+      "word": "representation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "모습이 분명하지 않은 것을 구체적이고 명확한 모양으로 나타냄."
+      ],
+      "koreanDefinitions": [
+        "모습이 분명하지 않은 것을 구체적이고 명확한 모양으로 나타냄."
+      ],
+      "source": "krdict-reader"
+    },
+    "preparation": {
+      "word": "preparation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "앞날을 위해 미리 준비함."
+      ],
+      "koreanDefinitions": [
+        "앞날을 위해 미리 준비함."
+      ],
+      "source": "krdict-reader"
+    },
+    "edition": {
+      "word": "edition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전체적으로는 같으나 인쇄한 장소나 시기, 부분적인 내용에 따라 다르게 구별할 수 있는 책."
+      ],
+      "koreanDefinitions": [
+        "전체적으로는 같으나 인쇄한 장소나 시기, 부분적인 내용에 따라 다르게 구별할 수 있는 책."
+      ],
+      "source": "krdict-reader"
+    },
+    "entertainment": {
+      "word": "entertainment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "특별히 극진하게 대접함. 또는 그런 대접."
+      ],
+      "koreanDefinitions": [
+        "특별히 극진하게 대접함. 또는 그런 대접."
+      ],
+      "source": "krdict-reader"
+    },
+    "unlikely": {
+      "word": "unlikely",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "~할 것 같지 않은"
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 일어날 가능성이 낮은"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "gay": {
+      "word": "gay",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "남자끼리 또는 여자끼리 같은 성 사이의 사랑을 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "남자끼리 또는 여자끼리 같은 성 사이의 사랑을 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "publication": {
+      "word": "publication",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "글, 그림, 악보 등을 인쇄하여 만든 책."
+      ],
+      "koreanDefinitions": [
+        "글, 그림, 악보 등을 인쇄하여 만든 책."
+      ],
+      "source": "krdict-reader"
+    },
+    "unknown": {
+      "word": "unknown",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "행방이나 소식 등을 알 수 없다."
+      ],
+      "koreanDefinitions": [
+        "행방이나 소식 등을 알 수 없다."
+      ],
+      "source": "krdict-reader"
+    },
+    "inch": {
+      "word": "inch",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "길이를 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "길이를 나타내는 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "equivalent": {
+      "word": "equivalent",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "동등한",
+        "맞먹는"
+      ],
+      "koreanDefinitions": [
+        "가치나 의미가 서로 같은"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "elderly": {
+      "word": "elderly",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "나이가 비교적 많아 듬직하다."
+      ],
+      "koreanDefinitions": [
+        "나이가 비교적 많아 듬직하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "governor": {
+      "word": "governor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 기관이나 단체에서 모든 사무를 관리, 감독하는 최고 우두머리."
+      ],
+      "koreanDefinitions": [
+        "어떤 기관이나 단체에서 모든 사무를 관리, 감독하는 최고 우두머리."
+      ],
+      "source": "krdict-reader"
+    },
+    "arrival": {
+      "word": "arrival",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "목적지에 다다름."
+      ],
+      "koreanDefinitions": [
+        "목적지에 다다름."
+      ],
+      "source": "krdict-reader"
+    },
+    "specialist": {
+      "word": "specialist",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일에 지식이나 기술을 갖추고 그 일을 전문으로 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "어떤 일에 지식이나 기술을 갖추고 그 일을 전문으로 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "episode": {
+      "word": "episode",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "연속해서 기획한 작품의 차례를 나타내는 단위."
+      ],
+      "koreanDefinitions": [
+        "연속해서 기획한 작품의 차례를 나타내는 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "virtually": {
+      "word": "virtually",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "사실상",
+        "거의"
+      ],
+      "koreanDefinitions": [
+        "실제로는 거의 그렇게 볼 수 있게"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "coverage": {
+      "word": "coverage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 무리나 범위에 함께 들어 있거나 함께 넣음."
+      ],
+      "koreanDefinitions": [
+        "어떤 무리나 범위에 함께 들어 있거나 함께 넣음."
+      ],
+      "source": "krdict-reader"
+    },
+    "tension": {
+      "word": "tension",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "용수철처럼 튀거나 팽팽하게 버티는 힘."
+      ],
+      "koreanDefinitions": [
+        "용수철처럼 튀거나 팽팽하게 버티는 힘."
+      ],
+      "source": "krdict-reader"
+    },
+    "sensitive": {
+      "word": "sensitive",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "무엇인가를 느끼거나 분석하고 판단하는 능력이 매우 빠르고 뛰어나다."
+      ],
+      "koreanDefinitions": [
+        "무엇인가를 느끼거나 분석하고 판단하는 능력이 매우 빠르고 뛰어나다."
+      ],
+      "source": "krdict-reader"
+    },
+    "anymore": {
+      "word": "anymore",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "이제는 더 이상"
+      ],
+      "koreanDefinitions": [
+        "현재 이후에는 더 이상 그렇지 않음을 나타내는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "supporter": {
+      "word": "supporter",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "뒤에서 도와주는 사람."
+      ],
+      "koreanDefinitions": [
+        "뒤에서 도와주는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "meter": {
+      "word": "meter",
+      "partOfSpeech": "pron",
+      "koreanGlosses": [
+        "길이의 단위."
+      ],
+      "koreanDefinitions": [
+        "길이의 단위."
+      ],
+      "source": "krdict-reader"
+    },
+    "heavily": {
+      "word": "heavily",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "힘없이 자꾸 쓰러지거나 엎어지는 모양."
+      ],
+      "koreanDefinitions": [
+        "힘없이 자꾸 쓰러지거나 엎어지는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "whenever": {
+      "word": "whenever",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "일이나 기회가 생길 때마다."
+      ],
+      "koreanDefinitions": [
+        "일이나 기회가 생길 때마다."
+      ],
+      "source": "krdict-reader"
+    },
+    "depression": {
+      "word": "depression",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 힘을 받아 표면이 안쪽으로 움푹 들어감."
+      ],
+      "koreanDefinitions": [
+        "일정한 힘을 받아 표면이 안쪽으로 움푹 들어감."
+      ],
+      "source": "krdict-reader"
+    },
+    "distinction": {
+      "word": "distinction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "옳고 그름이나 좋고 나쁨을 판단하여 구별함."
+      ],
+      "koreanDefinitions": [
+        "옳고 그름이나 좋고 나쁨을 판단하여 구별함."
+      ],
+      "source": "krdict-reader"
+    },
+    "satisfaction": {
+      "word": "satisfaction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "조금도 모자람이 없을 정도로 넉넉하여 만족함."
+      ],
+      "koreanDefinitions": [
+        "조금도 모자람이 없을 정도로 넉넉하여 만족함."
+      ],
+      "source": "krdict-reader"
+    },
+    "obligation": {
+      "word": "obligation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "맡은 일이나 의무."
+      ],
+      "koreanDefinitions": [
+        "맡은 일이나 의무."
+      ],
+      "source": "krdict-reader"
+    },
+    "sir": {
+      "word": "sir",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "(높이는 말로) 사회적 지위가 높은 사람."
+      ],
+      "koreanDefinitions": [
+        "(높이는 말로) 사회적 지위가 높은 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "initially": {
+      "word": "initially",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "처음에는"
+      ],
+      "koreanDefinitions": [
+        "일이 시작되는 때에"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "western": {
+      "word": "western",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "서양의 고유한 특징을 가지는."
+      ],
+      "koreanDefinitions": [
+        "서양의 고유한 특징을 가지는."
+      ],
+      "source": "krdict-reader"
+    },
+    "expansion": {
+      "word": "expansion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "규모를 늘리고 부족한 것을 보충함."
+      ],
+      "koreanDefinitions": [
+        "규모를 늘리고 부족한 것을 보충함."
+      ],
+      "source": "krdict-reader"
+    },
+    "constantly": {
+      "word": "constantly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "처음부터 끝까지 변함없이 똑같이."
+      ],
+      "koreanDefinitions": [
+        "처음부터 끝까지 변함없이 똑같이."
+      ],
+      "source": "krdict-reader"
+    },
+    "badly": {
+      "word": "badly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "일 등이 아주 마음에 들지 않거나 몹시 나쁘게."
+      ],
+      "koreanDefinitions": [
+        "일 등이 아주 마음에 들지 않거나 몹시 나쁘게."
+      ],
+      "source": "krdict-reader"
+    },
+    "everyday": {
+      "word": "everyday",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "매일매일 각각 해당되는 그 날에."
+      ],
+      "koreanDefinitions": [
+        "매일매일 각각 해당되는 그 날에."
+      ],
+      "source": "krdict-reader"
+    },
+    "ratio": {
+      "word": "ratio",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기준이 되는 수나 양에 대한 어떤 값의 비."
+      ],
+      "koreanDefinitions": [
+        "기준이 되는 수나 양에 대한 어떤 값의 비."
+      ],
+      "source": "krdict-reader"
+    },
+    "pollution": {
+      "word": "pollution",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "더러운 상태가 됨."
+      ],
+      "koreanDefinitions": [
+        "더러운 상태가 됨."
+      ],
+      "source": "krdict-reader"
+    },
+    "demonstration": {
+      "word": "demonstration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "증거를 들어서 어떤 사실을 증명함."
+      ],
+      "koreanDefinitions": [
+        "증거를 들어서 어떤 사실을 증명함."
+      ],
+      "source": "krdict-reader"
+    },
+    "analyst": {
+      "word": "analyst",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "정보의 수집, 전달, 분석 등에 관한 일을 전문적으로 맡아 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "정보의 수집, 전달, 분석 등에 관한 일을 전문적으로 맡아 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "restriction": {
+      "word": "restriction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수량이나 범위 등을 제한하여 정함. 또는 그런 한도."
+      ],
+      "koreanDefinitions": [
+        "수량이나 범위 등을 제한하여 정함. 또는 그런 한도."
+      ],
+      "source": "krdict-reader"
+    },
+    "designer": {
+      "word": "designer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "건축, 토목, 기계 등에 관한 계획을 세우는 사람."
+      ],
+      "koreanDefinitions": [
+        "건축, 토목, 기계 등에 관한 계획을 세우는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "innovation": {
+      "word": "innovation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "오래된 풍속, 관습, 조직, 방법 등을 완전히 바꾸어서 새롭게 함."
+      ],
+      "koreanDefinitions": [
+        "오래된 풍속, 관습, 조직, 방법 등을 완전히 바꾸어서 새롭게 함."
+      ],
+      "source": "krdict-reader"
+    },
+    "singer": {
+      "word": "singer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "가곡이나 오페라 같은 음악을 전문적으로 부르는 사람."
+      ],
+      "koreanDefinitions": [
+        "가곡이나 오페라 같은 음악을 전문적으로 부르는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "remarkable": {
+      "word": "remarkable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "공로나 업적 등이 뚜렷하다."
+      ],
+      "koreanDefinitions": [
+        "공로나 업적 등이 뚜렷하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "frighten": {
+      "word": "frighten",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "겁이나 충격 등을 느끼게 하다."
+      ],
+      "koreanDefinitions": [
+        "겁이나 충격 등을 느끼게 하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "bid": {
+      "word": "bid",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상품을 사고팔거나 도급 계약 등을 할 때, 거래하고 싶어 하는 여러 사람들에게 각자 원하는 가격을 써서 내도록 하는 일."
+      ],
+      "koreanDefinitions": [
+        "상품을 사고팔거나 도급 계약 등을 할 때, 거래하고 싶어 하는 여러 사람들에게 각자 원하는 가격을 써서 내도록 하는 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "adviser": {
+      "word": "adviser",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "윗사람의 곁에서 의견을 내어 도움. 또는 그런 사람."
+      ],
+      "koreanDefinitions": [
+        "윗사람의 곁에서 의견을 내어 도움. 또는 그런 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "agricultural": {
+      "word": "agricultural",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "농업의",
+        "농사와 관련된"
+      ],
+      "koreanDefinitions": [
+        "농사를 짓거나 농업과 관련된"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "competitor": {
+      "word": "competitor",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 분야에서 이기거나 앞서려고 서로 겨루는 상대자."
+      ],
+      "koreanDefinitions": [
+        "어떤 분야에서 이기거나 앞서려고 서로 겨루는 상대자."
+      ],
+      "source": "krdict-reader"
+    },
+    "web": {
+      "word": "web",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "동영상이나 음성 등의 여러 정보 매체를 이용하는 인터넷."
+      ],
+      "koreanDefinitions": [
+        "동영상이나 음성 등의 여러 정보 매체를 이용하는 인터넷."
+      ],
+      "source": "krdict-reader"
+    },
+    "depth": {
+      "word": "depth",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "겉으로 드러나지 않은, 사물이나 일의 속 부분."
+      ],
+      "koreanDefinitions": [
+        "겉으로 드러나지 않은, 사물이나 일의 속 부분."
+      ],
+      "source": "krdict-reader"
+    },
+    "entrance": {
+      "word": "entrance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "건물의 출입문이 있는 문간."
+      ],
+      "koreanDefinitions": [
+        "건물의 출입문이 있는 문간."
+      ],
+      "source": "krdict-reader"
+    },
+    "extensive": {
+      "word": "extensive",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "규모나 양이 매우 크거나 많다."
+      ],
+      "koreanDefinitions": [
+        "규모나 양이 매우 크거나 많다."
+      ],
+      "source": "krdict-reader"
+    },
+    "independence": {
+      "word": "independence",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "1945년 8월 15일에 대한민국이 일본 제국주의의 지배에서 벗어난 일."
+      ],
+      "koreanDefinitions": [
+        "1945년 8월 15일에 대한민국이 일본 제국주의의 지배에서 벗어난 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "inner": {
+      "word": "inner",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "안쪽의",
+        "내면의"
+      ],
+      "koreanDefinitions": [
+        "안쪽에 있거나 마음속에 있는"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "intervention": {
+      "word": "intervention",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 것들 사이에 끼어듦."
+      ],
+      "koreanDefinitions": [
+        "어떤 것들 사이에 끼어듦."
+      ],
+      "source": "krdict-reader"
+    },
+    "radical": {
+      "word": "radical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "지나칠 정도로 심하게 격렬하다."
+      ],
+      "koreanDefinitions": [
+        "지나칠 정도로 심하게 격렬하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "similarly": {
+      "word": "similarly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "그보다 못하거나 다른 점이 없이."
+      ],
+      "koreanDefinitions": [
+        "그보다 못하거나 다른 점이 없이."
+      ],
+      "source": "krdict-reader"
+    },
+    "subsequent": {
+      "word": "subsequent",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "그다음의",
+        "후속의"
+      ],
+      "koreanDefinitions": [
+        "뒤에 이어지는"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "infection": {
+      "word": "infection",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "병이 다른 사람에게 옮음."
+      ],
+      "koreanDefinitions": [
+        "병이 다른 사람에게 옮음."
+      ],
+      "source": "krdict-reader"
+    },
+    "efficiency": {
+      "word": "efficiency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "들인 노력이나 힘에 대한 결과의 비율이 높은 특성."
+      ],
+      "koreanDefinitions": [
+        "들인 노력이나 힘에 대한 결과의 비율이 높은 특성."
+      ],
+      "source": "krdict-reader"
+    },
+    "regularly": {
+      "word": "regularly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "전체적인 흐름이나 절차가 규칙적으로."
+      ],
+      "koreanDefinitions": [
+        "전체적인 흐름이나 절차가 규칙적으로."
+      ],
+      "source": "krdict-reader"
+    },
+    "bloody": {
+      "word": "bloody",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "말이나 행동 또는 분위기가 매우 사납고 무섭다."
+      ],
+      "koreanDefinitions": [
+        "말이나 행동 또는 분위기가 매우 사납고 무섭다."
+      ],
+      "source": "krdict-reader"
+    },
+    "poverty": {
+      "word": "poverty",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "가난하여 생활하기가 어려움."
+      ],
+      "koreanDefinitions": [
+        "가난하여 생활하기가 어려움."
+      ],
+      "source": "krdict-reader"
+    },
+    "newly": {
+      "word": "newly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "이전에 없던 것이 처음으로."
+      ],
+      "koreanDefinitions": [
+        "이전에 없던 것이 처음으로."
+      ],
+      "source": "krdict-reader"
+    },
+    "dealer": {
+      "word": "dealer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상품을 파는 일을 직업으로 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "상품을 파는 일을 직업으로 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "occasionally": {
+      "word": "occasionally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어쩌다가 아주 가끔."
+      ],
+      "koreanDefinitions": [
+        "어쩌다가 아주 가끔."
+      ],
+      "source": "krdict-reader"
+    },
+    "shareholder": {
+      "word": "shareholder",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "주식을 가지고 회사 경영에 직접 또는 간접으로 참여하는 사람이나 회사."
+      ],
+      "koreanDefinitions": [
+        "주식을 가지고 회사 경영에 직접 또는 간접으로 참여하는 사람이나 회사."
+      ],
+      "source": "krdict-reader"
+    },
+    "resistance": {
+      "word": "resistance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "적에 맞서 싸움."
+      ],
+      "koreanDefinitions": [
+        "적에 맞서 싸움."
+      ],
+      "source": "krdict-reader"
+    },
+    "frequency": {
+      "word": "frequency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "반복해서 일어나는 차례의 수."
+      ],
+      "koreanDefinitions": [
+        "반복해서 일어나는 차례의 수."
+      ],
+      "source": "krdict-reader"
+    },
+    "apologize": {
+      "word": "apologize",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "지은 죄나 잘못에 대해 용서를 구하다."
+      ],
+      "koreanDefinitions": [
+        "지은 죄나 잘못에 대해 용서를 구하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "conventional": {
+      "word": "conventional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "세상에 널리 통하는."
+      ],
+      "koreanDefinitions": [
+        "세상에 널리 통하는."
+      ],
+      "source": "krdict-reader"
+    },
+    "digital": {
+      "word": "digital",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "디지털의"
+      ],
+      "koreanDefinitions": [
+        "숫자나 전자 신호로 정보를 처리하는 방식의"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "establishment": {
+      "word": "establishment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "생각이나 체계 등이 굳고 확실하게 섬. 또는 그렇게 함."
+      ],
+      "koreanDefinitions": [
+        "생각이나 체계 등이 굳고 확실하게 섬. 또는 그렇게 함."
+      ],
+      "source": "krdict-reader"
+    },
+    "recovery": {
+      "word": "recovery",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "내주었거나 빌려주었던 것을 도로 거두어들임."
+      ],
+      "koreanDefinitions": [
+        "내주었거나 빌려주었던 것을 도로 거두어들임."
+      ],
+      "source": "krdict-reader"
+    },
+    "characterize": {
+      "word": "characterize",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "어떤 사물이 가지는 특징을 밝혀 정하다."
+      ],
+      "koreanDefinitions": [
+        "어떤 사물이 가지는 특징을 밝혀 정하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "specify": {
+      "word": "specify",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "지적해 보이다."
+      ],
+      "koreanDefinitions": [
+        "지적해 보이다."
+      ],
+      "source": "krdict-reader"
+    },
+    "operator": {
+      "word": "operator",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "공장에서 일하는 사람."
+      ],
+      "koreanDefinitions": [
+        "공장에서 일하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "dependent": {
+      "word": "dependent",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "자신의 힘으로 하지 못하고 무엇에 기대는 성질이 있는."
+      ],
+      "koreanDefinitions": [
+        "자신의 힘으로 하지 못하고 무엇에 기대는 성질이 있는."
+      ],
+      "source": "krdict-reader"
+    },
+    "specialize": {
+      "word": "specialize",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "보통과 매우 차이가 나게 다르게 되다. 또는 그렇게 되게 하다."
+      ],
+      "koreanDefinitions": [
+        "보통과 매우 차이가 나게 다르게 되다. 또는 그렇게 되게 하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "precisely": {
+      "word": "precisely",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "아주 정확하고 꼼꼼하여 빈틈이 없고 자세하게."
+      ],
+      "koreanDefinitions": [
+        "아주 정확하고 꼼꼼하여 빈틈이 없고 자세하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "offense": {
+      "word": "offense",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "법적인 처벌을 받을 만한 행위. 또는 그런 행위를 한 사람."
+      ],
+      "koreanDefinitions": [
+        "법적인 처벌을 받을 만한 행위. 또는 그런 행위를 한 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "teenager": {
+      "word": "teenager",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "아직 성인이 되지 않은, 나이가 십 대 정도인 어린 사람."
+      ],
+      "koreanDefinitions": [
+        "아직 성인이 되지 않은, 나이가 십 대 정도인 어린 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "musician": {
+      "word": "musician",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "작곡가, 연주가, 성악가 등과 같이 음악을 전문적으로 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "작곡가, 연주가, 성악가 등과 같이 음악을 전문적으로 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "significance": {
+      "word": "significance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 사물이 차지하는 자리나 위치."
+      ],
+      "koreanDefinitions": [
+        "어떤 사물이 차지하는 자리나 위치."
+      ],
+      "source": "krdict-reader"
+    },
+    "universal": {
+      "word": "universal",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "일부에 한정되지 않고 두루 해당될 수 있는."
+      ],
+      "koreanDefinitions": [
+        "일부에 한정되지 않고 두루 해당될 수 있는."
+      ],
+      "source": "krdict-reader"
+    },
+    "consultant": {
+      "word": "consultant",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상담가",
+        "자문가"
+      ],
+      "koreanDefinitions": [
+        "전문 지식으로 조언하는 사람"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "historian": {
+      "word": "historian",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "역사를 전문적으로 연구하는 사람."
+      ],
+      "koreanDefinitions": [
+        "역사를 전문적으로 연구하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "stupid": {
+      "word": "stupid",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "사람의 행동이나 성격이 어리석고 미련하다."
+      ],
+      "koreanDefinitions": [
+        "사람의 행동이나 성격이 어리석고 미련하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "clinical": {
+      "word": "clinical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "임상의",
+        "임상적인"
+      ],
+      "koreanDefinitions": [
+        "환자를 직접 진료하거나 치료하는 과정과 관련된"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "eastern": {
+      "word": "eastern",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "동쪽의",
+        "동부의"
+      ],
+      "koreanDefinitions": [
+        "동쪽에 있는 지역이나 방향의"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "segment": {
+      "word": "segment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "하나로 붙어 있던 것을 몇 개로 나눔. 또는 그렇게 나뉜 도막."
+      ],
+      "koreanDefinitions": [
+        "하나로 붙어 있던 것을 몇 개로 나눔. 또는 그렇게 나뉜 도막."
+      ],
+      "source": "krdict-reader"
+    },
+    "opponent": {
+      "word": "opponent",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "서로 적으로 대하는 사람."
+      ],
+      "koreanDefinitions": [
+        "서로 적으로 대하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "capability": {
+      "word": "capability",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 일을 해낼 수 있는 힘과 능력."
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 해낼 수 있는 힘과 능력."
+      ],
+      "source": "krdict-reader"
+    },
+    "tendency": {
+      "word": "tendency",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "(비유적으로) 일정한 방향으로 진행되는 현상."
+      ],
+      "koreanDefinitions": [
+        "(비유적으로) 일정한 방향으로 진행되는 현상."
+      ],
+      "source": "krdict-reader"
+    },
+    "survival": {
+      "word": "survival",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "죽어 가던 것이 다시 살아남."
+      ],
+      "koreanDefinitions": [
+        "죽어 가던 것이 다시 살아남."
+      ],
+      "source": "krdict-reader"
+    },
+    "greatly": {
+      "word": "greatly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "꽉 차고도 남을 만큼 넉넉하게."
+      ],
+      "koreanDefinitions": [
+        "꽉 차고도 남을 만큼 넉넉하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "awareness": {
+      "word": "awareness",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사물의 이치를 깨닫는 능력."
+      ],
+      "koreanDefinitions": [
+        "사물의 이치를 깨닫는 능력."
+      ],
+      "source": "krdict-reader"
+    },
+    "wealthy": {
+      "word": "wealthy",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "재물이 넉넉하거나 많다."
+      ],
+      "koreanDefinitions": [
+        "재물이 넉넉하거나 많다."
+      ],
+      "source": "krdict-reader"
+    },
+    "acceptable": {
+      "word": "acceptable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "문제가 되지 않을 정도로 요령이 있다."
+      ],
+      "koreanDefinitions": [
+        "문제가 되지 않을 정도로 요령이 있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "measurement": {
+      "word": "measurement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "옷, 신발, 몸의 일부분 등의 길이를 잰 값."
+      ],
+      "koreanDefinitions": [
+        "옷, 신발, 몸의 일부분 등의 길이를 잰 값."
+      ],
+      "source": "krdict-reader"
+    },
+    "successfully": {
+      "word": "successfully",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "성공적으로"
+      ],
+      "koreanDefinitions": [
+        "원하는 결과를 이루어 내어"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "illustration": {
+      "word": "illustration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "책이나 신문, 잡지 등에서, 내용을 더 잘 이해하게 하도록 넣는 그림."
+      ],
+      "koreanDefinitions": [
+        "책이나 신문, 잡지 등에서, 내용을 더 잘 이해하게 하도록 넣는 그림."
+      ],
+      "source": "krdict-reader"
+    },
+    "buyer": {
+      "word": "buyer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건을 살 사람."
+      ],
+      "koreanDefinitions": [
+        "물건을 살 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "motivate": {
+      "word": "motivate",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "동기를 부여하다"
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 하고 싶도록 마음을 움직이다"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "mortgage": {
+      "word": "mortgage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "빚을 진 사람이 빚을 갚지 못할 경우, 채권자가 담보에 대해 우선적으로 빚을 돌려받을 수 있는 권리."
+      ],
+      "koreanDefinitions": [
+        "빚을 진 사람이 빚을 갚지 못할 경우, 채권자가 담보에 대해 우선적으로 빚을 돌려받을 수 있는 권리."
+      ],
+      "source": "krdict-reader"
+    },
+    "promotion": {
+      "word": "promotion",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "널리 알림. 또는 그 소식."
+      ],
+      "koreanDefinitions": [
+        "널리 알림. 또는 그 소식."
+      ],
+      "source": "krdict-reader"
+    },
+    "roughly": {
+      "word": "roughly",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "‘대강’, ‘대충’의 뜻을 나타내는 말."
+      ],
+      "koreanDefinitions": [
+        "‘대강’, ‘대충’의 뜻을 나타내는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "evaluation": {
+      "word": "evaluation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건이나 작품의 좋고 나쁨을 평가함."
+      ],
+      "koreanDefinitions": [
+        "물건이나 작품의 좋고 나쁨을 평가함."
+      ],
+      "source": "krdict-reader"
+    },
+    "weakness": {
+      "word": "weakness",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람의 성격, 말, 행동 등에 나타나는 부족한 점."
+      ],
+      "koreanDefinitions": [
+        "사람의 성격, 말, 행동 등에 나타나는 부족한 점."
+      ],
+      "source": "krdict-reader"
+    },
+    "announcement": {
+      "word": "announcement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "세상 사람들에게 널리 알림."
+      ],
+      "koreanDefinitions": [
+        "세상 사람들에게 널리 알림."
+      ],
+      "source": "krdict-reader"
+    },
+    "literary": {
+      "word": "literary",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "문학의 특성을 가진. 또는 문학과 관련된."
+      ],
+      "koreanDefinitions": [
+        "문학의 특성을 가진. 또는 문학과 관련된."
+      ],
+      "source": "krdict-reader"
+    },
+    "compensation": {
+      "word": "compensation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "도움을 받았을 때 돈이나 선물을 후하게 하여 고마운 마음을 나타냄. 또는 그 돈이나 선물."
+      ],
+      "koreanDefinitions": [
+        "도움을 받았을 때 돈이나 선물을 후하게 하여 고마운 마음을 나타냄. 또는 그 돈이나 선물."
+      ],
+      "source": "krdict-reader"
+    },
+    "classical": {
+      "word": "classical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "오래전부터 내려오던 방식이나 형식을 따르는."
+      ],
+      "koreanDefinitions": [
+        "오래전부터 내려오던 방식이나 형식을 따르는."
+      ],
+      "source": "krdict-reader"
+    },
+    "literally": {
+      "word": "literally",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "문자 그대로",
+        "말 그대로"
+      ],
+      "koreanDefinitions": [
+        "비유하지 않고 말의 본래 뜻 그대로"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "equation": {
+      "word": "equation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수나 양을 나타내는 숫자나 문자로 수학적인 뜻을 나타내도록 한 식."
+      ],
+      "koreanDefinitions": [
+        "수나 양을 나타내는 숫자나 문자로 수학적인 뜻을 나타내도록 한 식."
+      ],
+      "source": "krdict-reader"
+    },
+    "inflation": {
+      "word": "inflation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "나라 안에서 쓰이고 있는 돈의 양이 늘어나서 화폐 가치가 떨어지고 물가가 계속 올라 사람들의 실질적 소득이 줄어드는 현상."
+      ],
+      "koreanDefinitions": [
+        "나라 안에서 쓰이고 있는 돈의 양이 늘어나서 화폐 가치가 떨어지고 물가가 계속 올라 사람들의 실질적 소득이 줄어드는 현상."
+      ],
+      "source": "krdict-reader"
+    },
+    "personnel": {
+      "word": "personnel",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "모임이나 단체를 이루고 있는 사람들. 또는 그 사람들의 수."
+      ],
+      "koreanDefinitions": [
+        "모임이나 단체를 이루고 있는 사람들. 또는 그 사람들의 수."
+      ],
+      "source": "krdict-reader"
+    },
+    "expenditure": {
+      "word": "expenditure",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 목적으로 쓰인 돈의 액수."
+      ],
+      "koreanDefinitions": [
+        "어떤 목적으로 쓰인 돈의 액수."
+      ],
+      "source": "krdict-reader"
+    },
+    "reliable": {
+      "word": "reliable",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "행동이나 모습을 보아 믿고 의지할 만하다."
+      ],
+      "koreanDefinitions": [
+        "행동이나 모습을 보아 믿고 의지할 만하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "ceremony": {
+      "word": "ceremony",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "목적이나 계획을 가지고 절차에 따라서 어떤 일을 시행함. 또는 그 일."
+      ],
+      "koreanDefinitions": [
+        "목적이나 계획을 가지고 절차에 따라서 어떤 일을 시행함. 또는 그 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "mixture": {
+      "word": "mixture",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여러 가지를 뒤섞어 한데 합함."
+      ],
+      "koreanDefinitions": [
+        "여러 가지를 뒤섞어 한데 합함."
+      ],
+      "source": "krdict-reader"
+    },
+    "automatically": {
+      "word": "automatically",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "다른 힘을 빌리지 않고 제 스스로. 또는 일부러 힘을 들이지 않고 자연적으로."
+      ],
+      "koreanDefinitions": [
+        "다른 힘을 빌리지 않고 제 스스로. 또는 일부러 힘을 들이지 않고 자연적으로."
+      ],
+      "source": "krdict-reader"
+    },
+    "psychological": {
+      "word": "psychological",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "마음과 관련된."
+      ],
+      "koreanDefinitions": [
+        "마음과 관련된."
+      ],
+      "source": "krdict-reader"
+    },
+    "dramatically": {
+      "word": "dramatically",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "어떤 사물이나 현상이 갑자기 크게 자꾸 변화하는 모양."
+      ],
+      "koreanDefinitions": [
+        "어떤 사물이나 현상이 갑자기 크게 자꾸 변화하는 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "stake": {
+      "word": "stake",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람을 불에 태워 죽이는 형벌."
+      ],
+      "koreanDefinitions": [
+        "사람을 불에 태워 죽이는 형벌."
+      ],
+      "source": "krdict-reader"
+    },
+    "partnership": {
+      "word": "partnership",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떠한 것을 만들기 위해 힘을 합함."
+      ],
+      "koreanDefinitions": [
+        "어떠한 것을 만들기 위해 힘을 합함."
+      ],
+      "source": "krdict-reader"
+    },
+    "poetry": {
+      "word": "poetry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "글쓴이의 생각과 느낌을 리듬이 있는 글의 형식으로 나타낸 문학."
+      ],
+      "koreanDefinitions": [
+        "글쓴이의 생각과 느낌을 리듬이 있는 글의 형식으로 나타낸 문학."
+      ],
+      "source": "krdict-reader"
+    },
+    "clothing": {
+      "word": "clothing",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사람의 몸을 가리고 더위나 추위 등으로부터 보호하며 멋을 내기 위하여 입는 것."
+      ],
+      "koreanDefinitions": [
+        "사람의 몸을 가리고 더위나 추위 등으로부터 보호하며 멋을 내기 위하여 입는 것."
+      ],
+      "source": "krdict-reader"
+    },
+    "sake": {
+      "word": "sake",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "목적",
+        "이익"
+      ],
+      "koreanDefinitions": [
+        "어떤 일을 하는 목적이나 이유"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "possession": {
+      "word": "possession",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "좋은 것을 가져서 누림."
+      ],
+      "koreanDefinitions": [
+        "좋은 것을 가져서 누림."
+      ],
+      "source": "krdict-reader"
+    },
+    "wooden": {
+      "word": "wooden",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "나무로 된"
+      ],
+      "koreanDefinitions": [
+        "나무로 만들어진"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "democratic": {
+      "word": "democratic",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "집단이나 단체에 속한 모든 사람이 평등한 권리와 자유를 지니는."
+      ],
+      "koreanDefinitions": [
+        "집단이나 단체에 속한 모든 사람이 평등한 권리와 자유를 지니는."
+      ],
+      "source": "krdict-reader"
+    },
+    "consequently": {
+      "word": "consequently",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "결과적으로"
+      ],
+      "koreanDefinitions": [
+        "앞의 일 때문에 뒤에 생긴 결과로"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "whilst": {
+      "word": "whilst",
+      "partOfSpeech": "conj",
+      "koreanGlosses": [
+        "~하는 동안",
+        "~인 반면"
+      ],
+      "koreanDefinitions": [
+        "두 일이 동시에 일어나거나 서로 대조됨을 나타내는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "constraint": {
+      "word": "constraint",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "조건을 붙여 내용을 제한함. 또는 그 조건."
+      ],
+      "koreanDefinitions": [
+        "조건을 붙여 내용을 제한함. 또는 그 조건."
+      ],
+      "source": "krdict-reader"
+    },
+    "potentially": {
+      "word": "potentially",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "잠재적으로"
+      ],
+      "koreanDefinitions": [
+        "앞으로 그렇게 될 가능성을 지니고"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "diversity": {
+      "word": "diversity",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "모양과 색깔이 서로 다른 여러 가지."
+      ],
+      "koreanDefinitions": [
+        "모양과 색깔이 서로 다른 여러 가지."
+      ],
+      "source": "krdict-reader"
+    },
+    "allege": {
+      "word": "allege",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "주장하다",
+        "혐의를 제기하다"
+      ],
+      "koreanDefinitions": [
+        "확실한 증거 없이 어떤 일이 사실이라고 말하다"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "inquiry": {
+      "word": "inquiry",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "윗사람이 아랫사람에게 물음."
+      ],
+      "koreanDefinitions": [
+        "윗사람이 아랫사람에게 물음."
+      ],
+      "source": "krdict-reader"
+    },
+    "limitation": {
+      "word": "limitation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 정도나 범위를 넘지 못하는 성질."
+      ],
+      "koreanDefinitions": [
+        "일정한 정도나 범위를 넘지 못하는 성질."
+      ],
+      "source": "krdict-reader"
+    },
+    "indication": {
+      "word": "indication",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 사항을 알리는 내용을 겉에 드러내 보임."
+      ],
+      "koreanDefinitions": [
+        "어떤 사항을 알리는 내용을 겉에 드러내 보임."
+      ],
+      "source": "krdict-reader"
+    },
+    "stability": {
+      "word": "stability",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "변하거나 흔들리지 않고 일정한 상태를 유지함."
+      ],
+      "koreanDefinitions": [
+        "변하거나 흔들리지 않고 일정한 상태를 유지함."
+      ],
+      "source": "krdict-reader"
+    },
+    "carbon": {
+      "word": "carbon",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "숯이나 석탄의 주된 구성 원소."
+      ],
+      "koreanDefinitions": [
+        "숯이나 석탄의 주된 구성 원소."
+      ],
+      "source": "krdict-reader"
+    },
+    "presumably": {
+      "word": "presumably",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "아마",
+        "추정컨대"
+      ],
+      "koreanDefinitions": [
+        "확실하지 않지만 아마도"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "amendment": {
+      "word": "amendment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "회의에 올려진 본래 안에서 잘못된 점을 바로잡아 고친 안."
+      ],
+      "koreanDefinitions": [
+        "회의에 올려진 본래 안에서 잘못된 점을 바로잡아 고친 안."
+      ],
+      "source": "krdict-reader"
+    },
+    "grandmother": {
+      "word": "grandmother",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "(높임말로) 아버지의 어머니, 또는 어머니의 어머니를 이르거나 부르는 말."
+      ],
+      "koreanDefinitions": [
+        "(높임말로) 아버지의 어머니, 또는 어머니의 어머니를 이르거나 부르는 말."
+      ],
+      "source": "krdict-reader"
+    },
+    "cooperation": {
+      "word": "cooperation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "힘을 합쳐 서로 조화를 이룸."
+      ],
+      "koreanDefinitions": [
+        "힘을 합쳐 서로 조화를 이룸."
+      ],
+      "source": "krdict-reader"
+    },
+    "civilian": {
+      "word": "civilian",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "학교나 군대 등의 제한된 집단에 속한 사람이 아닌, 일반 사회에서 자유롭게 활동하는 사람."
+      ],
+      "koreanDefinitions": [
+        "학교나 군대 등의 제한된 집단에 속한 사람이 아닌, 일반 사회에서 자유롭게 활동하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "composition": {
+      "word": "composition",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "여럿을 모아 짜임새 있는 하나를 이룸."
+      ],
+      "koreanDefinitions": [
+        "여럿을 모아 짜임새 있는 하나를 이룸."
+      ],
+      "source": "krdict-reader"
+    },
+    "regardless": {
+      "word": "regardless",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "~에 관계없이"
+      ],
+      "koreanDefinitions": [
+        "어떤 조건이나 사정에 상관없이"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "hopefully": {
+      "word": "hopefully",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "바라건대."
+      ],
+      "koreanDefinitions": [
+        "바라건대."
+      ],
+      "source": "krdict-reader"
+    },
+    "sanction": {
+      "word": "sanction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "법이나 규정을 어겼을 때 국가가 처벌이나 금지 등을 행함. 또는 그런 일."
+      ],
+      "koreanDefinitions": [
+        "법이나 규정을 어겼을 때 국가가 처벌이나 금지 등을 행함. 또는 그런 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "maker": {
+      "word": "maker",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "상품을 만드는 사람 또는 제조 회사."
+      ],
+      "koreanDefinitions": [
+        "상품을 만드는 사람 또는 제조 회사."
+      ],
+      "source": "krdict-reader"
+    },
+    "narrative": {
+      "word": "narrative",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이야기",
+        "서술"
+      ],
+      "koreanDefinitions": [
+        "사건이나 경험을 이어서 설명하는 이야기"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "tourism": {
+      "word": "tourism",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "관광객을 상대로 하는 사업."
+      ],
+      "koreanDefinitions": [
+        "관광객을 상대로 하는 사업."
+      ],
+      "source": "krdict-reader"
+    },
+    "pro": {
+      "word": "pro",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "전문가",
+        "찬성론자"
+      ],
+      "koreanDefinitions": [
+        "어떤 분야의 전문가 또는 찬성하는 사람"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "stair": {
+      "word": "stair",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "사다리나 계단 등의 하나하나의 층."
+      ],
+      "koreanDefinitions": [
+        "사다리나 계단 등의 하나하나의 층."
+      ],
+      "source": "krdict-reader"
+    },
+    "motivation": {
+      "word": "motivation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "동기",
+        "동기 부여"
+      ],
+      "koreanDefinitions": [
+        "어떤 행동을 하게 만드는 이유나 힘"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "championship": {
+      "word": "championship",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "경기에서 우승한 선수나 단체에 주는 지위나 자격."
+      ],
+      "koreanDefinitions": [
+        "경기에서 우승한 선수나 단체에 주는 지위나 자격."
+      ],
+      "source": "krdict-reader"
+    },
+    "servant": {
+      "word": "servant",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "남의 집에 매여 살며 일을 하는 사람."
+      ],
+      "koreanDefinitions": [
+        "남의 집에 매여 살며 일을 하는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "liability": {
+      "word": "liability",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "책임",
+        "부채"
+      ],
+      "koreanDefinitions": [
+        "법적으로 져야 하는 책임이나 갚아야 할 돈"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "surprisingly": {
+      "word": "surprisingly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "가벼운 놀람, 감탄, 비꼼 등을 나타내어 ‘의외로’."
+      ],
+      "koreanDefinitions": [
+        "가벼운 놀람, 감탄, 비꼼 등을 나타내어 ‘의외로’."
+      ],
+      "source": "krdict-reader"
+    },
+    "implementation": {
+      "word": "implementation",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "실행",
+        "시행"
+      ],
+      "koreanDefinitions": [
+        "계획이나 방법을 실제로 실시하는 일"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "differently": {
+      "word": "differently",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "다르게"
+      ],
+      "koreanDefinitions": [
+        "같지 않은 방식으로"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "continuous": {
+      "word": "continuous",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "끊어지지 않고 죽 이어져 있다."
+      ],
+      "koreanDefinitions": [
+        "끊어지지 않고 죽 이어져 있다."
+      ],
+      "source": "krdict-reader"
+    },
+    "golden": {
+      "word": "golden",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "빛깔이 매우 노랗다."
+      ],
+      "koreanDefinitions": [
+        "빛깔이 매우 노랗다."
+      ],
+      "source": "krdict-reader"
+    },
+    "biological": {
+      "word": "biological",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "생물학의",
+        "생물학적인"
+      ],
+      "koreanDefinitions": [
+        "생물의 구조나 생명 현상과 관련된"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "weekly": {
+      "word": "weekly",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일주일에 한 번씩 정해 놓고 책 등을 펴내거나 방송을 내보내는 일."
+      ],
+      "koreanDefinitions": [
+        "일주일에 한 번씩 정해 놓고 책 등을 펴내거나 방송을 내보내는 일."
+      ],
+      "source": "krdict-reader"
+    },
+    "wherever": {
+      "word": "wherever",
+      "partOfSpeech": "conj",
+      "koreanGlosses": [
+        "어디든지"
+      ],
+      "koreanDefinitions": [
+        "어느 곳이라도 상관없음을 나타내는 말"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "printer": {
+      "word": "printer",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "인쇄하는 데 쓰는 기계."
+      ],
+      "koreanDefinitions": [
+        "인쇄하는 데 쓰는 기계."
+      ],
+      "source": "krdict-reader"
+    },
+    "firstly": {
+      "word": "firstly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "첫째로",
+        "우선"
+      ],
+      "koreanDefinitions": [
+        "순서상 첫 번째로"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "attraction": {
+      "word": "attraction",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "빨아들이거나 끌어당김."
+      ],
+      "koreanDefinitions": [
+        "빨아들이거나 끌어당김."
+      ],
+      "source": "krdict-reader"
+    },
+    "quietly": {
+      "word": "quietly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "외딴 곳에 있어 고요하게."
+      ],
+      "koreanDefinitions": [
+        "외딴 곳에 있어 고요하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "veteran": {
+      "word": "veteran",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 조직이나 사회에서 중심이 되거나 영향력이 큰일을 맡아 하는 사람이나 조직."
+      ],
+      "koreanDefinitions": [
+        "어떤 조직이나 사회에서 중심이 되거나 영향력이 큰일을 맡아 하는 사람이나 조직."
+      ],
+      "source": "krdict-reader"
+    },
+    "reflection": {
+      "word": "reflection",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "지난 일을 다시 생각함. 또는 그런 생각."
+      ],
+      "koreanDefinitions": [
+        "지난 일을 다시 생각함. 또는 그런 생각."
+      ],
+      "source": "krdict-reader"
+    },
+    "determination": {
+      "word": "determination",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "확실하게 정함."
+      ],
+      "koreanDefinitions": [
+        "확실하게 정함."
+      ],
+      "source": "krdict-reader"
+    },
+    "controversial": {
+      "word": "controversial",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "논란이 많은"
+      ],
+      "koreanDefinitions": [
+        "사람들의 의견이 크게 갈리는"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "grammar": {
+      "word": "grammar",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "말의 일정한 법칙."
+      ],
+      "koreanDefinitions": [
+        "말의 일정한 법칙."
+      ],
+      "source": "krdict-reader"
+    },
+    "happiness": {
+      "word": "happiness",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "기쁨과 즐거움. 또는 기뻐하고 즐거워함."
+      ],
+      "koreanDefinitions": [
+        "기쁨과 즐거움. 또는 기뻐하고 즐거워함."
+      ],
+      "source": "krdict-reader"
+    },
+    "reckon": {
+      "word": "reckon",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "수판이나 막대기 등을 이용하여 수를 세다."
+      ],
+      "koreanDefinitions": [
+        "수판이나 막대기 등을 이용하여 수를 세다."
+      ],
+      "source": "krdict-reader"
+    },
+    "storage": {
+      "word": "storage",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "막 쓰는 물건을 쌓아 두는 창고."
+      ],
+      "koreanDefinitions": [
+        "막 쓰는 물건을 쌓아 두는 창고."
+      ],
+      "source": "krdict-reader"
+    },
+    "lover": {
+      "word": "lover",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "남편이 아니면서 성관계를 하고 깊이 사귀는 남자."
+      ],
+      "koreanDefinitions": [
+        "남편이 아니면서 성관계를 하고 깊이 사귀는 남자."
+      ],
+      "source": "krdict-reader"
+    },
+    "adjustment": {
+      "word": "adjustment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 기준이나 상황에 맞게 바로잡아 정리함."
+      ],
+      "koreanDefinitions": [
+        "어떤 기준이나 상황에 맞게 바로잡아 정리함."
+      ],
+      "source": "krdict-reader"
+    },
+    "reasonably": {
+      "word": "reasonably",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "허락되거나 받아들여지는 범위를 크게 넘지 않는 만큼."
+      ],
+      "koreanDefinitions": [
+        "허락되거나 받아들여지는 범위를 크게 넘지 않는 만큼."
+      ],
+      "source": "krdict-reader"
+    },
+    "distant": {
+      "word": "distant",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "소리가 들릴 듯 말 듯 약하다."
+      ],
+      "koreanDefinitions": [
+        "소리가 들릴 듯 말 듯 약하다."
+      ],
+      "source": "krdict-reader"
+    },
+    "stranger": {
+      "word": "stranger",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "다른 사람."
+      ],
+      "koreanDefinitions": [
+        "다른 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "summarize": {
+      "word": "summarize",
+      "partOfSpeech": "v",
+      "koreanGlosses": [
+        "각각 떨어져 있는 것들을 한데 모아서 묶다."
+      ],
+      "koreanDefinitions": [
+        "각각 떨어져 있는 것들을 한데 모아서 묶다."
+      ],
+      "source": "krdict-reader"
+    },
+    "probability": {
+      "word": "probability",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 조건 아래에서 어떤 일이 일어날 수 있는 가능성의 정도. 또는 그 정도를 계산한 수치."
+      ],
+      "koreanDefinitions": [
+        "일정한 조건 아래에서 어떤 일이 일어날 수 있는 가능성의 정도. 또는 그 정도를 계산한 수치."
+      ],
+      "source": "krdict-reader"
+    },
+    "uncertainty": {
+      "word": "uncertainty",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "확실하지 않은 성질. 또는 그런 상태."
+      ],
+      "koreanDefinitions": [
+        "확실하지 않은 성질. 또는 그런 상태."
+      ],
+      "source": "krdict-reader"
+    },
+    "refugee": {
+      "word": "refugee",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "위험을 피해 몸을 숨기는 장소."
+      ],
+      "koreanDefinitions": [
+        "위험을 피해 몸을 숨기는 장소."
+      ],
+      "source": "krdict-reader"
+    },
+    "monthly": {
+      "word": "monthly",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "각각의 달마다."
+      ],
+      "koreanDefinitions": [
+        "각각의 달마다."
+      ],
+      "source": "krdict-reader"
+    },
+    "excitement": {
+      "word": "excitement",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어떤 자극을 받아 감정이 세차게 치밀어 오름. 또는 그 감정."
+      ],
+      "koreanDefinitions": [
+        "어떤 자극을 받아 감정이 세차게 치밀어 오름. 또는 그 감정."
+      ],
+      "source": "krdict-reader"
+    },
+    "pregnancy": {
+      "word": "pregnancy",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "배 속에 아이나 새끼가 생김."
+      ],
+      "koreanDefinitions": [
+        "배 속에 아이나 새끼가 생김."
+      ],
+      "source": "krdict-reader"
+    },
+    "experimental": {
+      "word": "experimental",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "과학에서 어떤 이론이 옳은지 알아보기 위해 일정한 조건이나 상황을 만들어서 그 현상을 관찰하고 측정하는."
+      ],
+      "koreanDefinitions": [
+        "과학에서 어떤 이론이 옳은지 알아보기 위해 일정한 조건이나 상황을 만들어서 그 현상을 관찰하고 측정하는."
+      ],
+      "source": "krdict-reader"
+    },
+    "institutional": {
+      "word": "institutional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "사회생활에 필요한 일정한 방식이나 기준을 법이나 제도로 정하는."
+      ],
+      "koreanDefinitions": [
+        "사회생활에 필요한 일정한 방식이나 기준을 법이나 제도로 정하는."
+      ],
+      "source": "krdict-reader"
+    },
+    "subsequently": {
+      "word": "subsequently",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "그 후에",
+        "나중에"
+      ],
+      "koreanDefinitions": [
+        "어떤 일이 일어난 뒤에"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "attendance": {
+      "word": "attendance",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "수업이나 모임 등에 나아가 참석함."
+      ],
+      "koreanDefinitions": [
+        "수업이나 모임 등에 나아가 참석함."
+      ],
+      "source": "krdict-reader"
+    },
+    "ownership": {
+      "word": "ownership",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물건을 완전히 자기의 것으로 가지고 사용하는 권리."
+      ],
+      "koreanDefinitions": [
+        "물건을 완전히 자기의 것으로 가지고 사용하는 권리."
+      ],
+      "source": "krdict-reader"
+    },
+    "qualification": {
+      "word": "qualification",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "일정한 조건을 갖춤."
+      ],
+      "koreanDefinitions": [
+        "일정한 조건을 갖춤."
+      ],
+      "source": "krdict-reader"
+    },
+    "functional": {
+      "word": "functional",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "일정한 역할이나 작용과 관련된."
+      ],
+      "koreanDefinitions": [
+        "일정한 역할이나 작용과 관련된."
+      ],
+      "source": "krdict-reader"
+    },
+    "voluntary": {
+      "word": "voluntary",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "남이 시키거나 부탁하지 않았는데도 자기 스스로 하는."
+      ],
+      "koreanDefinitions": [
+        "남이 시키거나 부탁하지 않았는데도 자기 스스로 하는."
+      ],
+      "source": "krdict-reader"
+    },
+    "server": {
+      "word": "server",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "서버"
+      ],
+      "koreanDefinitions": [
+        "다른 컴퓨터에 자료나 서비스를 제공하는 컴퓨터"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "structural": {
+      "word": "structural",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "짜서 이루거나 얽어서 만든."
+      ],
+      "koreanDefinitions": [
+        "짜서 이루거나 얽어서 만든."
+      ],
+      "source": "krdict-reader"
+    },
+    "gently": {
+      "word": "gently",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "자꾸 가볍게 털거나 튀기는 소리. 또는 그 모양."
+      ],
+      "koreanDefinitions": [
+        "자꾸 가볍게 털거나 튀기는 소리. 또는 그 모양."
+      ],
+      "source": "krdict-reader"
+    },
+    "theoretical": {
+      "word": "theoretical",
+      "partOfSpeech": "adj",
+      "koreanGlosses": [
+        "이론에 바탕을 둔."
+      ],
+      "koreanDefinitions": [
+        "이론에 바탕을 둔."
+      ],
+      "source": "krdict-reader"
+    },
+    "darkness": {
+      "word": "darkness",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "어두운 상태나 어두운 때."
+      ],
+      "koreanDefinitions": [
+        "어두운 상태나 어두운 때."
+      ],
+      "source": "krdict-reader"
+    },
+    "tournament": {
+      "word": "tournament",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "토너먼트",
+        "경기 대회"
+      ],
+      "koreanDefinitions": [
+        "여러 선수가 겨루어 우승자를 정하는 경기"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "registration": {
+      "word": "registration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "학교나 학원 등에서 어떤 과목을 등록함."
+      ],
+      "koreanDefinitions": [
+        "학교나 학원 등에서 어떤 과목을 등록함."
+      ],
+      "source": "krdict-reader"
+    },
+    "fragment": {
+      "word": "fragment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "깨지거나 부서진 조각."
+      ],
+      "koreanDefinitions": [
+        "깨지거나 부서진 조각."
+      ],
+      "source": "krdict-reader"
+    },
+    "listener": {
+      "word": "listener",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이야기를 듣는 사람."
+      ],
+      "koreanDefinitions": [
+        "이야기를 듣는 사람."
+      ],
+      "source": "krdict-reader"
+    },
+    "immigration": {
+      "word": "immigration",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "이민",
+        "이주"
+      ],
+      "koreanDefinitions": [
+        "다른 나라나 지역으로 옮겨 가서 사는 일"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "density": {
+      "word": "density",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "물질의 부피당 질량."
+      ],
+      "koreanDefinitions": [
+        "물질의 부피당 질량."
+      ],
+      "source": "krdict-reader"
+    },
+    "module": {
+      "word": "module",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "모듈",
+        "단위"
+      ],
+      "koreanDefinitions": [
+        "큰 시스템을 이루는 독립적인 부분"
+      ],
+      "source": "learning-extension-authored-content-v1"
+    },
+    "faithfully": {
+      "word": "faithfully",
+      "partOfSpeech": "adv",
+      "koreanGlosses": [
+        "충성스럽고 정직하며 성실하게."
+      ],
+      "koreanDefinitions": [
+        "충성스럽고 정직하며 성실하게."
+      ],
+      "source": "krdict-reader"
+    },
+    "attachment": {
+      "word": "attachment",
+      "partOfSpeech": "n",
+      "koreanGlosses": [
+        "서류나 편지 등에 그와 관련된 문서를 덧붙임."
+      ],
+      "koreanDefinitions": [
+        "서류나 편지 등에 그와 관련된 문서를 덧붙임."
+      ],
+      "source": "krdict-reader"
+    }
+  }
+}

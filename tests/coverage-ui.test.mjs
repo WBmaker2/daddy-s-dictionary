@@ -16,6 +16,23 @@ test("search UI exposes one textbook category and textbook coverage stat", () =>
   assert.match(source, /id="coverage-textbook"/);
 });
 
+test("search UI exposes the separate learning-extension category and stat", () => {
+  const source = indexHtml();
+  assert.match(source, /<option value="learning-extension">학습 확장 어휘<\/option>/);
+  assert.match(source, /id="stat-learning-extension"/);
+});
+
+test("search UI exposes subject-reading coverage and relation-group stats", () => {
+  const source = indexHtml();
+  const appSource = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
+  assert.match(source, /<option value="subject-reading">주제 독해 어휘<\/option>/);
+  assert.match(source, /id="stat-subject-reading"/);
+  assert.match(source, /id="stat-word-relations"/);
+  assert.match(source, /class="relation-details"[^>]*hidden/);
+  assert.match(appSource, /주제 독해/);
+  assert.match(appSource, /학습 묶음/);
+});
+
 test("search UI keeps the speech actions discoverable", () => {
   const source = indexHtml();
   assert.match(source, /class="speak-button"[^>]*>발음 듣기</);
@@ -31,6 +48,7 @@ test("search UI exposes separate school-core and verified textbook provenance ho
   assert.match(appSource, /초등 기초 보강/);
   assert.match(appSource, /중등 기초 보강/);
   assert.match(appSource, /교과서 확인/);
+  assert.match(appSource, /학습 확장/);
 });
 
 test("coverage summary uses stable Korean labels and honest unavailable values", () => {

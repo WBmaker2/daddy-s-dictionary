@@ -31,6 +31,8 @@ const CATEGORY_ORDER = [
   "elementary-expressions",
   "middle-expressions",
   "supplemental",
+  "learning-extension",
+  "subject-reading",
   "textbook"
 ];
 const CATEGORY_LABELS = {
@@ -41,6 +43,8 @@ const CATEGORY_LABELS = {
   "elementary-expressions": "초등 표현·숙어",
   "middle-expressions": "중학 표현·숙어",
   supplemental: "확장 어휘·표현",
+  "learning-extension": "학습 확장 어휘",
+  "subject-reading": "주제 독해 어휘",
   textbook: "교과서 확인 어휘"
 };
 const DICTIONARY_FILES = {
@@ -49,6 +53,9 @@ const DICTIONARY_FILES = {
   supplemental: { path: "./data/supplemental-words.json", optional: true },
   textbookExpressions: { path: "./data/textbook-expressions.json", optional: true },
   textbookWords: { path: "./data/textbook-words.json", optional: true },
+  learningExtensionWords: { path: "./data/learning-extension-words.json", optional: true },
+  subjectReadingWords: { path: "./data/subject-reading-words.json", optional: true },
+  wordRelations: { path: "./data/word-relations.json", optional: true },
   coverageManifest: { path: "./data/coverage-manifest.json", optional: true },
   schoolCoreWords: { path: "./data/school-core-words.json", optional: true },
   sourceRegistry: { path: "./data/source-registry.json", optional: true },
@@ -56,6 +63,12 @@ const DICTIONARY_FILES = {
 };
 const MOBILE_COMPACT_MEDIA = "(max-width: 540px)";
 const OPTIONAL_DATA_WARNING = "일부 확장 자료를 불러오지 못했지만 기본 영단어 검색은 사용할 수 있습니다.";
+const RELATION_TYPE_LABELS = {
+  idiom: "숙어",
+  collocation: "연어",
+  derivative: "파생어",
+  synonym: "유의어"
+};
 const LOAD_FAILURE_MESSAGE = "사전 데이터를 불러오지 못했습니다. 연결 상태를 확인한 뒤 다시 시도해 주세요.";
 const OFFLINE_STATUS_LABELS = {
   preparing: "오프라인 준비 중",
@@ -188,6 +201,9 @@ function renderList(result, rawQuery) {
     const badge = fragment.querySelector(".category-badge");
     const provenanceBadges = fragment.querySelector(".provenance-badges");
     const coverageDetail = fragment.querySelector(".coverage-detail");
+    const relationDetails = fragment.querySelector(".relation-details");
+    const relationCount = fragment.querySelector(".relation-count");
+    const relationList = fragment.querySelector(".relation-list");
     const glossList = fragment.querySelector(".gloss-list");
     const detailHeading = fragment.querySelector(".detail-heading");
     const definitionList = fragment.querySelector(".definition-list");
@@ -218,6 +234,24 @@ function renderList(result, rawQuery) {
         provenanceBadges.append(coreBadge);
       }
     }
+    if (word.learningExtension) {
+      const extensionBadge = document.createElement("span");
+      extensionBadge.className = "provenance-badge learning-extension-badge";
+      extensionBadge.textContent = word.learningBand ? `학습 확장 · ${word.learningBand}` : "학습 확장";
+      provenanceBadges.append(extensionBadge);
+    }
+    if (word.subjectReading) {
+      const subjectBadge = document.createElement("span");
+      subjectBadge.className = "provenance-badge subject-reading-badge";
+      subjectBadge.textContent = ["주제 독해", word.subjectDomain, word.readingBand].filter(Boolean).join(" · ");
+      provenanceBadges.append(subjectBadge);
+    }
+    if (word.relationGroups?.length) {
+      const relationBadge = document.createElement("span");
+      relationBadge.className = "provenance-badge relation-badge";
+      relationBadge.textContent = `학습 묶음 · ${word.relationGroups.length}개`;
+      provenanceBadges.append(relationBadge);
+    }
     const coverage = findCoverageForWord(state.metadata?.coverageIndex, word);
     if (coverage) {
       const textbookBadge = document.createElement("span");
@@ -237,6 +271,12 @@ function renderList(result, rawQuery) {
       matchNote.textContent = `검색한 형태: ${match.matchedTerm} · 대표형: ${word.word}`;
       card.querySelector(".card-head").after(matchNote);
     }
+    if (match?.source === "relation" && match.matchedTerm) {
+      const matchNote = document.createElement("p");
+      matchNote.className = "match-note";
+      matchNote.textContent = `검색한 학습 묶음: ${match.matchedTerm} · 대표형: ${word.word}`;
+      card.querySelector(".card-head").after(matchNote);
+    }
     feedback.setAttribute("role", "status");
     feedback.setAttribute("aria-live", "polite");
     feedback.setAttribute("aria-atomic", "true");
@@ -252,6 +292,25 @@ function renderList(result, rawQuery) {
       const item = document.createElement("li");
       item.textContent = definition;
       definitionList.append(item);
+    }
+
+    if (word.relationGroups?.length) {
+      relationDetails.hidden = false;
+      relationCount.textContent = `${word.relationGroups.length}개`;
+      for (const group of word.relationGroups) {
+        const item = document.createElement("li");
+        item.className = "relation-item";
+        const heading = document.createElement("strong");
+        heading.textContent = `${RELATION_TYPE_LABELS[group.relationType] ?? "관계"} · ${group.terms.join(", ")}`;
+        const gloss = document.createElement("span");
+        gloss.textContent = group.koreanGloss;
+        const note = document.createElement("small");
+        note.textContent = group.learningNote;
+        const example = document.createElement("q");
+        example.textContent = group.exampleSentence;
+        item.append(heading, gloss, note, example);
+        relationList.append(item);
+      }
     }
 
     if (detailItems.length === 0) {
@@ -312,14 +371,7 @@ function updateInfoSummary() {
   }
 
   if (refs.heroTotalChip) {
-    const total =
-      (state.dictionary.stats.elementary ?? 0) +
-      (state.dictionary.stats.middle ?? 0) +
-      (state.dictionary.stats.high ?? 0) +
-      (state.dictionary.stats["elementary-expressions"] ?? 0) +
-      (state.dictionary.stats["middle-expressions"] ?? 0) +
-      (state.dictionary.stats.supplemental ?? 0) +
-      (state.dictionary.stats.textbook ?? 0);
+    const total = state.dictionary.words.length;
     refs.heroTotalChip.textContent = `${total.toLocaleString("ko-KR")} 단어·표현`;
   }
 
@@ -334,6 +386,7 @@ function updateInfoSummary() {
     ? state.metadata.coverageMetadata?.scopes?.length
     : null;
   refs.stats.manifest.textContent = Number.isFinite(scopeCount) ? `${scopeCount}개 범위` : UNAVAILABLE;
+  if (refs.stats.wordRelations) refs.stats.wordRelations.textContent = String(state.metadata?.wordRelationsCount ?? 0);
   refs.coverageTextbook.textContent = summary.textbookValue;
   refs.coverageManifest.textContent = summary.coverageValue;
   const coreLine = refs.coverageSchoolCore;
@@ -452,6 +505,7 @@ async function bootstrap() {
       }
       statNode.textContent = String(dictionary.stats[category] ?? 0);
     }
+    if (refs.stats.wordRelations) refs.stats.wordRelations.textContent = String(metadata.wordRelationsCount ?? 0);
 
     bindEvents();
     render();

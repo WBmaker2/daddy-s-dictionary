@@ -1,0 +1,2008 @@
+{
+  "schemaVersion": 1,
+  "source": "ngsl-1.2",
+  "generatedAt": "2026-08-09",
+  "total": 500,
+  "candidates": [
+    {
+      "word": "more",
+      "ngslRank": 42
+    },
+    {
+      "word": "most",
+      "ngslRank": 88
+    },
+    {
+      "word": "really",
+      "ngslRank": 104
+    },
+    {
+      "word": "something",
+      "ngslRank": 138
+    },
+    {
+      "word": "less",
+      "ngslRank": 253
+    },
+    {
+      "word": "least",
+      "ngslRank": 281
+    },
+    {
+      "word": "actually",
+      "ngslRank": 291
+    },
+    {
+      "word": "product",
+      "ngslRank": 304
+    },
+    {
+      "word": "anything",
+      "ngslRank": 318
+    },
+    {
+      "word": "political",
+      "ngslRank": 394
+    },
+    {
+      "word": "further",
+      "ngslRank": 400
+    },
+    {
+      "word": "everything",
+      "ngslRank": 422
+    },
+    {
+      "word": "activity",
+      "ngslRank": 432
+    },
+    {
+      "word": "someone",
+      "ngslRank": 439
+    },
+    {
+      "word": "himself",
+      "ngslRank": 458
+    },
+    {
+      "word": "action",
+      "ngslRank": 474
+    },
+    {
+      "word": "themselves",
+      "ngslRank": 480
+    },
+    {
+      "word": "outside",
+      "ngslRank": 491
+    },
+    {
+      "word": "finally",
+      "ngslRank": 499
+    },
+    {
+      "word": "organization",
+      "ngslRank": 512
+    },
+    {
+      "word": "education",
+      "ngslRank": 531
+    },
+    {
+      "word": "certainly",
+      "ngslRank": 536
+    },
+    {
+      "word": "itself",
+      "ngslRank": 538
+    },
+    {
+      "word": "security",
+      "ngslRank": 541
+    },
+    {
+      "word": "percent",
+      "ngslRank": 549
+    },
+    {
+      "word": "usually",
+      "ngslRank": 555
+    },
+    {
+      "word": "personal",
+      "ngslRank": 585
+    },
+    {
+      "word": "leader",
+      "ngslRank": 596
+    },
+    {
+      "word": "simply",
+      "ngslRank": 626
+    },
+    {
+      "word": "recently",
+      "ngslRank": 638
+    },
+    {
+      "word": "everyone",
+      "ngslRank": 650
+    },
+    {
+      "word": "manager",
+      "ngslRank": 661
+    },
+    {
+      "word": "myself",
+      "ngslRank": 669
+    },
+    {
+      "word": "exactly",
+      "ngslRank": 670
+    },
+    {
+      "word": "worker",
+      "ngslRank": 673
+    },
+    {
+      "word": "whatever",
+      "ngslRank": 675
+    },
+    {
+      "word": "addition",
+      "ngslRank": 707
+    },
+    {
+      "word": "player",
+      "ngslRank": 715
+    },
+    {
+      "word": "director",
+      "ngslRank": 727
+    },
+    {
+      "word": "clearly",
+      "ngslRank": 728
+    },
+    {
+      "word": "cent",
+      "ngslRank": 749
+    },
+    {
+      "word": "anyone",
+      "ngslRank": 754
+    },
+    {
+      "word": "election",
+      "ngslRank": 757
+    },
+    {
+      "word": "nearly",
+      "ngslRank": 768
+    },
+    {
+      "word": "statement",
+      "ngslRank": 769
+    },
+    {
+      "word": "mile",
+      "ngslRank": 777
+    },
+    {
+      "word": "quickly",
+      "ngslRank": 783
+    },
+    {
+      "word": "agreement",
+      "ngslRank": 785
+    },
+    {
+      "word": "solution",
+      "ngslRank": 788
+    },
+    {
+      "word": "beautiful",
+      "ngslRank": 792
+    },
+    {
+      "word": "movement",
+      "ngslRank": 803
+    },
+    {
+      "word": "pressure",
+      "ngslRank": 809
+    },
+    {
+      "word": "treatment",
+      "ngslRank": 811
+    },
+    {
+      "word": "conference",
+      "ngslRank": 812
+    },
+    {
+      "word": "yourself",
+      "ngslRank": 813
+    },
+    {
+      "word": "natural",
+      "ngslRank": 817
+    },
+    {
+      "word": "investment",
+      "ngslRank": 822
+    },
+    {
+      "word": "successful",
+      "ngslRank": 872
+    },
+    {
+      "word": "competition",
+      "ngslRank": 875
+    },
+    {
+      "word": "reference",
+      "ngslRank": 878
+    },
+    {
+      "word": "application",
+      "ngslRank": 884
+    },
+    {
+      "word": "unclear",
+      "ngslRank": 887
+    },
+    {
+      "word": "central",
+      "ngslRank": 891
+    },
+    {
+      "word": "anyway",
+      "ngslRank": 893
+    },
+    {
+      "word": "throughout",
+      "ngslRank": 897
+    },
+    {
+      "word": "basic",
+      "ngslRank": 911
+    },
+    {
+      "word": "useful",
+      "ngslRank": 918
+    },
+    {
+      "word": "everybody",
+      "ngslRank": 933
+    },
+    {
+      "word": "professional",
+      "ngslRank": 936
+    },
+    {
+      "word": "possibility",
+      "ngslRank": 951
+    },
+    {
+      "word": "direction",
+      "ngslRank": 952
+    },
+    {
+      "word": "variety",
+      "ngslRank": 954
+    },
+    {
+      "word": "daily",
+      "ngslRank": 955
+    },
+    {
+      "word": "completely",
+      "ngslRank": 960
+    },
+    {
+      "word": "responsibility",
+      "ngslRank": 962
+    },
+    {
+      "word": "easily",
+      "ngslRank": 969
+    },
+    {
+      "word": "dollar",
+      "ngslRank": 971
+    },
+    {
+      "word": "proposal",
+      "ngslRank": 980
+    },
+    {
+      "word": "somebody",
+      "ngslRank": 983
+    },
+    {
+      "word": "pound",
+      "ngslRank": 984
+    },
+    {
+      "word": "traditional",
+      "ngslRank": 993
+    },
+    {
+      "word": "herself",
+      "ngslRank": 996
+    },
+    {
+      "word": "suddenly",
+      "ngslRank": 997
+    },
+    {
+      "word": "writer",
+      "ngslRank": 1024
+    },
+    {
+      "word": "directly",
+      "ngslRank": 1051
+    },
+    {
+      "word": "highly",
+      "ngslRank": 1074
+    },
+    {
+      "word": "wonderful",
+      "ngslRank": 1076
+    },
+    {
+      "word": "absolutely",
+      "ngslRank": 1078
+    },
+    {
+      "word": "additional",
+      "ngslRank": 1081
+    },
+    {
+      "word": "collection",
+      "ngslRank": 1084
+    },
+    {
+      "word": "nobody",
+      "ngslRank": 1103
+    },
+    {
+      "word": "slightly",
+      "ngslRank": 1112
+    },
+    {
+      "word": "user",
+      "ngslRank": 1115
+    },
+    {
+      "word": "percentage",
+      "ngslRank": 1125
+    },
+    {
+      "word": "reader",
+      "ngslRank": 1143
+    },
+    {
+      "word": "email",
+      "ngslRank": 1169
+    },
+    {
+      "word": "fully",
+      "ngslRank": 1178
+    },
+    {
+      "word": "reality",
+      "ngslRank": 1181
+    },
+    {
+      "word": "artist",
+      "ngslRank": 1183
+    },
+    {
+      "word": "driver",
+      "ngslRank": 1200
+    },
+    {
+      "word": "introduction",
+      "ngslRank": 1203
+    },
+    {
+      "word": "consequence",
+      "ngslRank": 1228
+    },
+    {
+      "word": "funny",
+      "ngslRank": 1237
+    },
+    {
+      "word": "speaker",
+      "ngslRank": 1241
+    },
+    {
+      "word": "expression",
+      "ngslRank": 1255
+    },
+    {
+      "word": "extremely",
+      "ngslRank": 1257
+    },
+    {
+      "word": "owner",
+      "ngslRank": 1258
+    },
+    {
+      "word": "commercial",
+      "ngslRank": 1260
+    },
+    {
+      "word": "cultural",
+      "ngslRank": 1265
+    },
+    {
+      "word": "unfortunately",
+      "ngslRank": 1269
+    },
+    {
+      "word": "chapter",
+      "ngslRank": 1275
+    },
+    {
+      "word": "apparently",
+      "ngslRank": 1277
+    },
+    {
+      "word": "suggestion",
+      "ngslRank": 1284
+    },
+    {
+      "word": "mostly",
+      "ngslRank": 1287
+    },
+    {
+      "word": "currently",
+      "ngslRank": 1293
+    },
+    {
+      "word": "powerful",
+      "ngslRank": 1300
+    },
+    {
+      "word": "safety",
+      "ngslRank": 1311
+    },
+    {
+      "word": "investigation",
+      "ngslRank": 1318
+    },
+    {
+      "word": "package",
+      "ngslRank": 1319
+    },
+    {
+      "word": "somewhere",
+      "ngslRank": 1320
+    },
+    {
+      "word": "relatively",
+      "ngslRank": 1326
+    },
+    {
+      "word": "possibly",
+      "ngslRank": 1347
+    },
+    {
+      "word": "impossible",
+      "ngslRank": 1350
+    },
+    {
+      "word": "revenue",
+      "ngslRank": 1351
+    },
+    {
+      "word": "enable",
+      "ngslRank": 1352
+    },
+    {
+      "word": "active",
+      "ngslRank": 1354
+    },
+    {
+      "word": "religious",
+      "ngslRank": 1356
+    },
+    {
+      "word": "location",
+      "ngslRank": 1365
+    },
+    {
+      "word": "actor",
+      "ngslRank": 1369
+    },
+    {
+      "word": "carefully",
+      "ngslRank": 1386
+    },
+    {
+      "word": "recall",
+      "ngslRank": 1388
+    },
+    {
+      "word": "totally",
+      "ngslRank": 1396
+    },
+    {
+      "word": "visitor",
+      "ngslRank": 1398
+    },
+    {
+      "word": "freedom",
+      "ngslRank": 1399
+    },
+    {
+      "word": "dear",
+      "ngslRank": 1401
+    },
+    {
+      "word": "onto",
+      "ngslRank": 1404
+    },
+    {
+      "word": "scientist",
+      "ngslRank": 1409
+    },
+    {
+      "word": "dangerous",
+      "ngslRank": 1419
+    },
+    {
+      "word": "editor",
+      "ngslRank": 1423
+    },
+    {
+      "word": "delivery",
+      "ngslRank": 1428
+    },
+    {
+      "word": "anybody",
+      "ngslRank": 1431
+    },
+    {
+      "word": "bedroom",
+      "ngslRank": 1432
+    },
+    {
+      "word": "basically",
+      "ngslRank": 1435
+    },
+    {
+      "word": "violence",
+      "ngslRank": 1436
+    },
+    {
+      "word": "minister",
+      "ngslRank": 1437
+    },
+    {
+      "word": "technical",
+      "ngslRank": 1458
+    },
+    {
+      "word": "arrangement",
+      "ngslRank": 1460
+    },
+    {
+      "word": "fairly",
+      "ngslRank": 1466
+    },
+    {
+      "word": "representative",
+      "ngslRank": 1471
+    },
+    {
+      "word": "capacity",
+      "ngslRank": 1472
+    },
+    {
+      "word": "assessment",
+      "ngslRank": 1475
+    },
+    {
+      "word": "ad",
+      "ngslRank": 1478
+    },
+    {
+      "word": "regulation",
+      "ngslRank": 1481
+    },
+    {
+      "word": "tourist",
+      "ngslRank": 1486
+    },
+    {
+      "word": "confidence",
+      "ngslRank": 1493
+    },
+    {
+      "word": "signal",
+      "ngslRank": 1502
+    },
+    {
+      "word": "leadership",
+      "ngslRank": 1506
+    },
+    {
+      "word": "commitment",
+      "ngslRank": 1507
+    },
+    {
+      "word": "necessarily",
+      "ngslRank": 1509
+    },
+    {
+      "word": "slowly",
+      "ngslRank": 1512
+    },
+    {
+      "word": "threaten",
+      "ngslRank": 1521
+    },
+    {
+      "word": "division",
+      "ngslRank": 1522
+    },
+    {
+      "word": "recommendation",
+      "ngslRank": 1534
+    },
+    {
+      "word": "typical",
+      "ngslRank": 1536
+    },
+    {
+      "word": "friendly",
+      "ngslRank": 1538
+    },
+    {
+      "word": "provision",
+      "ngslRank": 1540
+    },
+    {
+      "word": "entirely",
+      "ngslRank": 1544
+    },
+    {
+      "word": "strongly",
+      "ngslRank": 1545
+    },
+    {
+      "word": "combination",
+      "ngslRank": 1552
+    },
+    {
+      "word": "definitely",
+      "ngslRank": 1557
+    },
+    {
+      "word": "previously",
+      "ngslRank": 1562
+    },
+    {
+      "word": "largely",
+      "ngslRank": 1564
+    },
+    {
+      "word": "wed",
+      "ngslRank": 1565
+    },
+    {
+      "word": "shot",
+      "ngslRank": 1567
+    },
+    {
+      "word": "appearance",
+      "ngslRank": 1568
+    },
+    {
+      "word": "definition",
+      "ngslRank": 1577
+    },
+    {
+      "word": "farmer",
+      "ngslRank": 1580
+    },
+    {
+      "word": "comparison",
+      "ngslRank": 1581
+    },
+    {
+      "word": "seriously",
+      "ngslRank": 1590
+    },
+    {
+      "word": "association",
+      "ngslRank": 1595
+    },
+    {
+      "word": "investor",
+      "ngslRank": 1597
+    },
+    {
+      "word": "lovely",
+      "ngslRank": 1600
+    },
+    {
+      "word": "youth",
+      "ngslRank": 1603
+    },
+    {
+      "word": "expectation",
+      "ngslRank": 1606
+    },
+    {
+      "word": "sexual",
+      "ngslRank": 1609
+    },
+    {
+      "word": "increasingly",
+      "ngslRank": 1612
+    },
+    {
+      "word": "ourselves",
+      "ngslRank": 1615
+    },
+    {
+      "word": "conservative",
+      "ngslRank": 1620
+    },
+    {
+      "word": "opposition",
+      "ngslRank": 1622
+    },
+    {
+      "word": "explanation",
+      "ngslRank": 1628
+    },
+    {
+      "word": "musical",
+      "ngslRank": 1630
+    },
+    {
+      "word": "careful",
+      "ngslRank": 1637
+    },
+    {
+      "word": "suitable",
+      "ngslRank": 1638
+    },
+    {
+      "word": "researcher",
+      "ngslRank": 1645
+    },
+    {
+      "word": "selection",
+      "ngslRank": 1647
+    },
+    {
+      "word": "anywhere",
+      "ngslRank": 1648
+    },
+    {
+      "word": "specifically",
+      "ngslRank": 1653
+    },
+    {
+      "word": "yard",
+      "ngslRank": 1667
+    },
+    {
+      "word": "significantly",
+      "ngslRank": 1669
+    },
+    {
+      "word": "instruction",
+      "ngslRank": 1672
+    },
+    {
+      "word": "surely",
+      "ngslRank": 1676
+    },
+    {
+      "word": "presentation",
+      "ngslRank": 1681
+    },
+    {
+      "word": "reduction",
+      "ngslRank": 1687
+    },
+    {
+      "word": "complaint",
+      "ngslRank": 1689
+    },
+    {
+      "word": "somehow",
+      "ngslRank": 1692
+    },
+    {
+      "word": "neighborhood",
+      "ngslRank": 1694
+    },
+    {
+      "word": "helpful",
+      "ngslRank": 1713
+    },
+    {
+      "word": "attractive",
+      "ngslRank": 1715
+    },
+    {
+      "word": "unable",
+      "ngslRank": 1718
+    },
+    {
+      "word": "properly",
+      "ngslRank": 1726
+    },
+    {
+      "word": "closely",
+      "ngslRank": 1731
+    },
+    {
+      "word": "legislation",
+      "ngslRank": 1735
+    },
+    {
+      "word": "unlike",
+      "ngslRank": 1737
+    },
+    {
+      "word": "everywhere",
+      "ngslRank": 1744
+    },
+    {
+      "word": "academic",
+      "ngslRank": 1751
+    },
+    {
+      "word": "voter",
+      "ngslRank": 1752
+    },
+    {
+      "word": "scientific",
+      "ngslRank": 1756
+    },
+    {
+      "word": "absence",
+      "ngslRank": 1758
+    },
+    {
+      "word": "settlement",
+      "ngslRank": 1766
+    },
+    {
+      "word": "widely",
+      "ngslRank": 1768
+    },
+    {
+      "word": "northern",
+      "ngslRank": 1770
+    },
+    {
+      "word": "equally",
+      "ngslRank": 1772
+    },
+    {
+      "word": "variable",
+      "ngslRank": 1779
+    },
+    {
+      "word": "priority",
+      "ngslRank": 1793
+    },
+    {
+      "word": "online",
+      "ngslRank": 1794
+    },
+    {
+      "word": "merely",
+      "ngslRank": 1798
+    },
+    {
+      "word": "resolution",
+      "ngslRank": 1799
+    },
+    {
+      "word": "injury",
+      "ngslRank": 1801
+    },
+    {
+      "word": "exhibition",
+      "ngslRank": 1803
+    },
+    {
+      "word": "regional",
+      "ngslRank": 1805
+    },
+    {
+      "word": "childhood",
+      "ngslRank": 1808
+    },
+    {
+      "word": "politician",
+      "ngslRank": 1812
+    },
+    {
+      "word": "angry",
+      "ngslRank": 1813
+    },
+    {
+      "word": "competitive",
+      "ngslRank": 1824
+    },
+    {
+      "word": "truly",
+      "ngslRank": 1825
+    },
+    {
+      "word": "aircraft",
+      "ngslRank": 1832
+    },
+    {
+      "word": "existence",
+      "ngslRank": 1835
+    },
+    {
+      "word": "appointment",
+      "ngslRank": 1839
+    },
+    {
+      "word": "effectively",
+      "ngslRank": 1842
+    },
+    {
+      "word": "elsewhere",
+      "ngslRank": 1843
+    },
+    {
+      "word": "initiative",
+      "ngslRank": 1845
+    },
+    {
+      "word": "assumption",
+      "ngslRank": 1855
+    },
+    {
+      "word": "negotiation",
+      "ngslRank": 1861
+    },
+    {
+      "word": "lucky",
+      "ngslRank": 1866
+    },
+    {
+      "word": "concentration",
+      "ngslRank": 1870
+    },
+    {
+      "word": "interaction",
+      "ngslRank": 1877
+    },
+    {
+      "word": "presidential",
+      "ngslRank": 1887
+    },
+    {
+      "word": "educational",
+      "ngslRank": 1892
+    },
+    {
+      "word": "nearby",
+      "ngslRank": 1895
+    },
+    {
+      "word": "manufacturer",
+      "ngslRank": 1896
+    },
+    {
+      "word": "valuable",
+      "ngslRank": 1898
+    },
+    {
+      "word": "personally",
+      "ngslRank": 1899
+    },
+    {
+      "word": "approximately",
+      "ngslRank": 1902
+    },
+    {
+      "word": "accommodation",
+      "ngslRank": 1903
+    },
+    {
+      "word": "reporter",
+      "ngslRank": 1905
+    },
+    {
+      "word": "exception",
+      "ngslRank": 1908
+    },
+    {
+      "word": "winner",
+      "ngslRank": 1911
+    },
+    {
+      "word": "partly",
+      "ngslRank": 1916
+    },
+    {
+      "word": "southern",
+      "ngslRank": 1920
+    },
+    {
+      "word": "massive",
+      "ngslRank": 1923
+    },
+    {
+      "word": "illness",
+      "ngslRank": 1938
+    },
+    {
+      "word": "originally",
+      "ngslRank": 1943
+    },
+    {
+      "word": "secondly",
+      "ngslRank": 1946
+    },
+    {
+      "word": "criteria",
+      "ngslRank": 1953
+    },
+    {
+      "word": "primarily",
+      "ngslRank": 1954
+    },
+    {
+      "word": "silence",
+      "ngslRank": 1967
+    },
+    {
+      "word": "rapidly",
+      "ngslRank": 1968
+    },
+    {
+      "word": "premise",
+      "ngslRank": 1973
+    },
+    {
+      "word": "dramatic",
+      "ngslRank": 1975
+    },
+    {
+      "word": "unemployment",
+      "ngslRank": 1984
+    },
+    {
+      "word": "minority",
+      "ngslRank": 1987
+    },
+    {
+      "word": "interpretation",
+      "ngslRank": 1989
+    },
+    {
+      "word": "supplier",
+      "ngslRank": 2004
+    },
+    {
+      "word": "typically",
+      "ngslRank": 2006
+    },
+    {
+      "word": "pension",
+      "ngslRank": 2008
+    },
+    {
+      "word": "laughter",
+      "ngslRank": 2011
+    },
+    {
+      "word": "deeply",
+      "ngslRank": 2012
+    },
+    {
+      "word": "recognition",
+      "ngslRank": 2013
+    },
+    {
+      "word": "electricity",
+      "ngslRank": 2014
+    },
+    {
+      "word": "assistance",
+      "ngslRank": 2015
+    },
+    {
+      "word": "retirement",
+      "ngslRank": 2017
+    },
+    {
+      "word": "respectively",
+      "ngslRank": 2018
+    },
+    {
+      "word": "variation",
+      "ngslRank": 2019
+    },
+    {
+      "word": "ultimately",
+      "ngslRank": 2020
+    },
+    {
+      "word": "representation",
+      "ngslRank": 2027
+    },
+    {
+      "word": "preparation",
+      "ngslRank": 2028
+    },
+    {
+      "word": "edition",
+      "ngslRank": 2032
+    },
+    {
+      "word": "entertainment",
+      "ngslRank": 2034
+    },
+    {
+      "word": "unlikely",
+      "ngslRank": 2039
+    },
+    {
+      "word": "gay",
+      "ngslRank": 2040
+    },
+    {
+      "word": "publication",
+      "ngslRank": 2041
+    },
+    {
+      "word": "unknown",
+      "ngslRank": 2043
+    },
+    {
+      "word": "inch",
+      "ngslRank": 2048
+    },
+    {
+      "word": "equivalent",
+      "ngslRank": 2049
+    },
+    {
+      "word": "elderly",
+      "ngslRank": 2052
+    },
+    {
+      "word": "governor",
+      "ngslRank": 2054
+    },
+    {
+      "word": "arrival",
+      "ngslRank": 2058
+    },
+    {
+      "word": "specialist",
+      "ngslRank": 2063
+    },
+    {
+      "word": "episode",
+      "ngslRank": 2067
+    },
+    {
+      "word": "virtually",
+      "ngslRank": 2072
+    },
+    {
+      "word": "coverage",
+      "ngslRank": 2074
+    },
+    {
+      "word": "tension",
+      "ngslRank": 2075
+    },
+    {
+      "word": "sensitive",
+      "ngslRank": 2077
+    },
+    {
+      "word": "anymore",
+      "ngslRank": 2107
+    },
+    {
+      "word": "supporter",
+      "ngslRank": 2109
+    },
+    {
+      "word": "meter",
+      "ngslRank": 2112
+    },
+    {
+      "word": "heavily",
+      "ngslRank": 2119
+    },
+    {
+      "word": "whenever",
+      "ngslRank": 2127
+    },
+    {
+      "word": "depression",
+      "ngslRank": 2128
+    },
+    {
+      "word": "distinction",
+      "ngslRank": 2132
+    },
+    {
+      "word": "satisfaction",
+      "ngslRank": 2133
+    },
+    {
+      "word": "obligation",
+      "ngslRank": 2137
+    },
+    {
+      "word": "sir",
+      "ngslRank": 2138
+    },
+    {
+      "word": "initially",
+      "ngslRank": 2146
+    },
+    {
+      "word": "western",
+      "ngslRank": 2152
+    },
+    {
+      "word": "expansion",
+      "ngslRank": 2153
+    },
+    {
+      "word": "constantly",
+      "ngslRank": 2154
+    },
+    {
+      "word": "badly",
+      "ngslRank": 2157
+    },
+    {
+      "word": "everyday",
+      "ngslRank": 2158
+    },
+    {
+      "word": "ratio",
+      "ngslRank": 2160
+    },
+    {
+      "word": "pollution",
+      "ngslRank": 2164
+    },
+    {
+      "word": "demonstration",
+      "ngslRank": 2169
+    },
+    {
+      "word": "analyst",
+      "ngslRank": 2170
+    },
+    {
+      "word": "restriction",
+      "ngslRank": 2176
+    },
+    {
+      "word": "designer",
+      "ngslRank": 2178
+    },
+    {
+      "word": "innovation",
+      "ngslRank": 2180
+    },
+    {
+      "word": "singer",
+      "ngslRank": 2182
+    },
+    {
+      "word": "remarkable",
+      "ngslRank": 2191
+    },
+    {
+      "word": "frighten",
+      "ngslRank": 2196
+    },
+    {
+      "word": "bid",
+      "ngslRank": 2197
+    },
+    {
+      "word": "adviser",
+      "ngslRank": 2201
+    },
+    {
+      "word": "agricultural",
+      "ngslRank": 2212
+    },
+    {
+      "word": "competitor",
+      "ngslRank": 2213
+    },
+    {
+      "word": "web",
+      "ngslRank": 2223
+    },
+    {
+      "word": "depth",
+      "ngslRank": 2224
+    },
+    {
+      "word": "entrance",
+      "ngslRank": 2225
+    },
+    {
+      "word": "extensive",
+      "ngslRank": 2231
+    },
+    {
+      "word": "independence",
+      "ngslRank": 2233
+    },
+    {
+      "word": "inner",
+      "ngslRank": 2235
+    },
+    {
+      "word": "intervention",
+      "ngslRank": 2242
+    },
+    {
+      "word": "radical",
+      "ngslRank": 2246
+    },
+    {
+      "word": "similarly",
+      "ngslRank": 2247
+    },
+    {
+      "word": "subsequent",
+      "ngslRank": 2251
+    },
+    {
+      "word": "infection",
+      "ngslRank": 2252
+    },
+    {
+      "word": "efficiency",
+      "ngslRank": 2254
+    },
+    {
+      "word": "regularly",
+      "ngslRank": 2257
+    },
+    {
+      "word": "bloody",
+      "ngslRank": 2265
+    },
+    {
+      "word": "poverty",
+      "ngslRank": 2275
+    },
+    {
+      "word": "newly",
+      "ngslRank": 2278
+    },
+    {
+      "word": "dealer",
+      "ngslRank": 2284
+    },
+    {
+      "word": "occasionally",
+      "ngslRank": 2289
+    },
+    {
+      "word": "shareholder",
+      "ngslRank": 2290
+    },
+    {
+      "word": "resistance",
+      "ngslRank": 2293
+    },
+    {
+      "word": "frequency",
+      "ngslRank": 2295
+    },
+    {
+      "word": "apologize",
+      "ngslRank": 2301
+    },
+    {
+      "word": "conventional",
+      "ngslRank": 2308
+    },
+    {
+      "word": "digital",
+      "ngslRank": 2309
+    },
+    {
+      "word": "establishment",
+      "ngslRank": 2317
+    },
+    {
+      "word": "recovery",
+      "ngslRank": 2321
+    },
+    {
+      "word": "characterize",
+      "ngslRank": 2325
+    },
+    {
+      "word": "specify",
+      "ngslRank": 2326
+    },
+    {
+      "word": "operator",
+      "ngslRank": 2329
+    },
+    {
+      "word": "dependent",
+      "ngslRank": 2336
+    },
+    {
+      "word": "specialize",
+      "ngslRank": 2337
+    },
+    {
+      "word": "precisely",
+      "ngslRank": 2342
+    },
+    {
+      "word": "offense",
+      "ngslRank": 2344
+    },
+    {
+      "word": "teenager",
+      "ngslRank": 2346
+    },
+    {
+      "word": "musician",
+      "ngslRank": 2350
+    },
+    {
+      "word": "significance",
+      "ngslRank": 2351
+    },
+    {
+      "word": "universal",
+      "ngslRank": 2355
+    },
+    {
+      "word": "consultant",
+      "ngslRank": 2359
+    },
+    {
+      "word": "historian",
+      "ngslRank": 2360
+    },
+    {
+      "word": "stupid",
+      "ngslRank": 2363
+    },
+    {
+      "word": "clinical",
+      "ngslRank": 2367
+    },
+    {
+      "word": "eastern",
+      "ngslRank": 2368
+    },
+    {
+      "word": "segment",
+      "ngslRank": 2370
+    },
+    {
+      "word": "opponent",
+      "ngslRank": 2395
+    },
+    {
+      "word": "capability",
+      "ngslRank": 2397
+    },
+    {
+      "word": "tendency",
+      "ngslRank": 2408
+    },
+    {
+      "word": "survival",
+      "ngslRank": 2411
+    },
+    {
+      "word": "greatly",
+      "ngslRank": 2418
+    },
+    {
+      "word": "awareness",
+      "ngslRank": 2423
+    },
+    {
+      "word": "wealthy",
+      "ngslRank": 2426
+    },
+    {
+      "word": "acceptable",
+      "ngslRank": 2428
+    },
+    {
+      "word": "measurement",
+      "ngslRank": 2431
+    },
+    {
+      "word": "successfully",
+      "ngslRank": 2433
+    },
+    {
+      "word": "illustration",
+      "ngslRank": 2435
+    },
+    {
+      "word": "buyer",
+      "ngslRank": 2438
+    },
+    {
+      "word": "motivate",
+      "ngslRank": 2441
+    },
+    {
+      "word": "mortgage",
+      "ngslRank": 2443
+    },
+    {
+      "word": "promotion",
+      "ngslRank": 2444
+    },
+    {
+      "word": "roughly",
+      "ngslRank": 2450
+    },
+    {
+      "word": "evaluation",
+      "ngslRank": 2454
+    },
+    {
+      "word": "weakness",
+      "ngslRank": 2457
+    },
+    {
+      "word": "announcement",
+      "ngslRank": 2458
+    },
+    {
+      "word": "literary",
+      "ngslRank": 2470
+    },
+    {
+      "word": "compensation",
+      "ngslRank": 2479
+    },
+    {
+      "word": "classical",
+      "ngslRank": 2480
+    },
+    {
+      "word": "literally",
+      "ngslRank": 2488
+    },
+    {
+      "word": "equation",
+      "ngslRank": 2489
+    },
+    {
+      "word": "inflation",
+      "ngslRank": 2494
+    },
+    {
+      "word": "personnel",
+      "ngslRank": 2501
+    },
+    {
+      "word": "expenditure",
+      "ngslRank": 2509
+    },
+    {
+      "word": "reliable",
+      "ngslRank": 2512
+    },
+    {
+      "word": "ceremony",
+      "ngslRank": 2517
+    },
+    {
+      "word": "mixture",
+      "ngslRank": 2520
+    },
+    {
+      "word": "automatically",
+      "ngslRank": 2521
+    },
+    {
+      "word": "psychological",
+      "ngslRank": 2523
+    },
+    {
+      "word": "dramatically",
+      "ngslRank": 2524
+    },
+    {
+      "word": "stake",
+      "ngslRank": 2525
+    },
+    {
+      "word": "partnership",
+      "ngslRank": 2527
+    },
+    {
+      "word": "poetry",
+      "ngslRank": 2533
+    },
+    {
+      "word": "clothing",
+      "ngslRank": 2535
+    },
+    {
+      "word": "sake",
+      "ngslRank": 2537
+    },
+    {
+      "word": "possession",
+      "ngslRank": 2541
+    },
+    {
+      "word": "wooden",
+      "ngslRank": 2544
+    },
+    {
+      "word": "democratic",
+      "ngslRank": 2547
+    },
+    {
+      "word": "consequently",
+      "ngslRank": 2549
+    },
+    {
+      "word": "whilst",
+      "ngslRank": 2553
+    },
+    {
+      "word": "constraint",
+      "ngslRank": 2554
+    },
+    {
+      "word": "potentially",
+      "ngslRank": 2558
+    },
+    {
+      "word": "diversity",
+      "ngslRank": 2561
+    },
+    {
+      "word": "allege",
+      "ngslRank": 2562
+    },
+    {
+      "word": "inquiry",
+      "ngslRank": 2565
+    },
+    {
+      "word": "limitation",
+      "ngslRank": 2574
+    },
+    {
+      "word": "indication",
+      "ngslRank": 2575
+    },
+    {
+      "word": "stability",
+      "ngslRank": 2576
+    },
+    {
+      "word": "carbon",
+      "ngslRank": 2583
+    },
+    {
+      "word": "presumably",
+      "ngslRank": 2600
+    },
+    {
+      "word": "amendment",
+      "ngslRank": 2603
+    },
+    {
+      "word": "grandmother",
+      "ngslRank": 2604
+    },
+    {
+      "word": "cooperation",
+      "ngslRank": 2606
+    },
+    {
+      "word": "civilian",
+      "ngslRank": 2607
+    },
+    {
+      "word": "composition",
+      "ngslRank": 2608
+    },
+    {
+      "word": "regardless",
+      "ngslRank": 2610
+    },
+    {
+      "word": "hopefully",
+      "ngslRank": 2615
+    },
+    {
+      "word": "sanction",
+      "ngslRank": 2616
+    },
+    {
+      "word": "maker",
+      "ngslRank": 2619
+    },
+    {
+      "word": "narrative",
+      "ngslRank": 2624
+    },
+    {
+      "word": "tourism",
+      "ngslRank": 2628
+    },
+    {
+      "word": "pro",
+      "ngslRank": 2629
+    },
+    {
+      "word": "stair",
+      "ngslRank": 2630
+    },
+    {
+      "word": "motivation",
+      "ngslRank": 2633
+    },
+    {
+      "word": "championship",
+      "ngslRank": 2640
+    },
+    {
+      "word": "servant",
+      "ngslRank": 2641
+    },
+    {
+      "word": "liability",
+      "ngslRank": 2645
+    },
+    {
+      "word": "surprisingly",
+      "ngslRank": 2646
+    },
+    {
+      "word": "implementation",
+      "ngslRank": 2648
+    },
+    {
+      "word": "differently",
+      "ngslRank": 2650
+    },
+    {
+      "word": "continuous",
+      "ngslRank": 2652
+    },
+    {
+      "word": "golden",
+      "ngslRank": 2653
+    },
+    {
+      "word": "biological",
+      "ngslRank": 2658
+    },
+    {
+      "word": "weekly",
+      "ngslRank": 2661
+    },
+    {
+      "word": "wherever",
+      "ngslRank": 2662
+    },
+    {
+      "word": "printer",
+      "ngslRank": 2664
+    },
+    {
+      "word": "firstly",
+      "ngslRank": 2665
+    },
+    {
+      "word": "attraction",
+      "ngslRank": 2670
+    },
+    {
+      "word": "quietly",
+      "ngslRank": 2672
+    },
+    {
+      "word": "veteran",
+      "ngslRank": 2674
+    },
+    {
+      "word": "reflection",
+      "ngslRank": 2675
+    },
+    {
+      "word": "determination",
+      "ngslRank": 2677
+    },
+    {
+      "word": "controversial",
+      "ngslRank": 2685
+    },
+    {
+      "word": "grammar",
+      "ngslRank": 2687
+    },
+    {
+      "word": "happiness",
+      "ngslRank": 2697
+    },
+    {
+      "word": "reckon",
+      "ngslRank": 2701
+    },
+    {
+      "word": "storage",
+      "ngslRank": 2707
+    },
+    {
+      "word": "lover",
+      "ngslRank": 2711
+    },
+    {
+      "word": "adjustment",
+      "ngslRank": 2717
+    },
+    {
+      "word": "reasonably",
+      "ngslRank": 2718
+    },
+    {
+      "word": "distant",
+      "ngslRank": 2724
+    },
+    {
+      "word": "stranger",
+      "ngslRank": 2725
+    },
+    {
+      "word": "summarize",
+      "ngslRank": 2729
+    },
+    {
+      "word": "probability",
+      "ngslRank": 2732
+    },
+    {
+      "word": "uncertainty",
+      "ngslRank": 2734
+    },
+    {
+      "word": "refugee",
+      "ngslRank": 2736
+    },
+    {
+      "word": "monthly",
+      "ngslRank": 2738
+    },
+    {
+      "word": "excitement",
+      "ngslRank": 2741
+    },
+    {
+      "word": "pregnancy",
+      "ngslRank": 2743
+    },
+    {
+      "word": "experimental",
+      "ngslRank": 2744
+    },
+    {
+      "word": "institutional",
+      "ngslRank": 2745
+    },
+    {
+      "word": "subsequently",
+      "ngslRank": 2749
+    },
+    {
+      "word": "attendance",
+      "ngslRank": 2751
+    },
+    {
+      "word": "ownership",
+      "ngslRank": 2752
+    },
+    {
+      "word": "qualification",
+      "ngslRank": 2753
+    },
+    {
+      "word": "functional",
+      "ngslRank": 2755
+    },
+    {
+      "word": "voluntary",
+      "ngslRank": 2756
+    },
+    {
+      "word": "server",
+      "ngslRank": 2762
+    },
+    {
+      "word": "structural",
+      "ngslRank": 2763
+    },
+    {
+      "word": "gently",
+      "ngslRank": 2768
+    },
+    {
+      "word": "theoretical",
+      "ngslRank": 2777
+    },
+    {
+      "word": "darkness",
+      "ngslRank": 2780
+    },
+    {
+      "word": "tournament",
+      "ngslRank": 2782
+    },
+    {
+      "word": "registration",
+      "ngslRank": 2783
+    },
+    {
+      "word": "fragment",
+      "ngslRank": 2784
+    },
+    {
+      "word": "listener",
+      "ngslRank": 2785
+    },
+    {
+      "word": "immigration",
+      "ngslRank": 2786
+    },
+    {
+      "word": "density",
+      "ngslRank": 2788
+    },
+    {
+      "word": "module",
+      "ngslRank": 2790
+    },
+    {
+      "word": "faithfully",
+      "ngslRank": 2791
+    },
+    {
+      "word": "attachment",
+      "ngslRank": 2794
+    }
+  ]
+}

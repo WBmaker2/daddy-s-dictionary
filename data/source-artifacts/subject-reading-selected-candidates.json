@@ -1,0 +1,2019 @@
+{
+  "schemaVersion": 1,
+  "dataset": "subject-reading",
+  "policyVersion": "subject-reading-v1",
+  "generatedAt": "2026-08-09",
+  "source": "subject-reading-authored-candidates-v1",
+  "domains": {
+    "science": [
+      {
+        "word": "gravity",
+        "inputIndex": 12
+      },
+      {
+        "word": "friction",
+        "inputIndex": 13
+      },
+      {
+        "word": "velocity",
+        "inputIndex": 14
+      },
+      {
+        "word": "acceleration",
+        "inputIndex": 15
+      },
+      {
+        "word": "wavelength",
+        "inputIndex": 21
+      },
+      {
+        "word": "radiation",
+        "inputIndex": 24
+      },
+      {
+        "word": "circuit",
+        "inputIndex": 27
+      },
+      {
+        "word": "voltage",
+        "inputIndex": 29
+      },
+      {
+        "word": "fossil",
+        "inputIndex": 34
+      },
+      {
+        "word": "organism",
+        "inputIndex": 35
+      },
+      {
+        "word": "ecosystem",
+        "inputIndex": 41
+      },
+      {
+        "word": "biodiversity",
+        "inputIndex": 42
+      },
+      {
+        "word": "chromosome",
+        "inputIndex": 46
+      },
+      {
+        "word": "enzyme",
+        "inputIndex": 48
+      },
+      {
+        "word": "bacteria",
+        "inputIndex": 49
+      },
+      {
+        "word": "immunity",
+        "inputIndex": 53
+      },
+      {
+        "word": "renewable",
+        "inputIndex": 57
+      },
+      {
+        "word": "solar",
+        "inputIndex": 58
+      },
+      {
+        "word": "lunar",
+        "inputIndex": 59
+      },
+      {
+        "word": "galaxy",
+        "inputIndex": 62
+      },
+      {
+        "word": "telescope",
+        "inputIndex": 63
+      },
+      {
+        "word": "earthquake",
+        "inputIndex": 65
+      },
+      {
+        "word": "volcano",
+        "inputIndex": 66
+      },
+      {
+        "word": "erosion",
+        "inputIndex": 67
+      },
+      {
+        "word": "sediment",
+        "inputIndex": 68
+      },
+      {
+        "word": "oxygen",
+        "inputIndex": 70
+      },
+      {
+        "word": "nitrogen",
+        "inputIndex": 71
+      },
+      {
+        "word": "photosynthesis",
+        "inputIndex": 72
+      },
+      {
+        "word": "respiration",
+        "inputIndex": 73
+      },
+      {
+        "word": "digestion",
+        "inputIndex": 74
+      },
+      {
+        "word": "skeleton",
+        "inputIndex": 76
+      },
+      {
+        "word": "sensory",
+        "inputIndex": 79
+      },
+      {
+        "word": "anatomy",
+        "inputIndex": 80
+      },
+      {
+        "word": "adaptation",
+        "inputIndex": 82
+      },
+      {
+        "word": "microscope",
+        "inputIndex": 91
+      },
+      {
+        "word": "thermal",
+        "inputIndex": 93
+      },
+      {
+        "word": "magnetic",
+        "inputIndex": 95
+      },
+      {
+        "word": "conductivity",
+        "inputIndex": 96
+      },
+      {
+        "word": "metabolism",
+        "inputIndex": 97
+      },
+      {
+        "word": "reproduction",
+        "inputIndex": 100
+      },
+      {
+        "word": "mutation",
+        "inputIndex": 101
+      },
+      {
+        "word": "ecology",
+        "inputIndex": 102
+      },
+      {
+        "word": "conservation",
+        "inputIndex": 103
+      },
+      {
+        "word": "drought",
+        "inputIndex": 104
+      },
+      {
+        "word": "weathering",
+        "inputIndex": 106
+      },
+      {
+        "word": "glacier",
+        "inputIndex": 107
+      },
+      {
+        "word": "coastal",
+        "inputIndex": 109
+      },
+      {
+        "word": "freshwater",
+        "inputIndex": 110
+      },
+      {
+        "word": "salinity",
+        "inputIndex": 111
+      },
+      {
+        "word": "isotope",
+        "inputIndex": 112
+      },
+      {
+        "word": "solvent",
+        "inputIndex": 114
+      },
+      {
+        "word": "solute",
+        "inputIndex": 115
+      },
+      {
+        "word": "catalyst",
+        "inputIndex": 116
+      },
+      {
+        "word": "combustion",
+        "inputIndex": 118
+      },
+      {
+        "word": "alkaline",
+        "inputIndex": 120
+      },
+      {
+        "word": "filament",
+        "inputIndex": 122
+      },
+      {
+        "word": "genome",
+        "inputIndex": 127
+      },
+      {
+        "word": "microbial",
+        "inputIndex": 128
+      },
+      {
+        "word": "tectonic",
+        "inputIndex": 130
+      },
+      {
+        "word": "extinction",
+        "inputIndex": 131
+      },
+      {
+        "word": "invasive",
+        "inputIndex": 132
+      },
+      {
+        "word": "aquatic",
+        "inputIndex": 133
+      },
+      {
+        "word": "terrestrial",
+        "inputIndex": 134
+      },
+      {
+        "word": "astronomy",
+        "inputIndex": 135
+      },
+      {
+        "word": "meteorite",
+        "inputIndex": 136
+      },
+      {
+        "word": "biochemistry",
+        "inputIndex": 138
+      },
+      {
+        "word": "microbiology",
+        "inputIndex": 139
+      },
+      {
+        "word": "physiology",
+        "inputIndex": 140
+      },
+      {
+        "word": "pathology",
+        "inputIndex": 141
+      },
+      {
+        "word": "geneticist",
+        "inputIndex": 142
+      },
+      {
+        "word": "heredity",
+        "inputIndex": 143
+      },
+      {
+        "word": "hereditary",
+        "inputIndex": 144
+      },
+      {
+        "word": "mitosis",
+        "inputIndex": 145
+      },
+      {
+        "word": "meiosis",
+        "inputIndex": 146
+      },
+      {
+        "word": "neuron",
+        "inputIndex": 147
+      },
+      {
+        "word": "neural",
+        "inputIndex": 148
+      },
+      {
+        "word": "hormone",
+        "inputIndex": 149
+      },
+      {
+        "word": "cellular",
+        "inputIndex": 150
+      },
+      {
+        "word": "photosynthetic",
+        "inputIndex": 151
+      },
+      {
+        "word": "respiratory",
+        "inputIndex": 152
+      },
+      {
+        "word": "digestive",
+        "inputIndex": 153
+      },
+      {
+        "word": "skeletal",
+        "inputIndex": 154
+      },
+      {
+        "word": "muscular",
+        "inputIndex": 155
+      },
+      {
+        "word": "circulatory",
+        "inputIndex": 156
+      },
+      {
+        "word": "circulation",
+        "inputIndex": 157
+      },
+      {
+        "word": "immunology",
+        "inputIndex": 158
+      },
+      {
+        "word": "antibody",
+        "inputIndex": 159
+      },
+      {
+        "word": "antibiotic",
+        "inputIndex": 160
+      },
+      {
+        "word": "pathogen",
+        "inputIndex": 161
+      },
+      {
+        "word": "epidemic",
+        "inputIndex": 163
+      },
+      {
+        "word": "pandemic",
+        "inputIndex": 164
+      },
+      {
+        "word": "diagnosis",
+        "inputIndex": 166
+      },
+      {
+        "word": "sustainable",
+        "inputIndex": 169
+      },
+      {
+        "word": "sustainability",
+        "inputIndex": 170
+      },
+      {
+        "word": "contamination",
+        "inputIndex": 172
+      },
+      {
+        "word": "recycling",
+        "inputIndex": 173
+      },
+      {
+        "word": "deforestation",
+        "inputIndex": 174
+      },
+      {
+        "word": "desertification",
+        "inputIndex": 175
+      },
+      {
+        "word": "precipitation",
+        "inputIndex": 176
+      },
+      {
+        "word": "humidity",
+        "inputIndex": 177
+      }
+    ],
+    "society": [
+      {
+        "word": "citizenship",
+        "inputIndex": 2
+      },
+      {
+        "word": "equality",
+        "inputIndex": 9
+      },
+      {
+        "word": "equity",
+        "inputIndex": 10
+      },
+      {
+        "word": "authority",
+        "inputIndex": 26
+      },
+      {
+        "word": "migration",
+        "inputIndex": 46
+      },
+      {
+        "word": "infrastructure",
+        "inputIndex": 56
+      },
+      {
+        "word": "healthcare",
+        "inputIndex": 58
+      },
+      {
+        "word": "journalism",
+        "inputIndex": 61
+      },
+      {
+        "word": "rights",
+        "inputIndex": 74
+      },
+      {
+        "word": "governance",
+        "inputIndex": 78
+      },
+      {
+        "word": "colonial",
+        "inputIndex": 89
+      },
+      {
+        "word": "archive",
+        "inputIndex": 91
+      },
+      {
+        "word": "artifact",
+        "inputIndex": 92
+      },
+      {
+        "word": "census",
+        "inputIndex": 93
+      },
+      {
+        "word": "municipal",
+        "inputIndex": 102
+      },
+      {
+        "word": "discrimination",
+        "inputIndex": 107
+      },
+      {
+        "word": "demographic",
+        "inputIndex": 109
+      },
+      {
+        "word": "diplomacy",
+        "inputIndex": 129
+      },
+      {
+        "word": "alliance",
+        "inputIndex": 131
+      },
+      {
+        "word": "civilization",
+        "inputIndex": 133
+      },
+      {
+        "word": "archaeology",
+        "inputIndex": 134
+      },
+      {
+        "word": "accountability",
+        "inputIndex": 139
+      },
+      {
+        "word": "activism",
+        "inputIndex": 140
+      },
+      {
+        "word": "bureaucracy",
+        "inputIndex": 143
+      },
+      {
+        "word": "bureaucratic",
+        "inputIndex": 144
+      },
+      {
+        "word": "capitalism",
+        "inputIndex": 145
+      },
+      {
+        "word": "socialism",
+        "inputIndex": 146
+      },
+      {
+        "word": "displacement",
+        "inputIndex": 148
+      },
+      {
+        "word": "entrepreneur",
+        "inputIndex": 150
+      },
+      {
+        "word": "entrepreneurship",
+        "inputIndex": 151
+      },
+      {
+        "word": "exploitation",
+        "inputIndex": 152
+      },
+      {
+        "word": "inequality",
+        "inputIndex": 153
+      },
+      {
+        "word": "legislative",
+        "inputIndex": 154
+      },
+      {
+        "word": "jurisdiction",
+        "inputIndex": 155
+      },
+      {
+        "word": "marginalized",
+        "inputIndex": 159
+      },
+      {
+        "word": "mediation",
+        "inputIndex": 160
+      },
+      {
+        "word": "negotiator",
+        "inputIndex": 162
+      },
+      {
+        "word": "petition",
+        "inputIndex": 164
+      },
+      {
+        "word": "polarization",
+        "inputIndex": 165
+      },
+      {
+        "word": "precedent",
+        "inputIndex": 166
+      },
+      {
+        "word": "privatization",
+        "inputIndex": 167
+      },
+      {
+        "word": "prosecutor",
+        "inputIndex": 168
+      },
+      {
+        "word": "prosecution",
+        "inputIndex": 169
+      },
+      {
+        "word": "publicity",
+        "inputIndex": 170
+      },
+      {
+        "word": "residence",
+        "inputIndex": 171
+      },
+      {
+        "word": "segregation",
+        "inputIndex": 172
+      },
+      {
+        "word": "sovereignty",
+        "inputIndex": 173
+      },
+      {
+        "word": "subsidy",
+        "inputIndex": 174
+      },
+      {
+        "word": "tariff",
+        "inputIndex": 175
+      },
+      {
+        "word": "transparency",
+        "inputIndex": 176
+      },
+      {
+        "word": "urbanization",
+        "inputIndex": 178
+      },
+      {
+        "word": "civic",
+        "inputIndex": 179
+      },
+      {
+        "word": "cooperative",
+        "inputIndex": 181
+      },
+      {
+        "word": "diplomatic",
+        "inputIndex": 183
+      },
+      {
+        "word": "emigration",
+        "inputIndex": 184
+      },
+      {
+        "word": "humanitarian",
+        "inputIndex": 188
+      },
+      {
+        "word": "indigenous",
+        "inputIndex": 189
+      },
+      {
+        "word": "multicultural",
+        "inputIndex": 192
+      },
+      {
+        "word": "nationality",
+        "inputIndex": 193
+      },
+      {
+        "word": "oppression",
+        "inputIndex": 194
+      },
+      {
+        "word": "parliamentary",
+        "inputIndex": 195
+      },
+      {
+        "word": "residential",
+        "inputIndex": 198
+      },
+      {
+        "word": "revolutionary",
+        "inputIndex": 199
+      },
+      {
+        "word": "statute",
+        "inputIndex": 201
+      },
+      {
+        "word": "territorial",
+        "inputIndex": 202
+      },
+      {
+        "word": "widespread",
+        "inputIndex": 203
+      },
+      {
+        "word": "activist",
+        "inputIndex": 204
+      },
+      {
+        "word": "advocacy",
+        "inputIndex": 205
+      },
+      {
+        "word": "autonomy",
+        "inputIndex": 206
+      },
+      {
+        "word": "coalition",
+        "inputIndex": 207
+      },
+      {
+        "word": "collective",
+        "inputIndex": 208
+      },
+      {
+        "word": "communal",
+        "inputIndex": 209
+      },
+      {
+        "word": "consensus",
+        "inputIndex": 210
+      },
+      {
+        "word": "constituency",
+        "inputIndex": 211
+      },
+      {
+        "word": "contractor",
+        "inputIndex": 212
+      },
+      {
+        "word": "corruption",
+        "inputIndex": 213
+      },
+      {
+        "word": "electorate",
+        "inputIndex": 214
+      },
+      {
+        "word": "ethnicity",
+        "inputIndex": 215
+      },
+      {
+        "word": "faction",
+        "inputIndex": 216
+      },
+      {
+        "word": "federalism",
+        "inputIndex": 217
+      },
+      {
+        "word": "fiscal",
+        "inputIndex": 218
+      },
+      {
+        "word": "legislature",
+        "inputIndex": 219
+      },
+      {
+        "word": "mandate",
+        "inputIndex": 220
+      },
+      {
+        "word": "monarchy",
+        "inputIndex": 221
+      },
+      {
+        "word": "nationalist",
+        "inputIndex": 222
+      },
+      {
+        "word": "nationalism",
+        "inputIndex": 223
+      },
+      {
+        "word": "parliamentarian",
+        "inputIndex": 224
+      },
+      {
+        "word": "participatory",
+        "inputIndex": 225
+      },
+      {
+        "word": "patronage",
+        "inputIndex": 226
+      },
+      {
+        "word": "policymaker",
+        "inputIndex": 227
+      },
+      {
+        "word": "presidency",
+        "inputIndex": 228
+      },
+      {
+        "word": "publicize",
+        "inputIndex": 229
+      },
+      {
+        "word": "radicalism",
+        "inputIndex": 230
+      },
+      {
+        "word": "reconciliation",
+        "inputIndex": 231
+      },
+      {
+        "word": "referendum",
+        "inputIndex": 232
+      },
+      {
+        "word": "unionize",
+        "inputIndex": 233
+      },
+      {
+        "word": "workforce",
+        "inputIndex": 234
+      },
+      {
+        "word": "assimilation",
+        "inputIndex": 235
+      },
+      {
+        "word": "boycott",
+        "inputIndex": 236
+      },
+      {
+        "word": "constitutionalism",
+        "inputIndex": 237
+      }
+    ],
+    "math": [
+      {
+        "word": "integer",
+        "inputIndex": 1
+      },
+      {
+        "word": "decimal",
+        "inputIndex": 3
+      },
+      {
+        "word": "theorem",
+        "inputIndex": 12
+      },
+      {
+        "word": "geometry",
+        "inputIndex": 14
+      },
+      {
+        "word": "algebra",
+        "inputIndex": 15
+      },
+      {
+        "word": "calculus",
+        "inputIndex": 16
+      },
+      {
+        "word": "axis",
+        "inputIndex": 20
+      },
+      {
+        "word": "polygon",
+        "inputIndex": 23
+      },
+      {
+        "word": "radius",
+        "inputIndex": 25
+      },
+      {
+        "word": "diameter",
+        "inputIndex": 26
+      },
+      {
+        "word": "circumference",
+        "inputIndex": 27
+      },
+      {
+        "word": "perimeter",
+        "inputIndex": 29
+      },
+      {
+        "word": "perpendicular",
+        "inputIndex": 33
+      },
+      {
+        "word": "symmetry",
+        "inputIndex": 34
+      },
+      {
+        "word": "transformation",
+        "inputIndex": 35
+      },
+      {
+        "word": "rotation",
+        "inputIndex": 36
+      },
+      {
+        "word": "translation",
+        "inputIndex": 38
+      },
+      {
+        "word": "median",
+        "inputIndex": 45
+      },
+      {
+        "word": "diagram",
+        "inputIndex": 55
+      },
+      {
+        "word": "approximation",
+        "inputIndex": 57
+      },
+      {
+        "word": "numerator",
+        "inputIndex": 66
+      },
+      {
+        "word": "denominator",
+        "inputIndex": 67
+      },
+      {
+        "word": "divisor",
+        "inputIndex": 68
+      },
+      {
+        "word": "quotient",
+        "inputIndex": 69
+      },
+      {
+        "word": "remainder",
+        "inputIndex": 70
+      },
+      {
+        "word": "composite",
+        "inputIndex": 74
+      },
+      {
+        "word": "cube",
+        "inputIndex": 76
+      },
+      {
+        "word": "exponent",
+        "inputIndex": 79
+      },
+      {
+        "word": "logarithm",
+        "inputIndex": 80
+      },
+      {
+        "word": "matrix",
+        "inputIndex": 81
+      },
+      {
+        "word": "vector",
+        "inputIndex": 82
+      },
+      {
+        "word": "correlation",
+        "inputIndex": 84
+      },
+      {
+        "word": "statistics",
+        "inputIndex": 85
+      },
+      {
+        "word": "fractional",
+        "inputIndex": 91
+      },
+      {
+        "word": "congruent",
+        "inputIndex": 105
+      },
+      {
+        "word": "logical",
+        "inputIndex": 108
+      },
+      {
+        "word": "reasoning",
+        "inputIndex": 109
+      },
+      {
+        "word": "axiom",
+        "inputIndex": 111
+      },
+      {
+        "word": "numerical",
+        "inputIndex": 114
+      },
+      {
+        "word": "calculation",
+        "inputIndex": 116
+      },
+      {
+        "word": "subtraction",
+        "inputIndex": 118
+      },
+      {
+        "word": "multiplication",
+        "inputIndex": 119
+      },
+      {
+        "word": "percentile",
+        "inputIndex": 126
+      },
+      {
+        "word": "uncertain",
+        "inputIndex": 128
+      },
+      {
+        "word": "quadratic",
+        "inputIndex": 130
+      },
+      {
+        "word": "linear",
+        "inputIndex": 131
+      },
+      {
+        "word": "intercept",
+        "inputIndex": 133
+      },
+      {
+        "word": "infinite",
+        "inputIndex": 136
+      },
+      {
+        "word": "integral",
+        "inputIndex": 138
+      },
+      {
+        "word": "derivative",
+        "inputIndex": 139
+      },
+      {
+        "word": "geometric",
+        "inputIndex": 140
+      },
+      {
+        "word": "algebraic",
+        "inputIndex": 141
+      },
+      {
+        "word": "statistical",
+        "inputIndex": 142
+      },
+      {
+        "word": "analytical",
+        "inputIndex": 143
+      },
+      {
+        "word": "arithmetic",
+        "inputIndex": 147
+      },
+      {
+        "word": "trigonometry",
+        "inputIndex": 148
+      },
+      {
+        "word": "trigonometric",
+        "inputIndex": 149
+      },
+      {
+        "word": "topology",
+        "inputIndex": 150
+      },
+      {
+        "word": "polynomial",
+        "inputIndex": 151
+      },
+      {
+        "word": "coefficient",
+        "inputIndex": 152
+      },
+      {
+        "word": "dividend",
+        "inputIndex": 153
+      },
+      {
+        "word": "divisibility",
+        "inputIndex": 154
+      },
+      {
+        "word": "factorial",
+        "inputIndex": 155
+      },
+      {
+        "word": "irrational",
+        "inputIndex": 156
+      },
+      {
+        "word": "imaginary",
+        "inputIndex": 158
+      },
+      {
+        "word": "infinity",
+        "inputIndex": 159
+      },
+      {
+        "word": "continuity",
+        "inputIndex": 161
+      },
+      {
+        "word": "discrete",
+        "inputIndex": 163
+      },
+      {
+        "word": "codomain",
+        "inputIndex": 165
+      },
+      {
+        "word": "exponential",
+        "inputIndex": 166
+      },
+      {
+        "word": "logarithmic",
+        "inputIndex": 167
+      },
+      {
+        "word": "summation",
+        "inputIndex": 168
+      },
+      {
+        "word": "permutation",
+        "inputIndex": 169
+      },
+      {
+        "word": "binomial",
+        "inputIndex": 171
+      },
+      {
+        "word": "variance",
+        "inputIndex": 172
+      },
+      {
+        "word": "deviation",
+        "inputIndex": 173
+      },
+      {
+        "word": "regression",
+        "inputIndex": 174
+      },
+      {
+        "word": "lemma",
+        "inputIndex": 176
+      },
+      {
+        "word": "conjecture",
+        "inputIndex": 177
+      },
+      {
+        "word": "counterexample",
+        "inputIndex": 178
+      },
+      {
+        "word": "cartesian",
+        "inputIndex": 179
+      },
+      {
+        "word": "euclidean",
+        "inputIndex": 180
+      },
+      {
+        "word": "determinant",
+        "inputIndex": 181
+      },
+      {
+        "word": "polyhedron",
+        "inputIndex": 182
+      },
+      {
+        "word": "metric",
+        "inputIndex": 184
+      },
+      {
+        "word": "mapping",
+        "inputIndex": 222
+      },
+      {
+        "word": "subset",
+        "inputIndex": 225
+      },
+      {
+        "word": "intersection",
+        "inputIndex": 227
+      },
+      {
+        "word": "cardinality",
+        "inputIndex": 228
+      },
+      {
+        "word": "progression",
+        "inputIndex": 229
+      },
+      {
+        "word": "recurrence",
+        "inputIndex": 230
+      },
+      {
+        "word": "induction",
+        "inputIndex": 231
+      },
+      {
+        "word": "combinatorial",
+        "inputIndex": 232
+      },
+      {
+        "word": "stochastic",
+        "inputIndex": 233
+      },
+      {
+        "word": "scalar",
+        "inputIndex": 234
+      },
+      {
+        "word": "tensor",
+        "inputIndex": 235
+      },
+      {
+        "word": "magnitude",
+        "inputIndex": 236
+      },
+      {
+        "word": "corollary",
+        "inputIndex": 237
+      },
+      {
+        "word": "proposition",
+        "inputIndex": 238
+      },
+      {
+        "word": "postulate",
+        "inputIndex": 239
+      }
+    ],
+    "arts": [
+      {
+        "word": "artwork",
+        "inputIndex": 2
+      },
+      {
+        "word": "texture",
+        "inputIndex": 10
+      },
+      {
+        "word": "building",
+        "inputIndex": 17
+      },
+      {
+        "word": "drawing",
+        "inputIndex": 18
+      },
+      {
+        "word": "painting",
+        "inputIndex": 19
+      },
+      {
+        "word": "sketch",
+        "inputIndex": 20
+      },
+      {
+        "word": "actress",
+        "inputIndex": 32
+      },
+      {
+        "word": "metaphor",
+        "inputIndex": 43
+      },
+      {
+        "word": "genre",
+        "inputIndex": 47
+      },
+      {
+        "word": "melody",
+        "inputIndex": 49
+      },
+      {
+        "word": "composer",
+        "inputIndex": 52
+      },
+      {
+        "word": "lyric",
+        "inputIndex": 55
+      },
+      {
+        "word": "photography",
+        "inputIndex": 59
+      },
+      {
+        "word": "script",
+        "inputIndex": 65
+      },
+      {
+        "word": "creativity",
+        "inputIndex": 71
+      },
+      {
+        "word": "realistic",
+        "inputIndex": 80
+      },
+      {
+        "word": "animation",
+        "inputIndex": 84
+      },
+      {
+        "word": "ceramic",
+        "inputIndex": 86
+      },
+      {
+        "word": "pottery",
+        "inputIndex": 87
+      },
+      {
+        "word": "textile",
+        "inputIndex": 88
+      },
+      {
+        "word": "ornament",
+        "inputIndex": 91
+      },
+      {
+        "word": "curator",
+        "inputIndex": 97
+      },
+      {
+        "word": "inspiration",
+        "inputIndex": 101
+      },
+      {
+        "word": "masterpiece",
+        "inputIndex": 104
+      },
+      {
+        "word": "visualize",
+        "inputIndex": 106
+      },
+      {
+        "word": "rehearsal",
+        "inputIndex": 110
+      },
+      {
+        "word": "performer",
+        "inputIndex": 111
+      },
+      {
+        "word": "vocal",
+        "inputIndex": 113
+      },
+      {
+        "word": "instrumental",
+        "inputIndex": 114
+      },
+      {
+        "word": "theatrical",
+        "inputIndex": 117
+      },
+      {
+        "word": "fictional",
+        "inputIndex": 118
+      },
+      {
+        "word": "documentary",
+        "inputIndex": 119
+      },
+      {
+        "word": "illustrator",
+        "inputIndex": 121
+      },
+      {
+        "word": "mural",
+        "inputIndex": 123
+      },
+      {
+        "word": "scenery",
+        "inputIndex": 124
+      },
+      {
+        "word": "sculptor",
+        "inputIndex": 125
+      },
+      {
+        "word": "prose",
+        "inputIndex": 129
+      },
+      {
+        "word": "rhythmic",
+        "inputIndex": 130
+      },
+      {
+        "word": "melodic",
+        "inputIndex": 131
+      },
+      {
+        "word": "harmonic",
+        "inputIndex": 132
+      },
+      {
+        "word": "choreography",
+        "inputIndex": 133
+      },
+      {
+        "word": "ceramics",
+        "inputIndex": 134
+      },
+      {
+        "word": "weaving",
+        "inputIndex": 135
+      },
+      {
+        "word": "engraving",
+        "inputIndex": 136
+      },
+      {
+        "word": "portraiture",
+        "inputIndex": 137
+      },
+      {
+        "word": "artistic",
+        "inputIndex": 138
+      },
+      {
+        "word": "artistry",
+        "inputIndex": 139
+      },
+      {
+        "word": "aesthetics",
+        "inputIndex": 140
+      },
+      {
+        "word": "calligraphy",
+        "inputIndex": 141
+      },
+      {
+        "word": "curation",
+        "inputIndex": 142
+      },
+      {
+        "word": "installation",
+        "inputIndex": 143
+      },
+      {
+        "word": "multimedia",
+        "inputIndex": 145
+      },
+      {
+        "word": "renaissance",
+        "inputIndex": 146
+      },
+      {
+        "word": "baroque",
+        "inputIndex": 147
+      },
+      {
+        "word": "impressionism",
+        "inputIndex": 148
+      },
+      {
+        "word": "surrealism",
+        "inputIndex": 149
+      },
+      {
+        "word": "realism",
+        "inputIndex": 150
+      },
+      {
+        "word": "modernism",
+        "inputIndex": 151
+      },
+      {
+        "word": "symbolism",
+        "inputIndex": 152
+      },
+      {
+        "word": "improvisation",
+        "inputIndex": 153
+      },
+      {
+        "word": "orchestral",
+        "inputIndex": 154
+      },
+      {
+        "word": "sonata",
+        "inputIndex": 156
+      },
+      {
+        "word": "concerto",
+        "inputIndex": 157
+      },
+      {
+        "word": "libretto",
+        "inputIndex": 158
+      },
+      {
+        "word": "percussion",
+        "inputIndex": 159
+      },
+      {
+        "word": "tempo",
+        "inputIndex": 160
+      },
+      {
+        "word": "dynamics",
+        "inputIndex": 161
+      },
+      {
+        "word": "notation",
+        "inputIndex": 162
+      },
+      {
+        "word": "timbre",
+        "inputIndex": 166
+      },
+      {
+        "word": "acoustics",
+        "inputIndex": 167
+      },
+      {
+        "word": "cinematography",
+        "inputIndex": 168
+      },
+      {
+        "word": "screenplay",
+        "inputIndex": 169
+      },
+      {
+        "word": "animator",
+        "inputIndex": 170
+      },
+      {
+        "word": "storyboard",
+        "inputIndex": 171
+      },
+      {
+        "word": "editing",
+        "inputIndex": 172
+      },
+      {
+        "word": "montage",
+        "inputIndex": 173
+      },
+      {
+        "word": "typography",
+        "inputIndex": 174
+      },
+      {
+        "word": "palette",
+        "inputIndex": 175
+      },
+      {
+        "word": "pigment",
+        "inputIndex": 176
+      },
+      {
+        "word": "watercolor",
+        "inputIndex": 177
+      },
+      {
+        "word": "acrylic",
+        "inputIndex": 178
+      },
+      {
+        "word": "printmaking",
+        "inputIndex": 179
+      },
+      {
+        "word": "embroidery",
+        "inputIndex": 180
+      },
+      {
+        "word": "motif",
+        "inputIndex": 181
+      },
+      {
+        "word": "allegory",
+        "inputIndex": 182
+      },
+      {
+        "word": "satire",
+        "inputIndex": 183
+      },
+      {
+        "word": "stanza",
+        "inputIndex": 185
+      },
+      {
+        "word": "rhyme",
+        "inputIndex": 186
+      },
+      {
+        "word": "nonfiction",
+        "inputIndex": 188
+      },
+      {
+        "word": "memoir",
+        "inputIndex": 190
+      },
+      {
+        "word": "protagonist",
+        "inputIndex": 191
+      },
+      {
+        "word": "antagonist",
+        "inputIndex": 192
+      },
+      {
+        "word": "setting",
+        "inputIndex": 194
+      },
+      {
+        "word": "soundtrack",
+        "inputIndex": 269
+      },
+      {
+        "word": "chisel",
+        "inputIndex": 270
+      },
+      {
+        "word": "fresco",
+        "inputIndex": 271
+      },
+      {
+        "word": "woodcut",
+        "inputIndex": 272
+      },
+      {
+        "word": "etching",
+        "inputIndex": 273
+      },
+      {
+        "word": "lithograph",
+        "inputIndex": 274
+      },
+      {
+        "word": "tapestry",
+        "inputIndex": 275
+      }
+    ],
+    "digital": [
+      {
+        "word": "hardware",
+        "inputIndex": 4
+      },
+      {
+        "word": "coding",
+        "inputIndex": 7
+      },
+      {
+        "word": "algorithm",
+        "inputIndex": 8
+      },
+      {
+        "word": "browser",
+        "inputIndex": 14
+      },
+      {
+        "word": "password",
+        "inputIndex": 18
+      },
+      {
+        "word": "query",
+        "inputIndex": 30
+      },
+      {
+        "word": "folder",
+        "inputIndex": 33
+      },
+      {
+        "word": "audio",
+        "inputIndex": 37
+      },
+      {
+        "word": "download",
+        "inputIndex": 40
+      },
+      {
+        "word": "upload",
+        "inputIndex": 41
+      },
+      {
+        "word": "login",
+        "inputIndex": 45
+      },
+      {
+        "word": "offline",
+        "inputIndex": 47
+      },
+      {
+        "word": "sensor",
+        "inputIndex": 54
+      },
+      {
+        "word": "keyboard",
+        "inputIndex": 56
+      },
+      {
+        "word": "tablet",
+        "inputIndex": 57
+      },
+      {
+        "word": "smartphone",
+        "inputIndex": 58
+      },
+      {
+        "word": "app",
+        "inputIndex": 60
+      },
+      {
+        "word": "processor",
+        "inputIndex": 65
+      },
+      {
+        "word": "wireless",
+        "inputIndex": 67
+      },
+      {
+        "word": "citation",
+        "inputIndex": 77
+      },
+      {
+        "word": "plagiarism",
+        "inputIndex": 79
+      },
+      {
+        "word": "literacy",
+        "inputIndex": 80
+      },
+      {
+        "word": "misinformation",
+        "inputIndex": 81
+      },
+      {
+        "word": "verify",
+        "inputIndex": 83
+      },
+      {
+        "word": "interface",
+        "inputIndex": 86
+      },
+      {
+        "word": "encryption",
+        "inputIndex": 89
+      },
+      {
+        "word": "firewall",
+        "inputIndex": 90
+      },
+      {
+        "word": "malware",
+        "inputIndex": 91
+      },
+      {
+        "word": "phishing",
+        "inputIndex": 92
+      },
+      {
+        "word": "notification",
+        "inputIndex": 93
+      },
+      {
+        "word": "settings",
+        "inputIndex": 94
+      },
+      {
+        "word": "subscription",
+        "inputIndex": 95
+      },
+      {
+        "word": "creator",
+        "inputIndex": 97
+      },
+      {
+        "word": "podcast",
+        "inputIndex": 100
+      },
+      {
+        "word": "simulation",
+        "inputIndex": 101
+      },
+      {
+        "word": "spreadsheet",
+        "inputIndex": 103
+      },
+      {
+        "word": "automation",
+        "inputIndex": 105
+      },
+      {
+        "word": "backup",
+        "inputIndex": 107
+      },
+      {
+        "word": "accessibility",
+        "inputIndex": 109
+      },
+      {
+        "word": "digitalize",
+        "inputIndex": 111
+      },
+      {
+        "word": "cyber",
+        "inputIndex": 112
+      },
+      {
+        "word": "cybersecurity",
+        "inputIndex": 113
+      },
+      {
+        "word": "webpage",
+        "inputIndex": 114
+      },
+      {
+        "word": "hyperlink",
+        "inputIndex": 115
+      },
+      {
+        "word": "keyword",
+        "inputIndex": 116
+      },
+      {
+        "word": "streaming",
+        "inputIndex": 118
+      },
+      {
+        "word": "authentication",
+        "inputIndex": 120
+      },
+      {
+        "word": "username",
+        "inputIndex": 121
+      },
+      {
+        "word": "decryption",
+        "inputIndex": 123
+      },
+      {
+        "word": "programming",
+        "inputIndex": 129
+      },
+      {
+        "word": "developer",
+        "inputIndex": 130
+      },
+      {
+        "word": "interactive",
+        "inputIndex": 132
+      },
+      {
+        "word": "metadata",
+        "inputIndex": 134
+      },
+      {
+        "word": "formatting",
+        "inputIndex": 136
+      },
+      {
+        "word": "downloadable",
+        "inputIndex": 140
+      },
+      {
+        "word": "virtualization",
+        "inputIndex": 141
+      },
+      {
+        "word": "robotics",
+        "inputIndex": 142
+      },
+      {
+        "word": "technological",
+        "inputIndex": 144
+      },
+      {
+        "word": "algorithmic",
+        "inputIndex": 146
+      },
+      {
+        "word": "networking",
+        "inputIndex": 147
+      },
+      {
+        "word": "digitalization",
+        "inputIndex": 148
+      },
+      {
+        "word": "cybercrime",
+        "inputIndex": 149
+      },
+      {
+        "word": "surveillance",
+        "inputIndex": 151
+      },
+      {
+        "word": "moderation",
+        "inputIndex": 152
+      },
+      {
+        "word": "disinformation",
+        "inputIndex": 153
+      },
+      {
+        "word": "verification",
+        "inputIndex": 154
+      },
+      {
+        "word": "bandwidth",
+        "inputIndex": 157
+      },
+      {
+        "word": "byte",
+        "inputIndex": 158
+      },
+      {
+        "word": "cache",
+        "inputIndex": 159
+      },
+      {
+        "word": "clickable",
+        "inputIndex": 160
+      },
+      {
+        "word": "compatibility",
+        "inputIndex": 163
+      },
+      {
+        "word": "compiler",
+        "inputIndex": 165
+      },
+      {
+        "word": "configuration",
+        "inputIndex": 167
+      },
+      {
+        "word": "connectivity",
+        "inputIndex": 168
+      },
+      {
+        "word": "console",
+        "inputIndex": 169
+      },
+      {
+        "word": "cryptography",
+        "inputIndex": 171
+      },
+      {
+        "word": "dashboard",
+        "inputIndex": 172
+      },
+      {
+        "word": "debug",
+        "inputIndex": 173
+      },
+      {
+        "word": "debugging",
+        "inputIndex": 174
+      },
+      {
+        "word": "deployment",
+        "inputIndex": 175
+      },
+      {
+        "word": "endpoint",
+        "inputIndex": 176
+      },
+      {
+        "word": "firmware",
+        "inputIndex": 177
+      },
+      {
+        "word": "gigabyte",
+        "inputIndex": 179
+      },
+      {
+        "word": "latency",
+        "inputIndex": 180
+      },
+      {
+        "word": "megabyte",
+        "inputIndex": 181
+      },
+      {
+        "word": "operating",
+        "inputIndex": 182
+      },
+      {
+        "word": "plugin",
+        "inputIndex": 184
+      },
+      {
+        "word": "protocol",
+        "inputIndex": 185
+      },
+      {
+        "word": "reboot",
+        "inputIndex": 186
+      },
+      {
+        "word": "repository",
+        "inputIndex": 188
+      },
+      {
+        "word": "router",
+        "inputIndex": 190
+      },
+      {
+        "word": "runtime",
+        "inputIndex": 191
+      },
+      {
+        "word": "screenshot",
+        "inputIndex": 192
+      },
+      {
+        "word": "syntax",
+        "inputIndex": 193
+      },
+      {
+        "word": "touchscreen",
+        "inputIndex": 194
+      },
+      {
+        "word": "troubleshoot",
+        "inputIndex": 195
+      },
+      {
+        "word": "workflow",
+        "inputIndex": 196
+      },
+      {
+        "word": "authorization",
+        "inputIndex": 197
+      },
+      {
+        "word": "biometric",
+        "inputIndex": 198
+      },
+      {
+        "word": "blockchain",
+        "inputIndex": 199
+      }
+    ]
+  }
+}

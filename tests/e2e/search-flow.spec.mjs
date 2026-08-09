@@ -56,7 +56,7 @@ test("keeps the search-first dictionary flow accessible", async ({ page }) => {
   await expect(page.locator(".word-title").first()).toHaveText("asset");
 
   await searchInput.fill("a");
-  await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,613");
+  await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("2,191");
   await page.getByRole("button", { name: "결과 12개 더 보기" }).click();
   await expect(page.locator(".result-card")).toHaveCount(18);
 
@@ -65,6 +65,40 @@ test("keeps the search-first dictionary flow accessible", async ({ page }) => {
   await page.keyboard.press("Shift+Tab");
   await expect(searchInput).toBeFocused();
   await expect(searchInput).toHaveCSS("outline-style", "solid");
+});
+
+test("shows learning-extension provenance for a student vocabulary search", async ({ page }) => {
+  await waitForDictionary(page);
+  const searchInput = page.getByLabel("검색어");
+  const category = page.getByLabel("카테고리");
+
+  await category.selectOption("learning-extension");
+  await searchInput.fill("more");
+
+  await expect(page.locator(".word-title").first()).toHaveText("more");
+  await expect(page.locator(".result-card")).toHaveCount(2);
+  await expect(page.locator(".learning-extension-badge").first()).toHaveText("학습 확장 · 초급 확장");
+  await expect(page.locator(".provenance-badges").first()).toContainText("학습 확장 · 초급 확장");
+});
+
+test("shows subject-reading provenance and relation-group search context", async ({ page }) => {
+  await waitForDictionary(page);
+  const searchInput = page.getByLabel("검색어");
+  const category = page.getByLabel("카테고리");
+
+  await category.selectOption("subject-reading");
+  await searchInput.fill("gravity");
+  await expect(page.locator(".word-title").first()).toHaveText("gravity");
+  await expect(page.locator(".subject-reading-badge").first()).toHaveText("주제 독해 · science · 기초 독해");
+
+  await category.selectOption("all");
+  await searchInput.fill("break the ice");
+  const relationCard = page.locator(".result-card").first();
+  await expect(relationCard.locator(".word-title")).toHaveText("break");
+  await expect(relationCard.locator(".match-note")).toContainText("검색한 학습 묶음: break the ice");
+  await expect(relationCard.locator(".relation-details")).toBeVisible();
+  await relationCard.locator(".relation-details summary").click();
+  await expect(relationCard.locator(".relation-list")).toContainText("어색한 분위기를 부드럽게 만들다");
 });
 
 test("shows canonical cards and one alias match note", async ({ page }) => {
@@ -199,7 +233,7 @@ test("moves focus to the first newly revealed card after the final load-more pag
   await loadMoreButton.focus();
   await page.keyboard.press("Enter");
 
-  await expect(page.locator(".result-card")).toHaveCount(11);
+  await expect(page.locator(".result-card")).toHaveCount(14);
   await expect(loadMoreButton).toBeHidden();
   await expect(page.locator(".result-card").nth(6)).toBeFocused();
 });
@@ -256,7 +290,7 @@ test("keeps the mobile first screen compact without horizontal overflow", async 
     const searchInput = page.getByLabel("검색어");
     const infoDetails = page.locator(".info-details");
     await searchInput.fill("a");
-    await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("1,613");
+    await expect(page.getByRole("status").filter({ hasText: "총" })).toContainText("2,191");
     await page.getByText("사전 정보 보기").click();
     await expect(infoDetails).toHaveAttribute("open", "");
 

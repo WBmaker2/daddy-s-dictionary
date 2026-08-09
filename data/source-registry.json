@@ -76,7 +76,213 @@
         "type": "repository-record",
         "ref": "docs/source-evidence/school-core-authored-content-v1.md"
       }
+    },
+    {
+      "id": "ngsl-1.2",
+      "registryId": "ngsl-1.2",
+      "title": "New General Service List 1.2",
+      "name": "New General Service List 1.2",
+      "publisher": "New General Service List Project",
+      "owner": "New General Service List Project",
+      "sourceClass": "learning-extension",
+      "url": "https://www.newgeneralservicelist.com/new-general-service-list",
+      "retrievalMethod": "checked-in-source-artifact",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "approvedFor": ["candidate", "word"],
+      "artifacts": [],
+      "permissionEvidence": {
+        "type": "public-url",
+        "ref": "https://www.newgeneralservicelist.com/new-general-service-list"
+      }
+    },
+    {
+      "id": "learning-extension-authored-content-v1",
+      "registryId": "learning-extension-authored-content-v1",
+      "title": "학습 확장 어휘 authored content v1",
+      "name": "학습 확장 어휘 authored content v1",
+      "publisher": "Hong's Vibe Coding Lab",
+      "owner": "Hong's Vibe Coding Lab",
+      "sourceClass": "product-policy",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/learning-extension-policy-v1.md",
+      "retrievalMethod": "checked-in-repository-record",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "approvedFor": ["meaning", "pronunciation", "example", "metadata"],
+      "artifacts": [],
+      "permissionEvidence": {
+        "type": "repository-record",
+        "ref": "docs/source-evidence/learning-extension-policy-v1.md"
+      }
+    },
+    {
+      "id": "subject-reading-authored-candidates-v1",
+      "registryId": "subject-reading-authored-candidates-v1",
+      "title": "주제 독해 어휘 curated candidates v1",
+      "name": "주제 독해 어휘 curated candidates v1",
+      "publisher": "Hong's Vibe Coding Lab",
+      "owner": "Hong's Vibe Coding Lab",
+      "sourceClass": "product-policy",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md",
+      "retrievalMethod": "checked-in-repository-record",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "approvedFor": ["candidate", "word", "metadata"],
+      "artifacts": [],
+      "permissionEvidence": {
+        "type": "repository-record",
+        "ref": "docs/source-evidence/subject-reading-policy-v1.md"
+      }
+    },
+    {
+      "id": "subject-reading-authored-content-v1",
+      "registryId": "subject-reading-authored-content-v1",
+      "title": "주제 독해 어휘 authored content v1",
+      "name": "주제 독해 어휘 authored content v1",
+      "publisher": "Hong's Vibe Coding Lab",
+      "owner": "Hong's Vibe Coding Lab",
+      "sourceClass": "product-policy",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md",
+      "retrievalMethod": "checked-in-repository-record",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "approvedFor": ["meaning", "pronunciation", "example", "metadata"],
+      "artifacts": [],
+      "permissionEvidence": {
+        "type": "repository-record",
+        "ref": "docs/source-evidence/subject-reading-policy-v1.md"
+      }
+    },
+    {
+      "id": "word-relations-authored-content-v1",
+      "registryId": "word-relations-authored-content-v1",
+      "title": "어휘 관계 학습 authored content v1",
+      "name": "어휘 관계 학습 authored content v1",
+      "publisher": "Hong's Vibe Coding Lab",
+      "owner": "Hong's Vibe Coding Lab",
+      "sourceClass": "product-policy",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md",
+      "retrievalMethod": "checked-in-repository-record",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "approvedFor": ["relation", "meaning", "example", "metadata"],
+      "artifacts": [],
+      "permissionEvidence": {
+        "type": "repository-record",
+        "ref": "docs/source-evidence/word-relations-policy-v1.md"
+      }
     }
   ],
-  "artifacts": []
+  "artifacts": [
+    {
+      "artifactId": "ngsl-1.2-stats-v1",
+      "scopeId": "learning-extension-v1",
+      "registryId": "ngsl-1.2",
+      "artifactType": "source-csv",
+      "artifactSha256": "2098bab8955a120a9766c6282a51d7d578c6cb0a7d946600d2ffb73ba25a0b44",
+      "extractedInputSha256": "4936a028c701c9614a47252bbe74df98890ec68855e67f998150880551e4766f",
+      "parserVersion": "learning-extension-candidate-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://www.newgeneralservicelist.com/s/NGSL_12_stats.csv"
+    },
+    {
+      "artifactId": "learning-extension-candidates-v1",
+      "scopeId": "learning-extension-v1",
+      "registryId": "ngsl-1.2",
+      "artifactType": "selected-candidate-json",
+      "artifactSha256": "4936a028c701c9614a47252bbe74df98890ec68855e67f998150880551e4766f",
+      "extractedInputSha256": "4936a028c701c9614a47252bbe74df98890ec68855e67f998150880551e4766f",
+      "parserVersion": "learning-extension-candidate-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://www.newgeneralservicelist.com/new-general-service-list"
+    },
+    {
+      "artifactId": "learning-extension-content-seeds-v1",
+      "scopeId": "learning-extension-v1",
+      "registryId": "krdict-reader",
+      "artifactType": "review-seed-json",
+      "artifactSha256": "d656a8631f93ccfae028a9423c8e24add328f2fce4b33a2e60e0480ed5375d75",
+      "extractedInputSha256": "d656a8631f93ccfae028a9423c8e24add328f2fce4b33a2e60e0480ed5375d75",
+      "parserVersion": "learning-extension-seed-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://krdict.korean.go.kr/"
+    },
+    {
+      "artifactId": "learning-extension-output-v1",
+      "scopeId": "learning-extension-v1",
+      "registryId": "learning-extension-authored-content-v1",
+      "artifactType": "generated-dictionary-json",
+      "artifactSha256": "ccc07c553d5a89f4d6cdf1d6ecf5e8de45ba078f9f007ee21f1d92898937908e",
+      "extractedInputSha256": "4936a028c701c9614a47252bbe74df98890ec68855e67f998150880551e4766f",
+      "parserVersion": "learning-extension-generator-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/learning-extension-policy-v1.md"
+    },
+    {
+      "artifactId": "subject-reading-candidates-v1",
+      "scopeId": "subject-reading-v1",
+      "registryId": "subject-reading-authored-candidates-v1",
+      "artifactType": "curated-candidate-json",
+      "artifactSha256": "52c3070279993b7a86428850801d176f180b0413fcb8b5f6fa5d7d1d464ae624",
+      "extractedInputSha256": "52c3070279993b7a86428850801d176f180b0413fcb8b5f6fa5d7d1d464ae624",
+      "parserVersion": "subject-reading-candidate-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+    },
+    {
+      "artifactId": "subject-reading-selected-candidates-v1",
+      "scopeId": "subject-reading-v1",
+      "registryId": "subject-reading-authored-candidates-v1",
+      "artifactType": "selected-candidate-json",
+      "artifactSha256": "d3b8369c90ed49d7006fd622189d43eb7976f38fc9d413b86d06422b5c41e48b",
+      "extractedInputSha256": "52c3070279993b7a86428850801d176f180b0413fcb8b5f6fa5d7d1d464ae624",
+      "parserVersion": "subject-reading-generator-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+    },
+    {
+      "artifactId": "subject-reading-content-seeds-v1",
+      "scopeId": "subject-reading-v1",
+      "registryId": "subject-reading-authored-content-v1",
+      "artifactType": "review-seed-json",
+      "artifactSha256": "fe1d7f13ba3cae69cfc08289678d20418e33e4f3765250dc023bbb36c16482d7",
+      "extractedInputSha256": "d3b8369c90ed49d7006fd622189d43eb7976f38fc9d413b86d06422b5c41e48b",
+      "parserVersion": "subject-reading-seed-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+    },
+    {
+      "artifactId": "subject-reading-output-v1",
+      "scopeId": "subject-reading-v1",
+      "registryId": "subject-reading-authored-content-v1",
+      "artifactType": "generated-dictionary-json",
+      "artifactSha256": "4c00de810043882eb82e76c5c32a8d40454eee9d72f8713ab7aa79d19eef7483",
+      "extractedInputSha256": "d3b8369c90ed49d7006fd622189d43eb7976f38fc9d413b86d06422b5c41e48b",
+      "parserVersion": "subject-reading-generator-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+    },
+    {
+      "artifactId": "word-relations-seeds-v1",
+      "scopeId": "word-relations-v1",
+      "registryId": "word-relations-authored-content-v1",
+      "artifactType": "relation-seed-json",
+      "artifactSha256": "7dd65f63f0306bdbe6d2562fc46daee1d241096c9cd0d9487d998f20c560db31",
+      "extractedInputSha256": "7dd65f63f0306bdbe6d2562fc46daee1d241096c9cd0d9487d998f20c560db31",
+      "parserVersion": "word-relations-seed-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md"
+    },
+    {
+      "artifactId": "word-relations-output-v1",
+      "scopeId": "word-relations-v1",
+      "registryId": "word-relations-authored-content-v1",
+      "artifactType": "generated-relation-json",
+      "artifactSha256": "70efd27e2360c83bce3b7eb700fe74104c270ef15dcb6bf4968beae75e046bd5",
+      "extractedInputSha256": "7dd65f63f0306bdbe6d2562fc46daee1d241096c9cd0d9487d998f20c560db31",
+      "parserVersion": "word-relations-generator-v1",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md"
+    }
+  ]
 }

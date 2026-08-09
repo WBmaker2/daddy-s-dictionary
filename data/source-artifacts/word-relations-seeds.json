@@ -1,0 +1,5557 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "word-relations-v1",
+  "generatedAt": "2026-08-09",
+  "groups": [
+    {
+      "groupId": "wr-0001",
+      "relationType": "idiom",
+      "memberTerms": [
+        "break"
+      ],
+      "terms": [
+        "break the ice"
+      ],
+      "koreanGloss": "어색한 분위기를 부드럽게 만들다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Mina told a funny story to break the ice on the first day of class.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0002",
+      "relationType": "idiom",
+      "memberTerms": [
+        "call"
+      ],
+      "terms": [
+        "call it a day"
+      ],
+      "koreanGloss": "오늘 일과를 끝내다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "After finishing the poster, our group decided to call it a day.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0003",
+      "relationType": "idiom",
+      "memberTerms": [
+        "piece"
+      ],
+      "terms": [
+        "a piece of cake"
+      ],
+      "koreanGloss": "아주 쉬운 일",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "The first puzzle looked hard, but it was a piece of cake.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0004",
+      "relationType": "idiom",
+      "memberTerms": [
+        "under"
+      ],
+      "terms": [
+        "under the weather"
+      ],
+      "koreanGloss": "몸이 좋지 않은",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Joon felt under the weather, so he rested at home.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0005",
+      "relationType": "idiom",
+      "memberTerms": [
+        "hit"
+      ],
+      "terms": [
+        "hit the books"
+      ],
+      "koreanGloss": "열심히 공부하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "We need to hit the books before tomorrow's science test.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0006",
+      "relationType": "idiom",
+      "memberTerms": [
+        "cost"
+      ],
+      "terms": [
+        "cost an arm and a leg"
+      ],
+      "koreanGloss": "매우 비싸다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "That camera costs an arm and a leg, so I will save my money.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0007",
+      "relationType": "idiom",
+      "memberTerms": [
+        "spill"
+      ],
+      "terms": [
+        "spill the beans"
+      ],
+      "koreanGloss": "비밀을 말해 버리다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Please do not spill the beans about the surprise party.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0008",
+      "relationType": "idiom",
+      "memberTerms": [
+        "let"
+      ],
+      "terms": [
+        "let the cat out of the bag"
+      ],
+      "koreanGloss": "비밀을 실수로 밝히다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I let the cat out of the bag when I mentioned the gift.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0009",
+      "relationType": "idiom",
+      "memberTerms": [
+        "once"
+      ],
+      "terms": [
+        "once in a blue moon"
+      ],
+      "koreanGloss": "아주 가끔",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "We eat at that restaurant once in a blue moon.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0010",
+      "relationType": "idiom",
+      "memberTerms": [
+        "miss"
+      ],
+      "terms": [
+        "miss the boat"
+      ],
+      "koreanGloss": "기회를 놓치다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Apply today, or you may miss the boat.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0011",
+      "relationType": "idiom",
+      "memberTerms": [
+        "bite"
+      ],
+      "terms": [
+        "bite the bullet"
+      ],
+      "koreanGloss": "어려운 일을 용기 내어 하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I decided to bite the bullet and speak in front of the class.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0012",
+      "relationType": "idiom",
+      "memberTerms": [
+        "keep"
+      ],
+      "terms": [
+        "keep an eye on"
+      ],
+      "koreanGloss": "주의 깊게 지켜보다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Please keep an eye on the soup while I set the table.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0013",
+      "relationType": "idiom",
+      "memberTerms": [
+        "give"
+      ],
+      "terms": [
+        "give someone a hand"
+      ],
+      "koreanGloss": "도와주다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Could you give me a hand with this heavy box?",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0014",
+      "relationType": "idiom",
+      "memberTerms": [
+        "hang"
+      ],
+      "terms": [
+        "hang in there"
+      ],
+      "koreanGloss": "힘내며 버티다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "The race was tiring, but our coach told us to hang in there.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0015",
+      "relationType": "idiom",
+      "memberTerms": [
+        "run"
+      ],
+      "terms": [
+        "run out of"
+      ],
+      "koreanGloss": "다 써 버리다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "We ran out of paper before the printer finished.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0016",
+      "relationType": "idiom",
+      "memberTerms": [
+        "look"
+      ],
+      "terms": [
+        "look forward to"
+      ],
+      "koreanGloss": "기대하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I look forward to meeting my new classmates.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0017",
+      "relationType": "idiom",
+      "memberTerms": [
+        "make"
+      ],
+      "terms": [
+        "make up one's mind"
+      ],
+      "koreanGloss": "마음을 정하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Before the vote, each student had to make up their mind.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0018",
+      "relationType": "idiom",
+      "memberTerms": [
+        "take"
+      ],
+      "terms": [
+        "take it easy"
+      ],
+      "koreanGloss": "긴장을 풀고 쉬다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "You studied hard today, so take it easy tonight.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0019",
+      "relationType": "idiom",
+      "memberTerms": [
+        "turn"
+      ],
+      "terms": [
+        "turn over a new leaf"
+      ],
+      "koreanGloss": "새롭게 시작하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "After the mistake, he decided to turn over a new leaf.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0020",
+      "relationType": "idiom",
+      "memberTerms": [
+        "add"
+      ],
+      "terms": [
+        "add fuel to the fire"
+      ],
+      "koreanGloss": "상황을 더 나쁘게 만들다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Arguing online will only add fuel to the fire.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0021",
+      "relationType": "idiom",
+      "memberTerms": [
+        "face"
+      ],
+      "terms": [
+        "face the music"
+      ],
+      "koreanGloss": "결과를 받아들이다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "After breaking the window, I had to face the music.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0022",
+      "relationType": "idiom",
+      "memberTerms": [
+        "go"
+      ],
+      "terms": [
+        "go the extra mile"
+      ],
+      "koreanGloss": "더 많이 노력하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Our team went the extra mile to make the welcome sign.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0023",
+      "relationType": "idiom",
+      "memberTerms": [
+        "get"
+      ],
+      "terms": [
+        "get cold feet"
+      ],
+      "koreanGloss": "겁이 나서 망설이다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "She got cold feet before singing her solo.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0024",
+      "relationType": "idiom",
+      "memberTerms": [
+        "in"
+      ],
+      "terms": [
+        "in hot water"
+      ],
+      "koreanGloss": "곤경에 처한",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "He was in hot water after ignoring the safety rule.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0025",
+      "relationType": "idiom",
+      "memberTerms": [
+        "on"
+      ],
+      "terms": [
+        "on the same page"
+      ],
+      "koreanGloss": "같은 생각을 공유하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Let's discuss the plan so everyone is on the same page.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0026",
+      "relationType": "idiom",
+      "memberTerms": [
+        "pull"
+      ],
+      "terms": [
+        "pull someone's leg"
+      ],
+      "koreanGloss": "농담으로 놀리다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I was only pulling your leg when I said the test was canceled.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0027",
+      "relationType": "idiom",
+      "memberTerms": [
+        "see"
+      ],
+      "terms": [
+        "see eye to eye"
+      ],
+      "koreanGloss": "의견이 일치하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "We did not always see eye to eye, but we listened respectfully.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0028",
+      "relationType": "idiom",
+      "memberTerms": [
+        "stand"
+      ],
+      "terms": [
+        "stand out"
+      ],
+      "koreanGloss": "눈에 띄다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Her bright poster made our booth stand out.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0029",
+      "relationType": "idiom",
+      "memberTerms": [
+        "throw"
+      ],
+      "terms": [
+        "throw in the towel"
+      ],
+      "koreanGloss": "포기하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "The puzzle was difficult, but we did not throw in the towel.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0030",
+      "relationType": "idiom",
+      "memberTerms": [
+        "wrap"
+      ],
+      "terms": [
+        "wrap one's head around"
+      ],
+      "koreanGloss": "어려운 내용을 이해하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "It took me a while to wrap my head around the new formula.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0031",
+      "relationType": "idiom",
+      "memberTerms": [
+        "back"
+      ],
+      "terms": [
+        "back someone up"
+      ],
+      "koreanGloss": "누군가를 지지하거나 돕다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I will back you up when you explain the idea.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0032",
+      "relationType": "idiom",
+      "memberTerms": [
+        "bring"
+      ],
+      "terms": [
+        "bring home the bacon"
+      ],
+      "koreanGloss": "생활에 필요한 돈을 벌다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Both parents work hard to bring home the bacon.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0033",
+      "relationType": "idiom",
+      "memberTerms": [
+        "come"
+      ],
+      "terms": [
+        "come in handy"
+      ],
+      "koreanGloss": "유용하게 쓰이다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "This small flashlight will come in handy during the trip.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0034",
+      "relationType": "idiom",
+      "memberTerms": [
+        "drop"
+      ],
+      "terms": [
+        "drop the ball"
+      ],
+      "koreanGloss": "실수로 책임을 다하지 못하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I dropped the ball by forgetting to send the team email.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0035",
+      "relationType": "idiom",
+      "memberTerms": [
+        "find"
+      ],
+      "terms": [
+        "find one's feet"
+      ],
+      "koreanGloss": "새 환경에 적응하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "It took Hana a week to find her feet at the new school.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0036",
+      "relationType": "idiom",
+      "memberTerms": [
+        "get"
+      ],
+      "terms": [
+        "get the hang of"
+      ],
+      "koreanGloss": "요령을 익히다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "After two tries, I got the hang of the keyboard shortcut.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0037",
+      "relationType": "idiom",
+      "memberTerms": [
+        "go"
+      ],
+      "terms": [
+        "go out of one's way"
+      ],
+      "koreanGloss": "일부러 애써 돕다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Our teacher went out of her way to help us.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0038",
+      "relationType": "idiom",
+      "memberTerms": [
+        "hold"
+      ],
+      "terms": [
+        "hold one's horses"
+      ],
+      "koreanGloss": "잠깐 기다리다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Hold your horses; we need to read the instructions first.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0039",
+      "relationType": "idiom",
+      "memberTerms": [
+        "keep"
+      ],
+      "terms": [
+        "keep one's fingers crossed"
+      ],
+      "koreanGloss": "행운을 빌다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Keep your fingers crossed for our team in the final.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0040",
+      "relationType": "idiom",
+      "memberTerms": [
+        "leave"
+      ],
+      "terms": [
+        "leave no stone unturned"
+      ],
+      "koreanGloss": "모든 방법을 다 찾아보다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "The reporters left no stone unturned while checking the story.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0041",
+      "relationType": "idiom",
+      "memberTerms": [
+        "make"
+      ],
+      "terms": [
+        "make ends meet"
+      ],
+      "koreanGloss": "수입과 지출을 맞추다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Many families plan carefully to make ends meet.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0042",
+      "relationType": "idiom",
+      "memberTerms": [
+        "put"
+      ],
+      "terms": [
+        "put off"
+      ],
+      "koreanGloss": "미루다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Do not put off your homework until Sunday night.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0043",
+      "relationType": "idiom",
+      "memberTerms": [
+        "read"
+      ],
+      "terms": [
+        "read between the lines"
+      ],
+      "koreanGloss": "숨은 뜻을 파악하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Read between the lines to find the writer's hidden opinion.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0044",
+      "relationType": "idiom",
+      "memberTerms": [
+        "sit"
+      ],
+      "terms": [
+        "sit on the fence"
+      ],
+      "koreanGloss": "결정을 내리지 못하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I am sitting on the fence until I hear both sides.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0045",
+      "relationType": "idiom",
+      "memberTerms": [
+        "speak"
+      ],
+      "terms": [
+        "speak one's mind"
+      ],
+      "koreanGloss": "솔직하게 의견을 말하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "You can speak your mind while still being respectful.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0046",
+      "relationType": "idiom",
+      "memberTerms": [
+        "take"
+      ],
+      "terms": [
+        "take a rain check"
+      ],
+      "koreanGloss": "다음 기회로 미루다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "I have practice today, so I will take a rain check on the movie.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0047",
+      "relationType": "idiom",
+      "memberTerms": [
+        "think"
+      ],
+      "terms": [
+        "think outside the box"
+      ],
+      "koreanGloss": "틀에 얽매이지 않고 생각하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "The group had to think outside the box to solve the design problem.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0048",
+      "relationType": "idiom",
+      "memberTerms": [
+        "work"
+      ],
+      "terms": [
+        "work one's fingers to the bone"
+      ],
+      "koreanGloss": "매우 열심히 일하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "She worked her fingers to the bone to finish the costume.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0049",
+      "relationType": "idiom",
+      "memberTerms": [
+        "zone"
+      ],
+      "terms": [
+        "out of the blue"
+      ],
+      "koreanGloss": "갑자기",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Out of the blue, our former teacher sent us a kind message.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0050",
+      "relationType": "collocation",
+      "memberTerms": [
+        "make"
+      ],
+      "terms": [
+        "make a decision"
+      ],
+      "koreanGloss": "결정하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "To answer the question, we needed to make a decision.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0051",
+      "relationType": "collocation",
+      "memberTerms": [
+        "take"
+      ],
+      "terms": [
+        "take responsibility"
+      ],
+      "koreanGloss": "책임을 지다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "During the project, our team had to take responsibility before moving on.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0052",
+      "relationType": "collocation",
+      "memberTerms": [
+        "pay"
+      ],
+      "terms": [
+        "pay attention"
+      ],
+      "koreanGloss": "주의를 기울이다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The lesson showed why students should pay attention.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0053",
+      "relationType": "collocation",
+      "memberTerms": [
+        "do"
+      ],
+      "terms": [
+        "do research"
+      ],
+      "koreanGloss": "조사하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "To answer the question, we needed to do research.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0054",
+      "relationType": "collocation",
+      "memberTerms": [
+        "give"
+      ],
+      "terms": [
+        "give advice"
+      ],
+      "koreanGloss": "조언하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "During the project, our team had to give advice before moving on.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0055",
+      "relationType": "collocation",
+      "memberTerms": [
+        "have"
+      ],
+      "terms": [
+        "have an effect"
+      ],
+      "koreanGloss": "영향을 주다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The new rule may have an effect on how students use the lab.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0056",
+      "relationType": "collocation",
+      "memberTerms": [
+        "reach"
+      ],
+      "terms": [
+        "reach a goal"
+      ],
+      "koreanGloss": "목표에 이르다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "To answer the question, we needed to reach a goal.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0057",
+      "relationType": "collocation",
+      "memberTerms": [
+        "solve"
+      ],
+      "terms": [
+        "solve a problem"
+      ],
+      "koreanGloss": "문제를 해결하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "During the project, our team had to solve a problem before moving on.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0058",
+      "relationType": "collocation",
+      "memberTerms": [
+        "raise"
+      ],
+      "terms": [
+        "raise a question"
+      ],
+      "koreanGloss": "의문을 제기하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The unexpected result raised a question about our first idea.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0059",
+      "relationType": "collocation",
+      "memberTerms": [
+        "draw"
+      ],
+      "terms": [
+        "draw a conclusion"
+      ],
+      "koreanGloss": "결론을 이끌어 내다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "After comparing the data, we drew a conclusion.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0060",
+      "relationType": "collocation",
+      "memberTerms": [
+        "collect"
+      ],
+      "terms": [
+        "collect data"
+      ],
+      "koreanGloss": "자료를 모으다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "During the project, our team had to collect data before moving on.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0061",
+      "relationType": "collocation",
+      "memberTerms": [
+        "analyze"
+      ],
+      "terms": [
+        "analyze results"
+      ],
+      "koreanGloss": "결과를 분석하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The lesson showed why students should analyze results.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0062",
+      "relationType": "collocation",
+      "memberTerms": [
+        "create"
+      ],
+      "terms": [
+        "create an opportunity"
+      ],
+      "koreanGloss": "기회를 만들다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The club created an opportunity for younger students to perform.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0063",
+      "relationType": "collocation",
+      "memberTerms": [
+        "build"
+      ],
+      "terms": [
+        "build confidence"
+      ],
+      "koreanGloss": "자신감을 키우다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Daily practice helped her build confidence before the presentation.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0064",
+      "relationType": "collocation",
+      "memberTerms": [
+        "gain"
+      ],
+      "terms": [
+        "gain experience"
+      ],
+      "koreanGloss": "경험을 얻다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The lesson showed why students should gain experience.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0065",
+      "relationType": "collocation",
+      "memberTerms": [
+        "save"
+      ],
+      "terms": [
+        "save energy"
+      ],
+      "koreanGloss": "에너지를 절약하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Turning off the lights helps us save energy.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0066",
+      "relationType": "collocation",
+      "memberTerms": [
+        "reduce"
+      ],
+      "terms": [
+        "reduce waste"
+      ],
+      "koreanGloss": "쓰레기를 줄이다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Reusable bottles help our class reduce waste.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0067",
+      "relationType": "collocation",
+      "memberTerms": [
+        "protect"
+      ],
+      "terms": [
+        "protect the environment"
+      ],
+      "koreanGloss": "환경을 보호하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Planting trees can help protect the environment.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0068",
+      "relationType": "collocation",
+      "memberTerms": [
+        "prevent"
+      ],
+      "terms": [
+        "prevent disease"
+      ],
+      "koreanGloss": "질병을 예방하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Washing our hands helps prevent disease.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0069",
+      "relationType": "collocation",
+      "memberTerms": [
+        "improve"
+      ],
+      "terms": [
+        "improve health"
+      ],
+      "koreanGloss": "건강을 개선하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Regular exercise can improve health.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0070",
+      "relationType": "collocation",
+      "memberTerms": [
+        "face"
+      ],
+      "terms": [
+        "face a challenge"
+      ],
+      "koreanGloss": "어려움에 맞서다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Our team learned to face a challenge together.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0071",
+      "relationType": "collocation",
+      "memberTerms": [
+        "express"
+      ],
+      "terms": [
+        "express an opinion"
+      ],
+      "koreanGloss": "의견을 표현하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Students should express an opinion with evidence.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0072",
+      "relationType": "collocation",
+      "memberTerms": [
+        "share"
+      ],
+      "terms": [
+        "share information"
+      ],
+      "koreanGloss": "정보를 공유하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "During the project, our team had to share information before moving on.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0073",
+      "relationType": "collocation",
+      "memberTerms": [
+        "follow"
+      ],
+      "terms": [
+        "follow instructions"
+      ],
+      "koreanGloss": "지시를 따르다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The lesson showed why students should follow instructions.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0074",
+      "relationType": "collocation",
+      "memberTerms": [
+        "keep"
+      ],
+      "terms": [
+        "keep a promise"
+      ],
+      "koreanGloss": "약속을 지키다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "He worked hard to keep a promise to his team.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0075",
+      "relationType": "collocation",
+      "memberTerms": [
+        "break"
+      ],
+      "terms": [
+        "break a habit"
+      ],
+      "koreanGloss": "습관을 끊다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "A written plan can help you break a habit.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0076",
+      "relationType": "collocation",
+      "memberTerms": [
+        "meet"
+      ],
+      "terms": [
+        "meet a need"
+      ],
+      "koreanGloss": "필요를 충족하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The new ramp helps meet a need in our community.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0077",
+      "relationType": "collocation",
+      "memberTerms": [
+        "provide"
+      ],
+      "terms": [
+        "provide support"
+      ],
+      "koreanGloss": "지원을 제공하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The counselor provides support to students.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0078",
+      "relationType": "collocation",
+      "memberTerms": [
+        "develop"
+      ],
+      "terms": [
+        "develop a skill"
+      ],
+      "koreanGloss": "기술을 기르다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Practice helps children develop a skill.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0079",
+      "relationType": "collocation",
+      "memberTerms": [
+        "form"
+      ],
+      "terms": [
+        "form a habit"
+      ],
+      "koreanGloss": "습관을 만들다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Reading each night can help form a habit.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0080",
+      "relationType": "collocation",
+      "memberTerms": [
+        "make"
+      ],
+      "terms": [
+        "make progress"
+      ],
+      "koreanGloss": "진전이 있다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "To answer the question, we needed to make progress.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0081",
+      "relationType": "collocation",
+      "memberTerms": [
+        "take"
+      ],
+      "terms": [
+        "take measures"
+      ],
+      "koreanGloss": "조치를 취하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The city took measures to reduce flooding.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0082",
+      "relationType": "collocation",
+      "memberTerms": [
+        "conduct"
+      ],
+      "terms": [
+        "conduct an experiment"
+      ],
+      "koreanGloss": "실험을 실시하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "We will conduct an experiment in science class.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0083",
+      "relationType": "collocation",
+      "memberTerms": [
+        "observe"
+      ],
+      "terms": [
+        "observe a pattern"
+      ],
+      "koreanGloss": "규칙성을 관찰하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The class used a chart to observe a pattern.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0084",
+      "relationType": "collocation",
+      "memberTerms": [
+        "calculate"
+      ],
+      "terms": [
+        "calculate the area"
+      ],
+      "koreanGloss": "넓이를 계산하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "During the project, our team had to calculate the area before moving on.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0085",
+      "relationType": "collocation",
+      "memberTerms": [
+        "compare"
+      ],
+      "terms": [
+        "compare results"
+      ],
+      "koreanGloss": "결과를 비교하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The lesson showed why students should compare results.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0086",
+      "relationType": "collocation",
+      "memberTerms": [
+        "represent"
+      ],
+      "terms": [
+        "represent a value"
+      ],
+      "koreanGloss": "값을 나타내다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "This symbol can represent a value in the equation.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0087",
+      "relationType": "collocation",
+      "memberTerms": [
+        "identify"
+      ],
+      "terms": [
+        "identify a cause"
+      ],
+      "koreanGloss": "원인을 알아내다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The investigation helped us identify a cause.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0088",
+      "relationType": "collocation",
+      "memberTerms": [
+        "interpret"
+      ],
+      "terms": [
+        "interpret a graph"
+      ],
+      "koreanGloss": "그래프를 해석하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "We learned to interpret a graph before discussing the results.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0089",
+      "relationType": "collocation",
+      "memberTerms": [
+        "focus"
+      ],
+      "terms": [
+        "focus on a task"
+      ],
+      "koreanGloss": "과제에 집중하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "It is easier to focus on a task after removing distractions.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0090",
+      "relationType": "collocation",
+      "memberTerms": [
+        "access"
+      ],
+      "terms": [
+        "access information"
+      ],
+      "koreanGloss": "정보에 접근하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The library helps students access information safely.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0091",
+      "relationType": "collocation",
+      "memberTerms": [
+        "search"
+      ],
+      "terms": [
+        "search for evidence"
+      ],
+      "koreanGloss": "근거를 찾다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Researchers search for evidence before making a claim.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0092",
+      "relationType": "collocation",
+      "memberTerms": [
+        "check"
+      ],
+      "terms": [
+        "check the source"
+      ],
+      "koreanGloss": "출처를 확인하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Always check the source before sharing a surprising post.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0093",
+      "relationType": "collocation",
+      "memberTerms": [
+        "protect"
+      ],
+      "terms": [
+        "protect personal information"
+      ],
+      "koreanGloss": "개인 정보를 보호하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Use a strong password to protect personal information.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0094",
+      "relationType": "collocation",
+      "memberTerms": [
+        "write"
+      ],
+      "terms": [
+        "write a report"
+      ],
+      "koreanGloss": "보고서를 쓰다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Our group will write a report about the water experiment.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0095",
+      "relationType": "collocation",
+      "memberTerms": [
+        "present"
+      ],
+      "terms": [
+        "present an idea"
+      ],
+      "koreanGloss": "아이디어를 발표하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "She used a model to present an idea to the class.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0096",
+      "relationType": "collocation",
+      "memberTerms": [
+        "solve"
+      ],
+      "terms": [
+        "solve an equation"
+      ],
+      "koreanGloss": "방정식을 풀다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "We learned a new method to solve an equation.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0097",
+      "relationType": "collocation",
+      "memberTerms": [
+        "measure"
+      ],
+      "terms": [
+        "measure distance"
+      ],
+      "koreanGloss": "거리를 측정하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "The sensor can measure distance in a dark room.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0098",
+      "relationType": "collocation",
+      "memberTerms": [
+        "play"
+      ],
+      "terms": [
+        "play a role"
+      ],
+      "koreanGloss": "역할을 하다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Every student can play a role in the community project.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0099",
+      "relationType": "derivative",
+      "memberTerms": [
+        "act"
+      ],
+      "terms": [
+        "act",
+        "action",
+        "active"
+      ],
+      "koreanGloss": "행동과 활동",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"act\", \"action\", \"active\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0100",
+      "relationType": "derivative",
+      "memberTerms": [
+        "create"
+      ],
+      "terms": [
+        "create",
+        "creative",
+        "creativity"
+      ],
+      "koreanGloss": "창작과 창의성",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"create\", \"creative\", \"creativity\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0101",
+      "relationType": "derivative",
+      "memberTerms": [
+        "educate"
+      ],
+      "terms": [
+        "educate",
+        "education",
+        "educational"
+      ],
+      "koreanGloss": "교육",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"educate\", \"education\", \"educational\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0102",
+      "relationType": "derivative",
+      "memberTerms": [
+        "inform"
+      ],
+      "terms": [
+        "inform",
+        "information",
+        "informative"
+      ],
+      "koreanGloss": "정보를 전함",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"inform\", \"information\", \"informative\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0103",
+      "relationType": "derivative",
+      "memberTerms": [
+        "decide"
+      ],
+      "terms": [
+        "decide",
+        "decision",
+        "decisive"
+      ],
+      "koreanGloss": "결정",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"decide\", \"decision\", \"decisive\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0104",
+      "relationType": "derivative",
+      "memberTerms": [
+        "develop"
+      ],
+      "terms": [
+        "develop",
+        "development",
+        "developing"
+      ],
+      "koreanGloss": "발달과 발전",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"develop\", \"development\", \"developing\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0105",
+      "relationType": "derivative",
+      "memberTerms": [
+        "different"
+      ],
+      "terms": [
+        "differ",
+        "different",
+        "difference"
+      ],
+      "koreanGloss": "다름",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"differ\", \"different\", \"difference\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0106",
+      "relationType": "derivative",
+      "memberTerms": [
+        "possible"
+      ],
+      "terms": [
+        "possible",
+        "possibility",
+        "impossible"
+      ],
+      "koreanGloss": "가능성",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"possible\", \"possibility\", \"impossible\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0107",
+      "relationType": "derivative",
+      "memberTerms": [
+        "care"
+      ],
+      "terms": [
+        "care",
+        "careful",
+        "careless"
+      ],
+      "koreanGloss": "주의와 돌봄",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"care\", \"careful\", \"careless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0108",
+      "relationType": "derivative",
+      "memberTerms": [
+        "comfort"
+      ],
+      "terms": [
+        "comfort",
+        "comfortable",
+        "uncomfortable"
+      ],
+      "koreanGloss": "편안함",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"comfort\", \"comfortable\", \"uncomfortable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0109",
+      "relationType": "derivative",
+      "memberTerms": [
+        "danger"
+      ],
+      "terms": [
+        "danger",
+        "dangerous",
+        "dangerously"
+      ],
+      "koreanGloss": "위험",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"danger\", \"dangerous\", \"dangerously\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0110",
+      "relationType": "derivative",
+      "memberTerms": [
+        "health"
+      ],
+      "terms": [
+        "health",
+        "healthy",
+        "unhealthy"
+      ],
+      "koreanGloss": "건강",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"health\", \"healthy\", \"unhealthy\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0111",
+      "relationType": "derivative",
+      "memberTerms": [
+        "hope"
+      ],
+      "terms": [
+        "hope",
+        "hopeful",
+        "hopeless"
+      ],
+      "koreanGloss": "희망",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"hope\", \"hopeful\", \"hopeless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0112",
+      "relationType": "derivative",
+      "memberTerms": [
+        "help"
+      ],
+      "terms": [
+        "help",
+        "helpful",
+        "helpless"
+      ],
+      "koreanGloss": "도움",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"help\", \"helpful\", \"helpless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0113",
+      "relationType": "derivative",
+      "memberTerms": [
+        "kind"
+      ],
+      "terms": [
+        "kind",
+        "kindly",
+        "kindness"
+      ],
+      "koreanGloss": "친절",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"kind\", \"kindly\", \"kindness\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0114",
+      "relationType": "derivative",
+      "memberTerms": [
+        "use"
+      ],
+      "terms": [
+        "use",
+        "useful",
+        "useless"
+      ],
+      "koreanGloss": "사용과 유용함",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"use\", \"useful\", \"useless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0115",
+      "relationType": "derivative",
+      "memberTerms": [
+        "beauty"
+      ],
+      "terms": [
+        "beauty",
+        "beautiful",
+        "beautifully"
+      ],
+      "koreanGloss": "아름다움",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"beauty\", \"beautiful\", \"beautifully\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0116",
+      "relationType": "derivative",
+      "memberTerms": [
+        "color"
+      ],
+      "terms": [
+        "color",
+        "colorful",
+        "colorless"
+      ],
+      "koreanGloss": "색",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"color\", \"colorful\", \"colorless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0117",
+      "relationType": "derivative",
+      "memberTerms": [
+        "power"
+      ],
+      "terms": [
+        "power",
+        "powerful",
+        "powerless"
+      ],
+      "koreanGloss": "힘과 능력",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"power\", \"powerful\", \"powerless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0118",
+      "relationType": "derivative",
+      "memberTerms": [
+        "success"
+      ],
+      "terms": [
+        "success",
+        "successful",
+        "successfully"
+      ],
+      "koreanGloss": "성공",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"success\", \"successful\", \"successfully\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0119",
+      "relationType": "derivative",
+      "memberTerms": [
+        "value"
+      ],
+      "terms": [
+        "value",
+        "valuable",
+        "valueless"
+      ],
+      "koreanGloss": "가치",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"value\", \"valuable\", \"valueless\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0120",
+      "relationType": "derivative",
+      "memberTerms": [
+        "reason"
+      ],
+      "terms": [
+        "reason",
+        "reasonable",
+        "unreasonable"
+      ],
+      "koreanGloss": "이유와 합리성",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"reason\", \"reasonable\", \"unreasonable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0121",
+      "relationType": "derivative",
+      "memberTerms": [
+        "nature"
+      ],
+      "terms": [
+        "nature",
+        "natural",
+        "naturally"
+      ],
+      "koreanGloss": "자연",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"nature\", \"natural\", \"naturally\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0122",
+      "relationType": "derivative",
+      "memberTerms": [
+        "culture"
+      ],
+      "terms": [
+        "culture",
+        "cultural",
+        "culturally"
+      ],
+      "koreanGloss": "문화",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"culture\", \"cultural\", \"culturally\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0123",
+      "relationType": "derivative",
+      "memberTerms": [
+        "history"
+      ],
+      "terms": [
+        "history",
+        "historical",
+        "historically"
+      ],
+      "koreanGloss": "역사",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"history\", \"historical\", \"historically\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0124",
+      "relationType": "derivative",
+      "memberTerms": [
+        "science"
+      ],
+      "terms": [
+        "science",
+        "scientific",
+        "scientifically"
+      ],
+      "koreanGloss": "과학",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"science\", \"scientific\", \"scientifically\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0125",
+      "relationType": "derivative",
+      "memberTerms": [
+        "music"
+      ],
+      "terms": [
+        "music",
+        "musical",
+        "musically"
+      ],
+      "koreanGloss": "음악",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"music\", \"musical\", \"musically\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0126",
+      "relationType": "derivative",
+      "memberTerms": [
+        "art"
+      ],
+      "terms": [
+        "art",
+        "artist",
+        "artistic"
+      ],
+      "koreanGloss": "예술",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"art\", \"artist\", \"artistic\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0127",
+      "relationType": "derivative",
+      "memberTerms": [
+        "read"
+      ],
+      "terms": [
+        "read",
+        "reader",
+        "readable"
+      ],
+      "koreanGloss": "읽기",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"read\", \"reader\", \"readable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0128",
+      "relationType": "derivative",
+      "memberTerms": [
+        "write"
+      ],
+      "terms": [
+        "write",
+        "writer",
+        "written"
+      ],
+      "koreanGloss": "쓰기",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"write\", \"writer\", \"written\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0129",
+      "relationType": "derivative",
+      "memberTerms": [
+        "speak"
+      ],
+      "terms": [
+        "speak",
+        "speaker",
+        "spoken"
+      ],
+      "koreanGloss": "말하기",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"speak\", \"speaker\", \"spoken\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0130",
+      "relationType": "derivative",
+      "memberTerms": [
+        "learn"
+      ],
+      "terms": [
+        "learn",
+        "learner",
+        "learning"
+      ],
+      "koreanGloss": "배움",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"learn\", \"learner\", \"learning\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0131",
+      "relationType": "derivative",
+      "memberTerms": [
+        "teach"
+      ],
+      "terms": [
+        "teach",
+        "teacher",
+        "teaching"
+      ],
+      "koreanGloss": "가르침",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"teach\", \"teacher\", \"teaching\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0132",
+      "relationType": "derivative",
+      "memberTerms": [
+        "move"
+      ],
+      "terms": [
+        "move",
+        "movement",
+        "movable"
+      ],
+      "koreanGloss": "움직임",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"move\", \"movement\", \"movable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0133",
+      "relationType": "derivative",
+      "memberTerms": [
+        "measure"
+      ],
+      "terms": [
+        "measure",
+        "measurement",
+        "measurable"
+      ],
+      "koreanGloss": "측정",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"measure\", \"measurement\", \"measurable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0134",
+      "relationType": "derivative",
+      "memberTerms": [
+        "observe"
+      ],
+      "terms": [
+        "observe",
+        "observation",
+        "observant"
+      ],
+      "koreanGloss": "관찰",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"observe\", \"observation\", \"observant\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0135",
+      "relationType": "derivative",
+      "memberTerms": [
+        "compare"
+      ],
+      "terms": [
+        "compare",
+        "comparison",
+        "comparative"
+      ],
+      "koreanGloss": "비교",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"compare\", \"comparison\", \"comparative\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0136",
+      "relationType": "derivative",
+      "memberTerms": [
+        "explain"
+      ],
+      "terms": [
+        "explain",
+        "explanation",
+        "explanatory"
+      ],
+      "koreanGloss": "설명",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"explain\", \"explanation\", \"explanatory\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0137",
+      "relationType": "derivative",
+      "memberTerms": [
+        "describe"
+      ],
+      "terms": [
+        "describe",
+        "description",
+        "descriptive"
+      ],
+      "koreanGloss": "묘사",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"describe\", \"description\", \"descriptive\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0138",
+      "relationType": "derivative",
+      "memberTerms": [
+        "communicate"
+      ],
+      "terms": [
+        "communicate",
+        "communication",
+        "communicative"
+      ],
+      "koreanGloss": "소통",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"communicate\", \"communication\", \"communicative\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0139",
+      "relationType": "derivative",
+      "memberTerms": [
+        "connect"
+      ],
+      "terms": [
+        "connect",
+        "connection",
+        "connected"
+      ],
+      "koreanGloss": "연결",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"connect\", \"connection\", \"connected\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0140",
+      "relationType": "derivative",
+      "memberTerms": [
+        "organize"
+      ],
+      "terms": [
+        "organize",
+        "organization",
+        "organized"
+      ],
+      "koreanGloss": "정리",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"organize\", \"organization\", \"organized\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0141",
+      "relationType": "derivative",
+      "memberTerms": [
+        "protect"
+      ],
+      "terms": [
+        "protect",
+        "protection",
+        "protective"
+      ],
+      "koreanGloss": "보호",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"protect\", \"protection\", \"protective\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0142",
+      "relationType": "derivative",
+      "memberTerms": [
+        "pollute"
+      ],
+      "terms": [
+        "pollute",
+        "pollution",
+        "polluted"
+      ],
+      "koreanGloss": "오염",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"pollute\", \"pollution\", \"polluted\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0143",
+      "relationType": "derivative",
+      "memberTerms": [
+        "recycle"
+      ],
+      "terms": [
+        "recycle",
+        "recycling",
+        "recyclable"
+      ],
+      "koreanGloss": "재활용",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"recycle\", \"recycling\", \"recyclable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0144",
+      "relationType": "derivative",
+      "memberTerms": [
+        "produce"
+      ],
+      "terms": [
+        "produce",
+        "product",
+        "productive"
+      ],
+      "koreanGloss": "생산",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"produce\", \"product\", \"productive\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0145",
+      "relationType": "derivative",
+      "memberTerms": [
+        "invent"
+      ],
+      "terms": [
+        "invent",
+        "invention",
+        "inventive"
+      ],
+      "koreanGloss": "발명",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"invent\", \"invention\", \"inventive\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0146",
+      "relationType": "derivative",
+      "memberTerms": [
+        "discover"
+      ],
+      "terms": [
+        "discover",
+        "discovery",
+        "discoverable"
+      ],
+      "koreanGloss": "발견",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"discover\", \"discovery\", \"discoverable\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0147",
+      "relationType": "derivative",
+      "memberTerms": [
+        "depend"
+      ],
+      "terms": [
+        "depend",
+        "dependent",
+        "independent"
+      ],
+      "koreanGloss": "의존과 자립",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"depend\", \"dependent\", \"independent\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0148",
+      "relationType": "derivative",
+      "memberTerms": [
+        "include"
+      ],
+      "terms": [
+        "include",
+        "inclusion",
+        "inclusive"
+      ],
+      "koreanGloss": "포함",
+      "learningNote": "어근과 파생형을 함께 보되 품사와 뜻의 차이를 확인합니다.",
+      "exampleSentence": "The text connects \"include\", \"inclusion\", \"inclusive\" as members of one word family.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0149",
+      "relationType": "synonym",
+      "memberTerms": [
+        "big",
+        "large"
+      ],
+      "terms": [
+        "big / large"
+      ],
+      "koreanGloss": "크기가 큰",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"big\" and \"large\" express a similar idea: 크기가 큰.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0150",
+      "relationType": "synonym",
+      "memberTerms": [
+        "small",
+        "little"
+      ],
+      "terms": [
+        "small / little"
+      ],
+      "koreanGloss": "크기가 작은",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"small\" and \"little\" express a similar idea: 크기가 작은.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0151",
+      "relationType": "synonym",
+      "memberTerms": [
+        "begin",
+        "start"
+      ],
+      "terms": [
+        "begin / start"
+      ],
+      "koreanGloss": "시작하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"begin\" and \"start\" express a similar idea: 시작하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0152",
+      "relationType": "synonym",
+      "memberTerms": [
+        "end",
+        "finish"
+      ],
+      "terms": [
+        "end / finish"
+      ],
+      "koreanGloss": "끝내다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"end\" and \"finish\" express a similar idea: 끝내다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0153",
+      "relationType": "synonym",
+      "memberTerms": [
+        "help",
+        "assist"
+      ],
+      "terms": [
+        "help / assist"
+      ],
+      "koreanGloss": "돕다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"help\" and \"assist\" express a similar idea: 돕다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0154",
+      "relationType": "synonym",
+      "memberTerms": [
+        "ask",
+        "question"
+      ],
+      "terms": [
+        "ask / question"
+      ],
+      "koreanGloss": "묻다와 질문",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"ask\" and \"question\" express a similar idea: 묻다와 질문.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0155",
+      "relationType": "synonym",
+      "memberTerms": [
+        "answer",
+        "reply"
+      ],
+      "terms": [
+        "answer / reply"
+      ],
+      "koreanGloss": "대답하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"answer\" and \"reply\" express a similar idea: 대답하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0156",
+      "relationType": "synonym",
+      "memberTerms": [
+        "look",
+        "watch"
+      ],
+      "terms": [
+        "look / watch"
+      ],
+      "koreanGloss": "보다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"look\" and \"watch\" express a similar idea: 보다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0157",
+      "relationType": "synonym",
+      "memberTerms": [
+        "see",
+        "notice"
+      ],
+      "terms": [
+        "see / notice"
+      ],
+      "koreanGloss": "보다와 알아차리다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"see\" and \"notice\" express a similar idea: 보다와 알아차리다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0158",
+      "relationType": "synonym",
+      "memberTerms": [
+        "say",
+        "tell"
+      ],
+      "terms": [
+        "say / tell"
+      ],
+      "koreanGloss": "말하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"say\" and \"tell\" express a similar idea: 말하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0159",
+      "relationType": "synonym",
+      "memberTerms": [
+        "speak",
+        "talk"
+      ],
+      "terms": [
+        "speak / talk"
+      ],
+      "koreanGloss": "말하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"speak\" and \"talk\" express a similar idea: 말하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0160",
+      "relationType": "synonym",
+      "memberTerms": [
+        "choose",
+        "select"
+      ],
+      "terms": [
+        "choose / select"
+      ],
+      "koreanGloss": "고르다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"choose\" and \"select\" express a similar idea: 고르다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0161",
+      "relationType": "synonym",
+      "memberTerms": [
+        "buy",
+        "purchase"
+      ],
+      "terms": [
+        "buy / purchase"
+      ],
+      "koreanGloss": "사다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"buy\" and \"purchase\" express a similar idea: 사다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0162",
+      "relationType": "synonym",
+      "memberTerms": [
+        "get",
+        "receive"
+      ],
+      "terms": [
+        "get / receive"
+      ],
+      "koreanGloss": "받다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"get\" and \"receive\" express a similar idea: 받다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0163",
+      "relationType": "synonym",
+      "memberTerms": [
+        "give",
+        "offer"
+      ],
+      "terms": [
+        "give / offer"
+      ],
+      "koreanGloss": "주다와 제안하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"give\" and \"offer\" express a similar idea: 주다와 제안하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0164",
+      "relationType": "synonym",
+      "memberTerms": [
+        "make",
+        "create"
+      ],
+      "terms": [
+        "make / create"
+      ],
+      "koreanGloss": "만들다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"make\" and \"create\" express a similar idea: 만들다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0165",
+      "relationType": "synonym",
+      "memberTerms": [
+        "fix",
+        "repair"
+      ],
+      "terms": [
+        "fix / repair"
+      ],
+      "koreanGloss": "고치다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"fix\" and \"repair\" express a similar idea: 고치다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0166",
+      "relationType": "synonym",
+      "memberTerms": [
+        "change",
+        "alter"
+      ],
+      "terms": [
+        "change / alter"
+      ],
+      "koreanGloss": "바꾸다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"change\" and \"alter\" express a similar idea: 바꾸다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0167",
+      "relationType": "synonym",
+      "memberTerms": [
+        "use",
+        "employ"
+      ],
+      "terms": [
+        "use / employ"
+      ],
+      "koreanGloss": "사용하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"use\" and \"employ\" express a similar idea: 사용하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0168",
+      "relationType": "synonym",
+      "memberTerms": [
+        "show",
+        "display"
+      ],
+      "terms": [
+        "show / display"
+      ],
+      "koreanGloss": "보여 주다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"show\" and \"display\" express a similar idea: 보여 주다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0169",
+      "relationType": "synonym",
+      "memberTerms": [
+        "find",
+        "discover"
+      ],
+      "terms": [
+        "find / discover"
+      ],
+      "koreanGloss": "찾다와 발견하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"find\" and \"discover\" express a similar idea: 찾다와 발견하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0170",
+      "relationType": "synonym",
+      "memberTerms": [
+        "keep",
+        "save"
+      ],
+      "terms": [
+        "keep / save"
+      ],
+      "koreanGloss": "보관하다와 저장하다",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"keep\" and \"save\" express a similar idea: 보관하다와 저장하다.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0171",
+      "relationType": "synonym",
+      "memberTerms": [
+        "safe",
+        "secure"
+      ],
+      "terms": [
+        "safe / secure"
+      ],
+      "koreanGloss": "안전한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"safe\" and \"secure\" express a similar idea: 안전한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0172",
+      "relationType": "synonym",
+      "memberTerms": [
+        "dangerous",
+        "hazardous"
+      ],
+      "terms": [
+        "dangerous / hazardous"
+      ],
+      "koreanGloss": "위험한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"dangerous\" and \"hazardous\" express a similar idea: 위험한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0173",
+      "relationType": "synonym",
+      "memberTerms": [
+        "hard",
+        "difficult"
+      ],
+      "terms": [
+        "hard / difficult"
+      ],
+      "koreanGloss": "어려운",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"hard\" and \"difficult\" express a similar idea: 어려운.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0174",
+      "relationType": "synonym",
+      "memberTerms": [
+        "easy",
+        "simple"
+      ],
+      "terms": [
+        "easy / simple"
+      ],
+      "koreanGloss": "쉬운",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"easy\" and \"simple\" express a similar idea: 쉬운.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0175",
+      "relationType": "synonym",
+      "memberTerms": [
+        "quick",
+        "fast"
+      ],
+      "terms": [
+        "quick / fast"
+      ],
+      "koreanGloss": "빠른",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"quick\" and \"fast\" express a similar idea: 빠른.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0176",
+      "relationType": "synonym",
+      "memberTerms": [
+        "quiet",
+        "silent"
+      ],
+      "terms": [
+        "quiet / silent"
+      ],
+      "koreanGloss": "조용한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"quiet\" and \"silent\" express a similar idea: 조용한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0177",
+      "relationType": "synonym",
+      "memberTerms": [
+        "angry",
+        "blue"
+      ],
+      "terms": [
+        "angry / mad"
+      ],
+      "koreanGloss": "화난",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"angry\" and \"blue\" express a similar idea: 화난.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0178",
+      "relationType": "synonym",
+      "memberTerms": [
+        "happy",
+        "glad"
+      ],
+      "terms": [
+        "happy / glad"
+      ],
+      "koreanGloss": "기쁜",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"happy\" and \"glad\" express a similar idea: 기쁜.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0179",
+      "relationType": "synonym",
+      "memberTerms": [
+        "sad",
+        "mad"
+      ],
+      "terms": [
+        "sad / blue"
+      ],
+      "koreanGloss": "슬픈",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"sad\" and \"mad\" express a similar idea: 슬픈.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0180",
+      "relationType": "synonym",
+      "memberTerms": [
+        "smart",
+        "clever"
+      ],
+      "terms": [
+        "smart / clever"
+      ],
+      "koreanGloss": "영리한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"smart\" and \"clever\" express a similar idea: 영리한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0181",
+      "relationType": "synonym",
+      "memberTerms": [
+        "brave",
+        "bold"
+      ],
+      "terms": [
+        "brave / bold"
+      ],
+      "koreanGloss": "용감한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"brave\" and \"bold\" express a similar idea: 용감한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0182",
+      "relationType": "synonym",
+      "memberTerms": [
+        "kind",
+        "friendly"
+      ],
+      "terms": [
+        "kind / friendly"
+      ],
+      "koreanGloss": "친절한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"kind\" and \"friendly\" express a similar idea: 친절한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0183",
+      "relationType": "synonym",
+      "memberTerms": [
+        "famous",
+        "popular"
+      ],
+      "terms": [
+        "famous / popular"
+      ],
+      "koreanGloss": "유명한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"famous\" and \"popular\" express a similar idea: 유명한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0184",
+      "relationType": "synonym",
+      "memberTerms": [
+        "true",
+        "correct"
+      ],
+      "terms": [
+        "true / correct"
+      ],
+      "koreanGloss": "참인과 맞는",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"true\" and \"correct\" express a similar idea: 참인과 맞는.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0185",
+      "relationType": "synonym",
+      "memberTerms": [
+        "wrong",
+        "false"
+      ],
+      "terms": [
+        "wrong / false"
+      ],
+      "koreanGloss": "틀린",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"wrong\" and \"false\" express a similar idea: 틀린.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0186",
+      "relationType": "synonym",
+      "memberTerms": [
+        "important",
+        "significant"
+      ],
+      "terms": [
+        "important / significant"
+      ],
+      "koreanGloss": "중요한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"important\" and \"significant\" express a similar idea: 중요한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0187",
+      "relationType": "synonym",
+      "memberTerms": [
+        "clear",
+        "obvious"
+      ],
+      "terms": [
+        "clear / obvious"
+      ],
+      "koreanGloss": "분명한",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"clear\" and \"obvious\" express a similar idea: 분명한.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0188",
+      "relationType": "synonym",
+      "memberTerms": [
+        "near",
+        "close"
+      ],
+      "terms": [
+        "near / close"
+      ],
+      "koreanGloss": "가까운",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"near\" and \"close\" express a similar idea: 가까운.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0189",
+      "relationType": "synonym",
+      "memberTerms": [
+        "answer",
+        "solution"
+      ],
+      "terms": [
+        "answer / solution"
+      ],
+      "koreanGloss": "답과 해결책",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"answer\" and \"solution\" express a similar idea: 답과 해결책.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0190",
+      "relationType": "synonym",
+      "memberTerms": [
+        "idea",
+        "belief"
+      ],
+      "terms": [
+        "idea / belief"
+      ],
+      "koreanGloss": "생각",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"idea\" and \"belief\" express a similar idea: 생각.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0191",
+      "relationType": "synonym",
+      "memberTerms": [
+        "rule",
+        "law"
+      ],
+      "terms": [
+        "rule / law"
+      ],
+      "koreanGloss": "규칙과 법",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"rule\" and \"law\" express a similar idea: 규칙과 법.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0192",
+      "relationType": "synonym",
+      "memberTerms": [
+        "job",
+        "work"
+      ],
+      "terms": [
+        "job / work"
+      ],
+      "koreanGloss": "일",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"job\" and \"work\" express a similar idea: 일.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0193",
+      "relationType": "synonym",
+      "memberTerms": [
+        "trip",
+        "journey"
+      ],
+      "terms": [
+        "trip / journey"
+      ],
+      "koreanGloss": "여행",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"trip\" and \"journey\" express a similar idea: 여행.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0194",
+      "relationType": "synonym",
+      "memberTerms": [
+        "place",
+        "spot"
+      ],
+      "terms": [
+        "place / spot"
+      ],
+      "koreanGloss": "장소",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"place\" and \"spot\" express a similar idea: 장소.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0195",
+      "relationType": "synonym",
+      "memberTerms": [
+        "picture",
+        "image"
+      ],
+      "terms": [
+        "picture / image"
+      ],
+      "koreanGloss": "그림과 이미지",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"picture\" and \"image\" express a similar idea: 그림과 이미지.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0196",
+      "relationType": "synonym",
+      "memberTerms": [
+        "story",
+        "tale"
+      ],
+      "terms": [
+        "story / tale"
+      ],
+      "koreanGloss": "이야기",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"story\" and \"tale\" express a similar idea: 이야기.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0197",
+      "relationType": "synonym",
+      "memberTerms": [
+        "goal",
+        "aim"
+      ],
+      "terms": [
+        "goal / aim"
+      ],
+      "koreanGloss": "목표",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"goal\" and \"aim\" express a similar idea: 목표.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0198",
+      "relationType": "synonym",
+      "memberTerms": [
+        "method",
+        "way"
+      ],
+      "terms": [
+        "method / way"
+      ],
+      "koreanGloss": "방법",
+      "learningNote": "뜻이 가까워도 모든 문맥에서 완전히 바꾸어 쓸 수 있는 것은 아니므로 문장을 함께 확인합니다.",
+      "exampleSentence": "In this context, \"method\" and \"way\" express a similar idea: 방법.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0199",
+      "relationType": "idiom",
+      "memberTerms": [
+        "read"
+      ],
+      "terms": [
+        "read up on"
+      ],
+      "koreanGloss": "어떤 주제를 찾아 공부하다",
+      "learningNote": "표현 전체의 뜻을 문맥으로 익히며 낱말을 그대로 더하지 않도록 주의합니다.",
+      "exampleSentence": "Before the debate, I read up on renewable energy.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    },
+    {
+      "groupId": "wr-0200",
+      "relationType": "collocation",
+      "memberTerms": [
+        "have"
+      ],
+      "terms": [
+        "have an impact"
+      ],
+      "koreanGloss": "영향을 미치다",
+      "learningNote": "함께 자주 쓰이는 자연스러운 단어 결합이므로 예문 속에서 통째로 익힙니다.",
+      "exampleSentence": "Small acts can have an impact on our school community.",
+      "sourceRefs": [
+        "word-relations-authored-content-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "word-relations-authored-content-v1"
+        ],
+        "example": [
+          "word-relations-authored-content-v1"
+        ],
+        "metadata": [
+          "word-relations-authored-content-v1"
+        ]
+      }
+    }
+  ]
+}

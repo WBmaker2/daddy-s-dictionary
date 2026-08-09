@@ -6,7 +6,7 @@ export { validateAliasPayload };
 
 export const RELATIONS = new Set(["inflection", "derivation", "explicit-form", "related-form"]);
 export const VERIFICATION_CLASSES = new Set(["official", "dictionary-verified", "product-policy"]);
-const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy"]);
+const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy", "learning-extension"]);
 const PERMISSION_EVIDENCE_TYPES = new Set(["public-url", "repository-record"]);
 const SOURCE_CLASS_BY_VERIFICATION = {
   official: "official-curriculum",

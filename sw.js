@@ -43,6 +43,9 @@ const OPTIONAL_ASSET_SOURCE_PATHS = [
   "./data/textbook-words.json",
   "./data/supplemental-words.json",
   "./data/textbook-expressions.json",
+  "./data/learning-extension-words.json",
+  "./data/subject-reading-words.json",
+  "./data/word-relations.json",
   "./data/example-sentences.json"
 ];
 function versionAsset(pathname) {

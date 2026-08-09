@@ -442,3 +442,33 @@ test("malformed supplied source registry is optional-invalid and keeps coverage 
   assert.equal(result.metadata.coverageStatus, "unavailable");
   assert(reports.some((report) => report.path === "./data/source-registry.json"));
 });
+
+test("explicitly unavailable coverage does not look like a failed optional load", async () => {
+  const reports = [];
+  const unavailableCoverage = {
+    schemaVersion: 1,
+    scopes: [{ status: "unavailable", artifacts: [], coverage: [], termInventory: [] }]
+  };
+  const emptySchoolCore = {
+    schemaVersion: 1,
+    policyVersion: "school-core-v1",
+    stats: { total: 0, elementary: 0, middle: 0 },
+    words: []
+  };
+  const result = await loadDictionaryData({
+    files: SCHOOL_CORE_FILES,
+    loadFile: async (path) => {
+      if (path === "./data/words.json") return createBaseDictionary();
+      if (path === "./data/supplemental-words.json" || path === "./data/textbook-expressions.json") return { stats: {}, words: [] };
+      if (path === "./data/example-sentences.json") return { items: [] };
+      if (path === "./data/school-core-words.json") return emptySchoolCore;
+      if (path === "./data/source-registry.json") return { schemaVersion: 1, sources: [], artifacts: [] };
+      if (path === "./data/coverage-manifest.json") return unavailableCoverage;
+      return null;
+    },
+    onOptionalError: (report) => reports.push(report)
+  });
+
+  assert.equal(result.metadata.coverageStatus, "unavailable");
+  assert.equal(reports.some((report) => report.path === "./data/coverage-manifest.json"), false);
+});

@@ -101,6 +101,9 @@ function createTemplateContentNodeMap(overrides = {}) {
     ".speak-button": createNode("speak-button"),
     ".check-button": createNode("check-button"),
     ".feedback-text": createNode("feedback-text"),
+    ".relation-details": createNode("relation-details"),
+    ".relation-count": createNode("relation-count"),
+    ".relation-list": createNode("relation-list"),
     ...overrides
   };
 }

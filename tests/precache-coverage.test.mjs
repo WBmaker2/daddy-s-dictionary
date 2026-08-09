@@ -99,6 +99,14 @@ test("service worker required precache covers offline dictionary data and runtim
   assert.equal(requiredSet.has("./data/textbook-words.json"), false);
   assert.equal(requiredSet.has("./data/school-core-words.json"), true);
   assert.equal(requiredSet.has("./data/source-registry.json"), true);
+  const optionalSet = new Set(readPrecacheAssetPaths({ outputDirectory: ROOT }).optional.map(assetWithoutQuery));
+  for (const asset of [
+    "./data/learning-extension-words.json",
+    "./data/subject-reading-words.json",
+    "./data/word-relations.json"
+  ]) {
+    assert.equal(optionalSet.has(asset), true, `${asset} must be optional-pre-cached`);
+  }
 });
 
 test("built precache assets are copied and pinned to one release version", () => {
@@ -121,6 +129,8 @@ test("built precache assets are copied and pinned to one release version", () =>
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/textbook-words.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/school-core-words.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "data/source-registry.json")), true);
+  assert.equal(fs.existsSync(path.join(outputDirectory, "data/subject-reading-words.json")), true);
+  assert.equal(fs.existsSync(path.join(outputDirectory, "data/word-relations.json")), true);
   assert.equal(fs.existsSync(path.join(outputDirectory, "styles/coverage.css")), true);
 });
 

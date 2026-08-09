@@ -10,6 +10,9 @@ import {
 } from "./base-data-validation.mjs";
 import { buildExampleCoverage, normalizeExampleCoverageThresholds, validateExampleCoverage, validateExamplePayload } from "./example-data-validation.mjs";
 import { buildRequiredSchoolCoreLookup, normalizeSchoolCoreTerm, validateSchoolCorePayload, validateSchoolCoreWordsPayload } from "./school-core-vocabulary.mjs";
+import { validateLearningExtensionPayload } from "./learning-extension-validation.mjs";
+import { validateSubjectReadingPayload } from "./subject-reading-validation.mjs";
+import { validateWordRelationsPayload } from "./word-relations-validation.mjs";
 
 export { DEFAULT_EXPECTED_STATS, DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS };
 
@@ -61,7 +64,7 @@ function buildTextbookScopeCoverage({ coverageManifest, coverageValidation }) {
   };
 }
 
-function summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore, schoolCoreInventory, exampleSentences, coverageManifest, exampleCoverage = null, aliasValidation = null, coverageValidation = null, mergedWords = [] }) {
+function summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore, schoolCoreInventory, learningExtension, subjectReading, wordRelations, exampleSentences, coverageManifest, exampleCoverage = null, aliasValidation = null, coverageValidation = null, mergedWords = [] }) {
   return {
     base: base?.stats ?? null,
     supplemental: supplemental?.stats ?? null,
@@ -72,7 +75,13 @@ function summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore,
     textbookScopeCoverage: buildTextbookScopeCoverage({ coverageManifest, coverageValidation }),
     aliasCoverage: aliasValidation?.summary ?? null,
     coverage: coverageValidation?.summary ?? null,
-    mergedTotal: (base?.stats?.total ?? 0) + (supplemental?.stats?.total ?? 0) + (textbookExpressions?.stats?.total ?? 0) + (schoolCore?.stats?.newRecords ?? 0)
+    learningExtension: learningExtension?.stats ?? null,
+    subjectReading: subjectReading?.stats ?? null,
+    wordRelations: wordRelations?.stats ?? null,
+    mergedTotal: (base?.stats?.total ?? 0) + (supplemental?.stats?.total ?? 0) + (textbookExpressions?.stats?.total ?? 0) + (schoolCore?.stats?.newRecords ?? 0),
+    learningExtensionTotal: learningExtension?.stats?.total ?? 0,
+    subjectReadingTotal: subjectReading?.stats?.total ?? 0,
+    wordRelationsTotal: wordRelations?.stats?.total ?? 0
   };
 }
 
@@ -110,6 +119,9 @@ export function validateDataSet(dataSet, options = {}) {
   const sourceRegistry = dataSet?.sourceRegistry ?? null;
   const textbookWords = dataSet?.textbookWords ?? null;
   const schoolCore = dataSet?.schoolCore ?? null;
+  const learningExtension = dataSet?.learningExtension ?? null;
+  const subjectReading = dataSet?.subjectReading ?? null;
+  const wordRelations = dataSet?.wordRelations ?? null;
   const schoolCoreInventory = dataSet?.schoolCoreInventory ?? null;
   const validationRoot = options.rootDir ?? dataSet?.rootDir ?? process.cwd();
   const snapshotPath = path.join(validationRoot, "tests", "fixtures", "canonical-id-snapshot.json");
@@ -118,6 +130,8 @@ export function validateDataSet(dataSet, options = {}) {
   if (!base) errors.push("base dataset is required");
   if (!schoolCore) errors.push("school-core dataset is required in all validation modes");
   if (!schoolCoreInventory) errors.push("school-core inventory is required in all validation modes");
+  if (!subjectReading) errors.push("subject-reading dataset is required in all validation modes");
+  if (!wordRelations) errors.push("word-relations dataset is required in all validation modes");
   if (mode === "strict") {
     if (!supplemental) errors.push("supplemental dataset is required in strict mode");
     if (!textbookExpressions) errors.push("textbook-expressions dataset is required in strict mode");
@@ -177,6 +191,34 @@ export function validateDataSet(dataSet, options = {}) {
     if (schoolCore.stats?.total !== required.size) errors.push(`school-core stats.total expected inventory ${required.size}, got ${schoolCore.stats?.total}`);
     for (const level of ["elementary", "middle"]) if (schoolCore.stats?.[level] !== expectedLevels[level] || actualLevels[level] !== expectedLevels[level]) errors.push(`school-core stats.${level} expected inventory ${expectedLevels[level]}, got ${schoolCore.stats?.[level]}`);
   }
+  if (learningExtension) {
+    const extensionValidation = validateLearningExtensionPayload(learningExtension, {
+      registry: sourceRegistry,
+      existingWords: mergedWords,
+      rootDir: validationRoot
+    });
+    errors.push(...extensionValidation.errors);
+    validateExpectedStats(learningExtension.stats, expectedStats.learningExtension, errors, "learning-extension");
+  }
+  if (subjectReading) {
+    const subjectValidation = validateSubjectReadingPayload(subjectReading, {
+      registry: sourceRegistry,
+      existingWords: [...mergedWords, ...(learningExtension?.words ?? [])],
+      rootDir: validationRoot
+    });
+    errors.push(...subjectValidation.errors);
+    validateExpectedStats(subjectReading.stats, expectedStats.subjectReading, errors, "subject-reading");
+  }
+  if (wordRelations) {
+    const relationValidation = validateWordRelationsPayload(wordRelations, {
+      registry: sourceRegistry,
+      existingWords: [...mergedWords, ...(learningExtension?.words ?? []), ...(subjectReading?.words ?? [])],
+      rootDir: validationRoot,
+      allowUnknownMemberIds: mode === "partial" && [supplemental, textbookExpressions, learningExtension, subjectReading].some((payload) => !payload)
+    });
+    errors.push(...relationValidation.errors);
+    validateExpectedStats(wordRelations.stats, expectedStats.wordRelations, errors, "word-relations");
+  }
   if (mode === "strict" && canonicalSnapshot) errors.push(...validateCanonicalIdSnapshot(mergedWords, canonicalSnapshot));
   const knownWordCategoriesById = new Map(); const seenWordIds = new Set();
   for (const word of mergedWords) {
@@ -198,5 +240,5 @@ export function validateDataSet(dataSet, options = {}) {
     errors.push(...aliasValidation.errors, ...coverageValidation.errors);
     if (expectedStats.textbookWords && textbookWords) validateExpectedStats(textbookWords.stats, expectedStats.textbookWords, errors, "textbook-words");
   }
-  return { ok: errors.length === 0, errors, summary: summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore, schoolCoreInventory, exampleSentences, exampleCoverage, aliasValidation, coverageValidation, mergedWords, coverageManifest }), aliasValidation, coverageValidation };
+  return { ok: errors.length === 0, errors, summary: summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore, schoolCoreInventory, learningExtension, subjectReading, wordRelations, exampleSentences, exampleCoverage, aliasValidation, coverageValidation, mergedWords, coverageManifest }), aliasValidation, coverageValidation };
 }

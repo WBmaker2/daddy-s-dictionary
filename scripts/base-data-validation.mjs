@@ -11,7 +11,10 @@ export const DATASET_CONFIG = {
   coverageManifest: { filename: "coverage-manifest.json", label: "coverage-manifest", required: false },
   sourceRegistry: { filename: "source-registry.json", label: "source-registry", required: false },
   textbookWords: { filename: "textbook-words.json", label: "textbook-words", required: false },
-  schoolCore: { filename: "school-core-words.json", label: "school-core", required: true }
+  schoolCore: { filename: "school-core-words.json", label: "school-core", required: true },
+  learningExtension: { filename: "learning-extension-words.json", label: "learning-extension", required: true },
+  subjectReading: { filename: "subject-reading-words.json", label: "subject-reading", required: true },
+  wordRelations: { filename: "word-relations.json", label: "word-relations", required: true, allowedCategories: new Set() }
 };
 export const MERGED_CATEGORY_KEYS = new Set([
   ...DATASET_CONFIG.base.allowedCategories,
@@ -24,7 +27,10 @@ export const DEFAULT_EXPECTED_STATS = {
   supplemental: { total: 407, supplemental: 407 },
   textbookExpressions: { total: 82, "elementary-expressions": 50, "middle-expressions": 32 },
   exampleSentences: { total: 3516, elementary: 800, middle: 1227, high: 1000, supplemental: 407, "elementary-expressions": 50, "middle-expressions": 32 },
-  textbookWords: { total: 0, textbook: 0 }
+  textbookWords: { total: 0, textbook: 0 },
+  learningExtension: { total: 500, "learning-extension": 500 },
+  subjectReading: { total: 500, "subject-reading": 500, science: 100, society: 100, math: 100, arts: 100, digital: 100 },
+  wordRelations: { total: 200, idiom: 50, collocation: 50, derivative: 50, synonym: 50 }
 };
 export const DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS = { base: 1, supplemental: 1, textbookExpressions: 1, schoolCore: 1 };
 

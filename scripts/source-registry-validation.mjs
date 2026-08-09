@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 
 const HEX_SHA256 = /^[a-f0-9]{64}$/;
 const PERMISSION_EVIDENCE_TYPES = new Set(["public-url", "repository-record"]);
-const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy", "textbook"]);
+const SOURCE_CLASSES = new Set(["official-curriculum", "dictionary", "product-policy", "textbook", "learning-extension"]);
 
 export function sha256(bytes) {
   return createHash("sha256").update(bytes).digest("hex");

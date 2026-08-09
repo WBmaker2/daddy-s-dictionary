@@ -643,8 +643,75 @@ select {
   color: #4b5143;
 }
 
+.category-badge[data-category="learning-extension"] {
+  background: #dcefeb;
+  color: #17645c;
+}
+
+.category-badge[data-category="subject-reading"] {
+  background: #e8e8f5;
+  color: #4e4d78;
+}
+
+.learning-extension-badge {
+  background: #e8f4f0;
+  color: #17645c;
+}
+
+.subject-reading-badge {
+  background: #efeffa;
+  color: #4e4d78;
+}
+
+.relation-badge {
+  background: #fff0d8;
+  color: #8a5b18;
+}
+
 .meaning-group {
   margin-top: 18px;
+}
+
+.relation-details {
+  margin-top: 18px;
+  border: 1px solid rgba(138, 91, 24, 0.18);
+  border-radius: 16px;
+  background: #fffaf1;
+}
+
+.relation-details summary {
+  cursor: pointer;
+  padding: 12px 14px;
+  color: #765016;
+  font-weight: 700;
+}
+
+.relation-count {
+  margin-left: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.relation-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0 14px 14px 32px;
+  color: var(--muted);
+}
+
+.relation-item {
+  display: grid;
+  gap: 3px;
+  line-height: 1.5;
+}
+
+.relation-item strong {
+  color: var(--ink);
+}
+
+.relation-item q {
+  color: #765016;
 }
 
 .meaning-group h3 {
@@ -921,6 +988,10 @@ select {
 }
 
 @media (max-width: 360px) {
+  .hero-copy {
+    gap: 5px;
+  }
+
   .eyebrow {
     max-width: calc(100% - 64px);
   }
