@@ -75,6 +75,22 @@ test("coverage validation rejects a non-array registry sources field without thr
   });
 });
 
+test("coverage validation returns structured errors for a non-array registry sources field", () => {
+  let result;
+  assert.doesNotThrow(() => {
+    result = validateCoverageData({
+      manifest: { schemaVersion: 1, scopes: [] },
+      registry: { sources: "bad", artifacts: "bad" },
+      textbook: { schemaVersion: 1, stats: { total: 0, textbook: 0 }, words: [] },
+      words: []
+    });
+  });
+  assert.equal(result.ok, false);
+  assert(Array.isArray(result.errors));
+  assert(result.errors.some((error) => /source registry: sources must be an array/i.test(error)));
+  assert.equal(result.errors.some((error) => /TypeError|Cannot read properties|is not a function/i.test(error)), false);
+});
+
 test("textbook words cannot collide with canonical normalized terms", () => {
   const result = validateCoverageData({
     manifest: { schemaVersion: 1, scopes: [] },

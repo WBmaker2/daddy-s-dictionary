@@ -13,7 +13,7 @@ function validateTextbook(textbook, words, registry, errors) {
   const ids = new Set(validCanonicalWords.map((word) => word.id));
   const canonicalTerms = new Set(validCanonicalWords.map((word) => normalizeAlias(word.word)).filter(Boolean));
   const terms = new Set();
-  const sourceById = new Map((registry?.sources ?? [])
+  const sourceById = new Map((Array.isArray(registry?.sources) ? registry.sources : [])
     .filter((source) => source && typeof source === "object" && !Array.isArray(source))
     .map((source) => [source.registryId ?? source.id, source]));
   const requireNonEmptyArray = (entry, field, values) => {
@@ -89,7 +89,7 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
   if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry: hasMalformedSources ? null : registry }).errors);
   if (manifest && registryIsObject && !hasMalformedSources && Array.isArray(registry.sources)) errors.push(...validateManifestSources(manifest.sources, registry, errors));
   if (manifest && registryIsObject && Array.isArray(registry.sources) && !hasMalformedSources) {
-    const registeredArtifacts = new Map((registry.artifacts ?? [])
+    const registeredArtifacts = new Map((Array.isArray(registry.artifacts) ? registry.artifacts : [])
       .filter((artifact) => artifact && typeof artifact === "object" && !Array.isArray(artifact))
       .map((artifact) => [artifact.artifactId, artifact]));
     for (const scope of manifest.scopes ?? []) {
@@ -146,10 +146,10 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
 function validateManifestSources(manifestSources, registry) {
   const errors = [];
   if (!Array.isArray(manifestSources)) return errors;
-  const registrySources = new Map((registry.sources ?? [])
+  const registrySources = new Map((Array.isArray(registry?.sources) ? registry.sources : [])
     .filter((source) => source && typeof source === "object" && !Array.isArray(source))
     .map((source) => [source.registryId ?? source.id, source]));
-  const artifacts = new Map((registry.artifacts ?? [])
+  const artifacts = new Map((Array.isArray(registry?.artifacts) ? registry.artifacts : [])
     .filter((artifact) => artifact && typeof artifact === "object" && !Array.isArray(artifact))
     .map((artifact) => [artifact.artifactId, artifact]));
   const comparableFields = ["sourceClass", "url", "licenseStatus", "approvedFor", "permissionEvidence", "name", "title"];
