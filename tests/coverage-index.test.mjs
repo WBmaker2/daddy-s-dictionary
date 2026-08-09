@@ -12,7 +12,7 @@ const source = {
   sourceClass: "textbook",
   licenseStatus: "verified",
   approvedFor: ["word"],
-  permissionEvidence: { type: "test", ref: "fixture" }
+  permissionEvidence: { type: "public-url", ref: "https://example.invalid/textbook" }
 };
 const registry = {
   schemaVersion: 1,
@@ -51,6 +51,30 @@ test("coverage index rejects verified product-policy evidence as textbook covera
   assert.equal(findCoverageForWord(index, word), null);
   assert(index.errors.some((error) => /source is not verified/i.test(error)));
 });
+
+for (const [label, change] of [
+  ["missing approvedFor", (activeSource) => { delete activeSource.approvedFor; }],
+  ["empty approvedFor", (activeSource) => { activeSource.approvedFor = []; }],
+  ["missing permissionEvidence", (activeSource) => { delete activeSource.permissionEvidence; }],
+  ["invalid permissionEvidence type", (activeSource) => { activeSource.permissionEvidence.type = "test"; }],
+  ["empty permissionEvidence ref", (activeSource) => { activeSource.permissionEvidence.ref = ""; }],
+  ["missing gradeRefs", (payload) => { delete payload.scopes[0].gradeRefs; }],
+  ["empty gradeRefs", (payload) => { payload.scopes[0].gradeRefs = []; }],
+  ["missing schoolLevels", (payload) => { delete payload.scopes[0].schoolLevels; }],
+  ["empty schoolLevels", (payload) => { payload.scopes[0].schoolLevels = []; }]
+]) {
+  test(`coverage index rejects ${label} provenance metadata`, () => {
+    const payload = structuredClone(manifest);
+    const activeRegistry = structuredClone(registry);
+    if (label.includes("approved") || label.includes("permission")) change(activeRegistry.sources[0]);
+    else change(payload);
+    const index = buildCoverageIndex({ manifest: payload, registry: activeRegistry, words: [word] });
+
+    assert.equal(index.valid, false);
+    assert.deepEqual(index.entries, []);
+    assert.equal(findCoverageForWord(index, word), null);
+  });
+}
 
 test("coverage index builder fails closed for malformed registry collections", () => {
   for (const malformedRegistry of [
