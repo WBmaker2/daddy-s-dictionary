@@ -44,7 +44,8 @@ test("coverage index builder fails closed for malformed registry collections", (
   for (const malformedRegistry of [
     { ...registry, sources: {} },
     { ...registry, artifacts: {} },
-    { ...registry, sources: null, artifacts: null }
+    { ...registry, sources: null, artifacts: null },
+    { ...registry, sources: [null, source], artifacts: [null, ...registry.artifacts] }
   ]) {
     assert.doesNotThrow(() => {
       const index = buildCoverageIndex({ manifest, registry: malformedRegistry, words: [word] });
