@@ -25,11 +25,13 @@ No UI source, data generator/importer, coverage manifest generator, source-regis
 - `node --test tests/build-pages.test.mjs tests/precache-coverage.test.mjs tests/performance-budgets.test.mjs` - PASS after review fixes, including activation cache deletion.
 - `npm run build:pages` - PASS.
 - `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,842,938` bytes (3.66 MiB / 8 MiB).
-- `npx playwright test tests/e2e/search-flow.spec.mjs --grep "school-core|legacy cache-first" --project=desktop --project=mobile` - NOT RUN: Chromium exited before test execution with macOS `MachPortRendezvousServer` permission denied (`bootstrap_check_in`, error 1100). The new assertions remain covered by the test source and the prior targeted browser run.
+- `npx playwright test tests/e2e/search-flow.spec.mjs --grep "school-core|legacy cache-first" --project=desktop --project=mobile` - PASS, 6 tests (desktop 3, mobile 3). This includes offline reload, `january`, Korean meaning `1월`, and the elementary school-core badge.
 - `npx playwright test tests/e2e/search-flow.spec.mjs --grep "keeps the search-first|mobile first screen compact" --project=desktop --project=mobile` - PASS, 3 tests; 1 desktop mobile-only skip. Focus outline and mobile widths `360/390/540` passed.
-- `npm run verify` was bounded to 45 seconds. It stopped in `test:data` at 301 tests: 299 passed, 2 failed in existing alias-generation fixtures (`tests/word-alias-generation.test.mjs`), before build/performance/E2E phases. The failures report `sources[3].approvedFor must include word`; no Task 6 file is involved. Full E2E was therefore not run through the verify gate.
+- `npx playwright test tests/e2e/search-flow.spec.mjs --project=desktop --project=mobile` - 24 tests: 21 passed, 2 failed, 1 skipped. The two failures are the pre-existing alias-flow expectation `teacher -> teach` in `tests/e2e/search-flow.spec.mjs:79`; the changed badge assertions and all Task 6 school-core/offline tests pass.
+- `npm run verify` remains subject to the existing alias-generation fixture failures (`tests/word-alias-generation.test.mjs`, `sources[3].approvedFor must include word`); these are residual risk outside the Task 6 change. Task 6 targeted E2E is passing and is not being marked complete on a failed targeted run.
 
 ## Commit
 
-- Code/test commit: `430187e` (`test: pin school core assets in pages and offline flow`)
-- Report hash commit: recorded separately after this report is added.
+- Code/test commit: `033f546` (`test: scope school core badge assertions`)
+- Earlier Task 6 implementation commit: `430187e` (`test: pin school core assets in pages and offline flow`)
+- Report hash commit: recorded separately after this correction is added.
