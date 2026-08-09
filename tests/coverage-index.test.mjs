@@ -28,6 +28,7 @@ const manifest = {
     gradeRefs: ["4"],
     publisher: "Test publisher",
     textbookRefs: ["Test book"],
+    revisionYear: 2022,
     artifacts: [{ artifactId: "artifact-1", scopeId: "grade-4", registryId: source.registryId, ...hashes }],
     coverage: [{ artifactId: "artifact-1", scopeId: "grade-4", canonicalId: 3490, term: "January", status: "verified", ...hashes }]
   }]
@@ -95,7 +96,14 @@ for (const [label, change] of [
   ["missing schoolLevels", (payload) => { delete payload.scopes[0].schoolLevels; }],
   ["empty schoolLevels", (payload) => { payload.scopes[0].schoolLevels = []; }],
   ["non-string schoolLevels", (payload) => { payload.scopes[0].schoolLevels = ["elementary", 4]; }],
-  ["non-string gradeRefs", (payload) => { payload.scopes[0].gradeRefs = [4]; }]
+  ["non-string gradeRefs", (payload) => { payload.scopes[0].gradeRefs = [4]; }],
+  ["invalid school level", (payload) => { payload.scopes[0].schoolLevels = ["high"]; }],
+  ["invalid grade reference", (payload) => { payload.scopes[0].gradeRefs = ["10"]; }],
+  ["missing publisher", (payload) => { delete payload.scopes[0].publisher; }],
+  ["missing textbookRefs", (payload) => { delete payload.scopes[0].textbookRefs; }],
+  ["missing revisionYear", (payload) => { delete payload.scopes[0].revisionYear; }],
+  ["invalid revisionYear", (payload) => { payload.scopes[0].revisionYear = 0; }],
+  ["non-integer revisionYear", (payload) => { payload.scopes[0].revisionYear = 2022.5; }]
 ]) {
   test(`coverage index rejects ${label} provenance metadata`, () => {
     const payload = structuredClone(manifest);
