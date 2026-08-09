@@ -76,8 +76,8 @@ test("shows canonical cards and one alias match note", async ({ page }) => {
   await expect(page.locator(".match-note").first()).toContainText("검색한 형태: is · 대표형: be");
 
   await searchInput.fill("teacher");
-  await expect(page.locator(".word-title").first()).toHaveText("teach");
-  await expect(page.locator(".match-note").first()).toHaveText("검색한 형태: teacher · 대표형: teach");
+  await expect(page.locator(".word-title").first()).toHaveText("teacher");
+  await expect(page.locator(".result-card").first().locator(".match-note")).toHaveCount(0);
 
   await searchInput.fill("student");
   await expect(page.locator(".word-title").first()).toHaveText("study");

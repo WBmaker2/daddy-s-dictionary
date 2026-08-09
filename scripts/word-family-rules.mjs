@@ -94,7 +94,7 @@ export function validateAliasOverrides(overrides, { words, sources }) {
   const errors = [];
   const canonicalLookup = buildCanonicalLookup(words);
   const referencedSourceIds = (overrides ?? []).flatMap((entry) => entry.sourceRefs ?? []);
-  const sourceValidation = validateSourceRegistry(sources, { referencedSourceIds, requireWordApproval: true });
+  const sourceValidation = validateSourceRegistry(sources, { referencedSourceIds });
   errors.push(...sourceValidation.errors);
   const sourceIds = new Set(sourceValidation.sourceById.keys());
   for (const [index, entry] of (overrides ?? []).entries()) {

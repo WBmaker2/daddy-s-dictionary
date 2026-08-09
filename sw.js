@@ -23,6 +23,7 @@ const REQUIRED_ASSET_PATHS = [
   "./lib/dictionary-runtime-metadata.js",
   "./lib/coverage-summary.js",
   "./lib/coverage-index.js",
+  "./lib/dictionary-payload-validation.js",
   "./lib/dictionary-logic.js",
   "./lib/load-recovery.js",
   "./lib/live-announcer.js",

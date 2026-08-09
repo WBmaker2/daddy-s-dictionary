@@ -5,6 +5,7 @@ import path from "node:path";
 
 import { validateWordFamilyData } from "../scripts/word-family-validation.mjs";
 import { buildMergedWords } from "../scripts/base-data-validation.mjs";
+import { validateAliasOverrides } from "../scripts/word-family-rules.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
@@ -30,6 +31,18 @@ test("checked-in alias payload has immutable canonical IDs and distinct verifica
     "dictionary-verified": 2,
     "product-policy": 0
   });
+});
+
+test("unreferenced content-only sources do not require word approval", () => {
+  const registry = readJson("data/source-registry.json");
+  const overrides = readJson("data/word-family-overrides.json");
+  const result = validateAliasOverrides(overrides, {
+    words: readJson("data/words.json").words,
+    sources: registry.sources
+  });
+
+  assert.equal(registry.sources.find((source) => source.id === "school-core-authored-content-v1").approvedFor.includes("word"), false);
+  assert.deepEqual(result.errors, []);
 });
 
 test("alias validation rejects schema, collision, and canonical ID tampering", () => {

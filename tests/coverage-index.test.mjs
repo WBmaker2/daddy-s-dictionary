@@ -9,6 +9,7 @@ const hashes = {
 };
 const source = {
   registryId: "textbook-source",
+  sourceClass: "textbook",
   licenseStatus: "verified",
   approvedFor: ["word"],
   permissionEvidence: { type: "test", ref: "fixture" }
@@ -38,6 +39,17 @@ test("coverage index returns verified evidence by canonical id and normalized te
   assert.equal(index.valid, true);
   assert.equal(findCoverageForWord(index, word).scopeId, "grade-4");
   assert.equal(findCoverageForWord(index, { id: 99, word: "JANUARY" }).scopeId, "grade-4");
+});
+
+test("coverage index rejects verified product-policy evidence as textbook coverage", () => {
+  const policyRegistry = structuredClone(registry);
+  policyRegistry.sources[0].sourceClass = "product-policy";
+  const index = buildCoverageIndex({ manifest, registry: policyRegistry, words: [word] });
+
+  assert.equal(index.valid, false);
+  assert.deepEqual(index.entries, []);
+  assert.equal(findCoverageForWord(index, word), null);
+  assert(index.errors.some((error) => /source is not verified/i.test(error)));
 });
 
 test("coverage index builder fails closed for malformed registry collections", () => {

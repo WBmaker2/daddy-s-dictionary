@@ -123,6 +123,59 @@ test("loadDictionaryData merges dictionaries and example sentences with injected
   );
 });
 
+test("school-core merge preserves one runtime record per canonical ID", async () => {
+  const baseDictionary = {
+    generatedAt: "2026-01-01T00:00:00Z",
+    sources: ["base"],
+    stats: { elementary: 2, middle: 1 },
+    words: [
+      createWord({ id: 1357, word: "hunger", forms: ["hunger", "hungry"] }),
+      createWord({ id: 2570, word: "study", forms: ["study", "student"] }),
+      createWord({ id: 2731, word: "tire", forms: ["tire", "tired"] })
+    ]
+  };
+  const schoolCoreWords = [
+    [1357, "hungry"],
+    [2570, "student"],
+    [2731, "tired"]
+  ].map(([id, word]) => createWord({
+    id,
+    word,
+    forms: ["hunger", "hungry"],
+    schoolCoreLevels: ["elementary", "middle"],
+    gradeRefs: ["3"],
+    domain: "classroom",
+    sourceRefs: ["school-core-policy-v1"],
+    contentSourceRefs: {
+      meaning: ["school-core-policy-v1"],
+      pronunciation: ["school-core-policy-v1"],
+      example: ["school-core-policy-v1"]
+    }
+  }));
+  const corePayload = {
+    schemaVersion: 1,
+    policyVersion: "school-core-v1",
+    stats: { total: schoolCoreWords.length, elementary: schoolCoreWords.length, middle: schoolCoreWords.length },
+    words: schoolCoreWords
+  };
+  const { dictionary } = await loadDictionaryData({
+    files: SCHOOL_CORE_FILES,
+    loadFile: async (path) => {
+      if (path === "./data/words.json") return baseDictionary;
+      if (path === "./data/school-core-words.json") return corePayload;
+      if (path === "./data/source-registry.json") return { sources: [], artifacts: [] };
+      if (path === "./data/example-sentences.json") return { items: [] };
+      return { stats: {}, words: [] };
+    }
+  });
+
+  const recordsById = new Map();
+  for (const word of dictionary.words) recordsById.set(word.id, (recordsById.get(word.id) ?? 0) + 1);
+  assert.deepEqual([...recordsById.entries()], [[1357, 1], [2570, 1], [2731, 1]]);
+  assert.deepEqual(dictionary.words.map((word) => word.word), ["hunger", "study", "tire"]);
+  assert(dictionary.words.every((word) => word.schoolCoreLevels?.includes("elementary")));
+});
+
 test("loadDictionaryData propagates required base file load failure", async () => {
   await assert.rejects(
     loadDictionaryData({
