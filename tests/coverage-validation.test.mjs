@@ -36,6 +36,25 @@ test("checked-in unavailable coverage manifest and textbook category shape pass 
   assert.equal(result.summary.textbookTotal, 0);
 });
 
+test("coverage validation reports null and string registry sources without throwing", () => {
+  const registry = readJson("data/source-registry.json");
+  registry.sources = [null, "not-a-source", ...registry.sources];
+
+  assert.doesNotThrow(() => {
+    const result = validateCoverageData({
+      rootDir: ROOT,
+      manifest: readJson("data/coverage-manifest.json"),
+      registry,
+      textbook: readJson("data/textbook-words.json"),
+      words: readJson("data/words.json").words
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => /source registry: sources\[0\] must be an object/i.test(error)));
+    assert(result.errors.some((error) => /source registry: sources\[1\] must be an object/i.test(error)));
+    assert.equal(result.errors.some((error) => /TypeError|Cannot read properties/i.test(error)), false);
+  });
+});
+
 test("textbook words cannot collide with canonical normalized terms", () => {
   const result = validateCoverageData({
     manifest: { schemaVersion: 1, scopes: [] },

@@ -13,7 +13,9 @@ function validateTextbook(textbook, words, registry, errors) {
   const ids = new Set(validCanonicalWords.map((word) => word.id));
   const canonicalTerms = new Set(validCanonicalWords.map((word) => normalizeAlias(word.word)).filter(Boolean));
   const terms = new Set();
-  const sourceById = new Map((registry?.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
+  const sourceById = new Map((registry?.sources ?? [])
+    .filter((source) => source && typeof source === "object" && !Array.isArray(source))
+    .map((source) => [source.registryId ?? source.id, source]));
   const requireNonEmptyArray = (entry, field, values) => {
     if (!Array.isArray(values) || values.length === 0 || values.some((value) => typeof value !== "string" || !value.trim())) {
       errors.push(`textbook entry ${entry.id} ${field} must be non-empty`);
@@ -61,14 +63,28 @@ function validateTextbook(textbook, words, registry, errors) {
 
 export function validateCoverageData({ rootDir = process.cwd(), manifest, registry = null, textbook = null, words = [] } = {}) {
   const errors = [];
+  let hasMalformedSources = false;
   if (registry) {
-    try { validateRegistry(registry, { rootDir }); } catch (error) { errors.push(`source registry: ${error.message}`); }
+    const malformedSources = Array.isArray(registry.sources)
+      ? registry.sources
+        .map((source, index) => ({ source, index }))
+        .filter(({ source }) => !source || typeof source !== "object" || Array.isArray(source))
+      : [];
+    for (const { index } of malformedSources) {
+      errors.push(`source registry: sources[${index}] must be an object`);
+    }
+    hasMalformedSources = malformedSources.length > 0;
+    if (malformedSources.length === 0) {
+      try { validateRegistry(registry, { rootDir }); } catch (error) { errors.push(`source registry: ${error.message}`); }
+    }
   }
   if (!manifest || manifest.schemaVersion !== 1) errors.push("coverage manifest schema is invalid");
-  if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry }).errors);
+  if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry: hasMalformedSources ? null : registry }).errors);
   if (manifest && registry) errors.push(...validateManifestSources(manifest.sources, registry, errors));
   if (manifest && registry) {
-    const registeredArtifacts = new Map((registry.artifacts ?? []).map((artifact) => [artifact.artifactId, artifact]));
+    const registeredArtifacts = new Map((registry.artifacts ?? [])
+      .filter((artifact) => artifact && typeof artifact === "object" && !Array.isArray(artifact))
+      .map((artifact) => [artifact.artifactId, artifact]));
     for (const scope of manifest.scopes ?? []) {
       for (const artifact of scope.artifacts ?? []) {
         const registered = registeredArtifacts.get(artifact.artifactId);
@@ -123,8 +139,12 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
 function validateManifestSources(manifestSources, registry) {
   const errors = [];
   if (!Array.isArray(manifestSources)) return errors;
-  const registrySources = new Map((registry.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
-  const artifacts = new Map((registry.artifacts ?? []).map((artifact) => [artifact.artifactId, artifact]));
+  const registrySources = new Map((registry.sources ?? [])
+    .filter((source) => source && typeof source === "object" && !Array.isArray(source))
+    .map((source) => [source.registryId ?? source.id, source]));
+  const artifacts = new Map((registry.artifacts ?? [])
+    .filter((artifact) => artifact && typeof artifact === "object" && !Array.isArray(artifact))
+    .map((artifact) => [artifact.artifactId, artifact]));
   const comparableFields = ["sourceClass", "url", "licenseStatus", "approvedFor", "permissionEvidence", "name", "title"];
   const hashFields = ["artifactSha256", "extractedInputSha256", "sha256", "hash"];
   const sameValue = (left, right) => JSON.stringify(left) === JSON.stringify(right);
