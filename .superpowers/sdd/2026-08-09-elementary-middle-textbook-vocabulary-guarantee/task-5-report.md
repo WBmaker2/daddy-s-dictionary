@@ -104,3 +104,12 @@
 - `word-family-validation.mjs` defensive handling and `generate-school-core-words.mjs` baseline identity remain unchanged.
 - Verification: focused coverage/word-family tests 21 passed; `npm run check:data:partial`, `npm run check:data:strict`, and `npm run analyze:data` passed. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
 - Code fix commit: `0f3ce35`.
+
+## Coverage Registry Artifact Shape Fix
+
+- `validateCoverageData`와 `validateWordFamilyData`가 registry `artifacts` 배열과 각 항목의 object shape를 먼저 검증하도록 보강했습니다.
+- malformed `sources` 또는 `artifacts`가 있으면 shared `validateRegistry`와 후속 manifest artifact lookup을 호출하지 않아 내부 `TypeError`가 errors에 누출되지 않습니다.
+- `null`, 문자열, 숫자 artifact 항목에 대해 `assert.doesNotThrow`, `ok: false`, `artifacts[INDEX] must be an object`, 내부 TypeError 부재를 확인하는 회귀 테스트를 추가했습니다.
+- `scripts/generate-school-core-words.mjs`는 Task 5 기준 커밋 `1cd6e99`와 동일합니다.
+- Verification: focused coverage/word-family tests 23 passed; `npm run check:data:partial`, `npm run check:data:strict`, `npm run analyze:data` passed. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms; baseline stats remain `3000/800/1200/1000`.
+- Code fix commit: `3931264`.
