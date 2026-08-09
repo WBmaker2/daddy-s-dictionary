@@ -75,3 +75,15 @@
 - `npm run check:data:strict`: PASS.
 - `npm run analyze:data`: PASS. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
 - Fix commit: `cb131ff`.
+
+## Coverage Registry Source Follow-up
+
+- `scripts/coverage-validation.mjs` now filters null/non-object source and artifact entries before indexing them and records malformed registry sources as structured validation errors.
+- `validateCoverageData` avoids re-entering the shared manifest validator with a malformed source registry, preventing raw `TypeError` messages in partial and strict paths.
+- Added a regression test covering both `null` and string source entries through the full coverage validation call.
+- `generate-school-core-words.mjs` remains identical to the Task 5 기준 commit `1cd6e99`.
+- Focused coverage and word-family tests: PASS, 17 tests.
+- `npm run check:data:partial`: PASS.
+- `npm run check:data:strict`: PASS.
+- `npm run analyze:data`: PASS. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
+- Fix commit: `46dc77a`.
