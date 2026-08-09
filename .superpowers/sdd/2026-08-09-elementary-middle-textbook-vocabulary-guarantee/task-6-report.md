@@ -4,14 +4,14 @@
 
 This section supersedes earlier intermediate review snapshots. The final review correction is code/test commits `0425985` and `c172c0b`; report hash documentation is committed separately.
 
-- `npm run test:data` - PASS, 316/316 tests. The eleven additional tests cover textbook provenance and scope metadata fail-closed behavior.
+- `npm run test:data` - PASS, 319/319 tests. The additional tests cover textbook provenance, scope metadata, and malformed SHA-256 fail-closed behavior.
 - `npm run generate:data:aliases` - PASS; `data/word-aliases.json` has no diff.
 - `npm run check:data:partial` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
 - `npm run check:data:strict` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
 - `npm run analyze:data` - PASS; school-core searchable coverage `90/90`, merged unique `3516`.
-- `node --test tests/coverage-index.test.mjs tests/precache-coverage.test.mjs tests/build-pages.test.mjs tests/performance-budgets.test.mjs` - PASS, 52/52.
+- `node --test tests/coverage-index.test.mjs tests/precache-coverage.test.mjs tests/build-pages.test.mjs tests/performance-budgets.test.mjs` - PASS, 55/55.
 - `npm run build:pages` - PASS.
-- `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,844,664` bytes (3.67 MiB / 8 MiB).
+- `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,844,882` bytes (3.67 MiB / 8 MiB).
 - Targeted desktop/mobile Playwright search flow - PASS, 12/12, including offline `january`, canonical ID case variants, school filters, focus/search-first flow, and unavailable textbook coverage.
 - Full `tests/e2e/search-flow.spec.mjs` on desktop/mobile - PASS, 23 passed, 1 skipped, 0 failed. The skip is the intentional desktop-only mobile viewport test.
 - `npm run verify` passed its data, build, and performance stages. Its repeat-E2E stage encountered the environment's macOS Mach port browser-startup permission failure; direct targeted and full search-flow runs above completed successfully, with no app assertion failures.
@@ -35,7 +35,7 @@ This section supersedes earlier intermediate review snapshots. The final review 
 - Original Task 6 implementation: `430187e`.
 - Task 6 test/review corrections: `19c6474`, `033f546`.
 - Whole-branch corrective code/test commit: `b8da824`.
-- Final provenance code/test commits: `0425985`, `c172c0b`.
+- Final provenance code/test commits: `0425985`, `c172c0b`, `c75c38b`.
 - Whole-branch corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
 - Whole-branch corrective report SHA-256: `fabf0ca6c7a886daec4fd5388154f4895935587276964a89d45949386f6984ff`.
 

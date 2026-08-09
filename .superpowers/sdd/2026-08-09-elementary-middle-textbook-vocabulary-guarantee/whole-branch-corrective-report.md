@@ -4,7 +4,7 @@
 
 - Base review HEAD: `8e3ddfb`
 - Corrective code/test commit: `b8da824`
-- Final provenance code/test follow-ups: `0425985`, `c172c0b`
+- Final provenance code/test follow-ups: `0425985`, `c172c0b`, `c75c38b`
 - Repository: `/Users/kimhongnyeon/Dev/codex/daddy's-dictionary`
 - Production textbook scope remains `unavailable`; no textbook terms or artifacts were added.
 - The user plan/spec, `.playwright-mcp/`, Task 6 screenshots, and the pre-existing Task 1 report edit were not staged.
@@ -19,13 +19,13 @@
 
 ## Verification
 
-- `npm run test:data`: **316 passed, 0 failed**. The eleven additional tests cover final-review provenance and scope metadata regressions.
+- `npm run test:data`: **319 passed, 0 failed**. The additional tests cover final-review provenance, scope metadata, and malformed SHA-256 regressions.
 - `npm run generate:data:aliases`: **passed**; `data/word-aliases.json` had no diff afterward.
 - `npm run check:data:partial`: **passed**; base `3000/800/1200/1000`, school-core `90/90`, textbook `unavailable 0/0`.
 - `npm run check:data:strict`: **passed** with the same counts and availability state.
 - `npm run analyze:data`: **passed**; school-core searchable `90/90`, merged unique `3516`.
 - `npm run build:pages`: **passed**.
-- `npm run check:performance`: **passed**; data `2,780,424` bytes (`2.65 MiB`), precache `3,844,664` bytes (`3.67 MiB`).
+- `npm run check:performance`: **passed**; data `2,780,424` bytes (`2.65 MiB`), precache `3,844,882` bytes (`3.67 MiB`).
 - Targeted Playwright (school-core, legacy offline, search-first, canonical cards, provenance-unavailable flow; desktop/mobile): **12 passed**.
 - Full `tests/e2e/search-flow.spec.mjs` desktop/mobile: **23 passed, 1 skipped, 0 failed**. The skip is the intentional desktop-only mobile viewport test.
 - `npm run verify`: data, build, and performance stages passed; the repeat-E2E stage encountered the environment's macOS Mach port browser-startup permission failure. Direct targeted and full search-flow runs completed with no app assertion failures.
