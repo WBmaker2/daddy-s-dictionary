@@ -116,3 +116,15 @@ test("null and non-object registry entries return structured validation errors",
   assert(result.errors.some((error) => /source registry: sources\[1\] must be an object/i.test(error)));
   assert.equal(result.errors.some((error) => /TypeError|Cannot read properties/i.test(error)), false);
 });
+
+test("invalid registry shapes return structured validation errors without throwing", () => {
+  const payload = readJson("data/word-aliases.json");
+  for (const registry of [{ sources: "bad", artifacts: [] }, null]) {
+    assert.doesNotThrow(() => {
+      const result = validateWordFamilyData({ words: allWords(), payload, registry });
+      assert.equal(result.ok, false);
+      assert(result.errors.some((error) => /source registry: (sources must be an array|required)/i.test(error)));
+      assert.equal(result.errors.some((error) => /TypeError|Cannot read properties/i.test(error)), false);
+    });
+  }
+});

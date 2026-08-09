@@ -55,6 +55,26 @@ test("coverage validation reports null and string registry sources without throw
   });
 });
 
+test("coverage validation rejects a missing registry without throwing", () => {
+  assert.doesNotThrow(() => {
+    const result = validateCoverageData({ manifest: { schemaVersion: 1, scopes: [] } });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => /source registry: required/i.test(error)));
+  });
+});
+
+test("coverage validation rejects a non-array registry sources field without throwing", () => {
+  assert.doesNotThrow(() => {
+    const result = validateCoverageData({
+      manifest: { schemaVersion: 1, scopes: [] },
+      registry: { sources: "bad", artifacts: [] }
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => /source registry: sources must be an array/i.test(error)));
+    assert.equal(result.errors.some((error) => /TypeError|Cannot read properties/i.test(error)), false);
+  });
+});
+
 test("textbook words cannot collide with canonical normalized terms", () => {
   const result = validateCoverageData({
     manifest: { schemaVersion: 1, scopes: [] },

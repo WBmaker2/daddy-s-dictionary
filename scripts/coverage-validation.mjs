@@ -64,8 +64,15 @@ function validateTextbook(textbook, words, registry, errors) {
 export function validateCoverageData({ rootDir = process.cwd(), manifest, registry = null, textbook = null, words = [] } = {}) {
   const errors = [];
   let hasMalformedSources = false;
-  if (registry) {
-    const malformedSources = Array.isArray(registry.sources)
+  const registryIsObject = registry && typeof registry === "object" && !Array.isArray(registry);
+  if (!registryIsObject) {
+    errors.push(`source registry: ${registry == null ? "required" : "must be an object"}`);
+  } else {
+    const sourcesAreArray = Array.isArray(registry.sources);
+    if (!sourcesAreArray) {
+      errors.push("source registry: sources must be an array");
+    }
+    const malformedSources = sourcesAreArray
       ? registry.sources
         .map((source, index) => ({ source, index }))
         .filter(({ source }) => !source || typeof source !== "object" || Array.isArray(source))
@@ -80,8 +87,8 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
   }
   if (!manifest || manifest.schemaVersion !== 1) errors.push("coverage manifest schema is invalid");
   if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry: hasMalformedSources ? null : registry }).errors);
-  if (manifest && registry) errors.push(...validateManifestSources(manifest.sources, registry, errors));
-  if (manifest && registry) {
+  if (manifest && registryIsObject && !hasMalformedSources && Array.isArray(registry.sources)) errors.push(...validateManifestSources(manifest.sources, registry, errors));
+  if (manifest && registryIsObject && Array.isArray(registry.sources) && !hasMalformedSources) {
     const registeredArtifacts = new Map((registry.artifacts ?? [])
       .filter((artifact) => artifact && typeof artifact === "object" && !Array.isArray(artifact))
       .map((artifact) => [artifact.artifactId, artifact]));

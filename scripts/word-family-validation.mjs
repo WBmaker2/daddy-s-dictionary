@@ -29,7 +29,10 @@ function comparePayloadSources(payload, registry, referencedSourceIds, errors) {
     if (!sourceId) errors.push(`payload source ${index} has no ID`);
   }
   const registryById = new Map();
-  for (const [index, source] of (registry?.sources ?? []).entries()) {
+  const registrySources = registry && typeof registry === "object" && !Array.isArray(registry) && Array.isArray(registry.sources)
+    ? registry.sources
+    : [];
+  for (const [index, source] of registrySources.entries()) {
     if (!source || typeof source !== "object" || Array.isArray(source)) continue;
     registryById.set(source.registryId ?? source.id, source);
   }
@@ -71,13 +74,21 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
     try { return buildCanonicalLookup(words); } catch (error) { errors.push(error.message); return new Map(); }
   })();
 
-  const invalidRegistryEntries = (registry?.sources ?? []).flatMap((source, index) =>
+  const registryIsObject = registry && typeof registry === "object" && !Array.isArray(registry);
+  if (!registryIsObject) {
+    errors.push(`source registry: ${registry == null ? "required" : "must be an object"}`);
+  }
+  const sourcesAreArray = registryIsObject && Array.isArray(registry.sources);
+  if (registryIsObject && !sourcesAreArray) {
+    errors.push("source registry: sources must be an array");
+  }
+  const invalidRegistryEntries = (sourcesAreArray ? registry.sources : []).flatMap((source, index) =>
     !source || typeof source !== "object" || Array.isArray(source)
       ? [`source registry: sources[${index}] must be an object`]
       : []
   );
   errors.push(...invalidRegistryEntries);
-  if (invalidRegistryEntries.length === 0) {
+  if (registryIsObject && sourcesAreArray && invalidRegistryEntries.length === 0) {
     try {
       validateRegistry(registry);
     } catch (error) {
