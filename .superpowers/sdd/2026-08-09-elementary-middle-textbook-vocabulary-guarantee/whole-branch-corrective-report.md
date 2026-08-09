@@ -4,7 +4,7 @@
 
 - Base review HEAD: `8e3ddfb`
 - Corrective code/test commit: `b8da824`
-- Final provenance code/test follow-ups: `0425985`, `c172c0b`, `c75c38b`
+- Final provenance code/test follow-ups: `0425985`, `c172c0b`, `c75c38b`, `62c2306`
 - Repository: `/Users/kimhongnyeon/Dev/codex/daddy's-dictionary`
 - Production textbook scope remains `unavailable`; no textbook terms or artifacts were added.
 - The user plan/spec, `.playwright-mcp/`, Task 6 screenshots, and the pre-existing Task 1 report edit were not staged.
@@ -16,16 +16,17 @@
 3. Runtime textbook coverage requires `sourceClass: "textbook"`, verified license, matching hashes, `approvedFor` containing `word`, allowed permission evidence, and non-empty scope school metadata. A verified `product-policy` fixture or incomplete textbook provenance cannot create a coverage index entry or textbook badge source.
 4. The `teacher` E2E contract now intentionally expects the school-core canonical `teacher` card. The test no longer describes this result as the legacy alias `teacher -> teach` behavior.
 5. Payload and school-core validators moved to `lib/dictionary-payload-validation.js`. `lib/dictionary-logic.js` is 410 lines and the new module is 114 lines. The new module is included in the service-worker required precache list and runtime module graph.
+6. Runtime textbook coverage now requires a positive integer `canonicalId` that exists in the word map and normalize-matches the coverage term. Missing, malformed, or mismatched IDs fail closed without term fallback. Registered artifacts also require explicit `licenseStatus: "verified"`.
 
 ## Verification
 
-- `npm run test:data`: **319 passed, 0 failed**. The additional tests cover final-review provenance, scope metadata, and malformed SHA-256 regressions.
+- `npm run test:data`: **325 passed, 0 failed**. The additional tests cover final-review provenance, scope metadata, malformed SHA-256, malformed canonical ID, and missing artifact license regressions.
 - `npm run generate:data:aliases`: **passed**; `data/word-aliases.json` had no diff afterward.
 - `npm run check:data:partial`: **passed**; base `3000/800/1200/1000`, school-core `90/90`, textbook `unavailable 0/0`.
 - `npm run check:data:strict`: **passed** with the same counts and availability state.
 - `npm run analyze:data`: **passed**; school-core searchable `90/90`, merged unique `3516`.
 - `npm run build:pages`: **passed**.
-- `npm run check:performance`: **passed**; data `2,780,424` bytes (`2.65 MiB`), precache `3,844,882` bytes (`3.67 MiB`).
+- `npm run check:performance`: **passed**; data `2,780,424` bytes (`2.65 MiB`), precache `3,845,389` bytes (`3.67 MiB`).
 - Targeted Playwright (school-core, legacy offline, search-first, canonical cards, provenance-unavailable flow; desktop/mobile): **12 passed**.
 - Full `tests/e2e/search-flow.spec.mjs` desktop/mobile: **23 passed, 1 skipped, 0 failed**. The skip is the intentional desktop-only mobile viewport test.
 - `npm run verify`: data, build, and performance stages passed; the repeat-E2E stage encountered the environment's macOS Mach port browser-startup permission failure. Direct targeted and full search-flow runs completed with no app assertion failures.

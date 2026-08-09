@@ -2,16 +2,16 @@
 
 ## Current Verification
 
-This section supersedes earlier intermediate review snapshots. The final review correction is code/test commits `0425985` and `c172c0b`; report hash documentation is committed separately.
+This section supersedes earlier intermediate review snapshots. The final review correction is code/test commits `0425985`, `c172c0b`, `c75c38b`, and `62c2306`; report hash documentation is committed separately.
 
-- `npm run test:data` - PASS, 319/319 tests. The additional tests cover textbook provenance, scope metadata, and malformed SHA-256 fail-closed behavior.
+- `npm run test:data` - PASS, 325/325 tests. The additional tests cover textbook provenance, scope metadata, malformed SHA-256, malformed canonical ID, and missing artifact license fail-closed behavior.
 - `npm run generate:data:aliases` - PASS; `data/word-aliases.json` has no diff.
 - `npm run check:data:partial` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
 - `npm run check:data:strict` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
 - `npm run analyze:data` - PASS; school-core searchable coverage `90/90`, merged unique `3516`.
 - `node --test tests/coverage-index.test.mjs tests/precache-coverage.test.mjs tests/build-pages.test.mjs tests/performance-budgets.test.mjs` - PASS, 55/55.
 - `npm run build:pages` - PASS.
-- `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,844,882` bytes (3.67 MiB / 8 MiB).
+- `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,845,389` bytes (3.67 MiB / 8 MiB).
 - Targeted desktop/mobile Playwright search flow - PASS, 12/12, including offline `january`, canonical ID case variants, school filters, focus/search-first flow, and unavailable textbook coverage.
 - Full `tests/e2e/search-flow.spec.mjs` on desktop/mobile - PASS, 23 passed, 1 skipped, 0 failed. The skip is the intentional desktop-only mobile viewport test.
 - `npm run verify` passed its data, build, and performance stages. Its repeat-E2E stage encountered the environment's macOS Mach port browser-startup permission failure; direct targeted and full search-flow runs above completed successfully, with no app assertion failures.
@@ -30,14 +30,21 @@ This section supersedes earlier intermediate review snapshots. The final review 
 - Missing or malformed provenance metadata fails closed with `valid: false`; production textbook coverage remains `unavailable` with zero artifacts and terms.
 - Regression coverage is in `tests/coverage-index.test.mjs` and the implementation is in `lib/coverage-index.js`.
 
+## Final P1 Follow-up
+
+- A verified coverage record now requires a positive integer `canonicalId`; missing, string, zero, negative, and non-integer values never fall back to term lookup.
+- The canonical ID must exist in the runtime word map and its canonical word must normalize-match the coverage term. Any violation invalidates the entire index and clears entries.
+- Registered artifacts now require `licenseStatus: "verified"` explicitly. Missing or non-verified artifact licenses fail closed alongside the existing source class, source license, approval, permission evidence, and hash checks.
+- Code/test commit: `62c2306`.
+
 ## Reports and Commits
 
 - Original Task 6 implementation: `430187e`.
 - Task 6 test/review corrections: `19c6474`, `033f546`.
 - Whole-branch corrective code/test commit: `b8da824`.
-- Final provenance code/test commits: `0425985`, `c172c0b`, `c75c38b`.
+- Final provenance code/test commits: `0425985`, `c172c0b`, `c75c38b`, `62c2306`.
 - Whole-branch corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
-- Whole-branch corrective report SHA-256: `a427a85bd50c28e60ebaba5b050c98363b9d8a2afc043e301dd0531537bb7384`.
+- Whole-branch corrective report SHA-256: `ff4656b4ce73b625ecf9e09187ce284390e0921691b2286c78f4df2ecc0a75c6`.
 
 ## Scope Guard
 
