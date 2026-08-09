@@ -96,3 +96,11 @@
 - `generate-school-core-words.mjs` remains identical to Task 5 기준 commit `1cd6e99`.
 - Verification: focused coverage/word-family tests 20 passed; `npm run check:data:partial`, `npm run check:data:strict`, and `npm run analyze:data` passed. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
 - Fix commit: `4997b03`.
+
+## Coverage Registry Collection Shape Fix
+
+- `validateTextbook`, coverage artifact lookup, and manifest source/artifact lookup now only call `filter`/`map` when the corresponding registry collection is an array.
+- Added a direct `validateCoverageData({ registry: { sources: "bad", artifacts: "bad" } })` regression with `assert.doesNotThrow`, `ok: false`, and structured errors.
+- `word-family-validation.mjs` defensive handling and `generate-school-core-words.mjs` baseline identity remain unchanged.
+- Verification: focused coverage/word-family tests 21 passed; `npm run check:data:partial`, `npm run check:data:strict`, and `npm run analyze:data` passed. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
+- Code fix commit: `0f3ce35`.
