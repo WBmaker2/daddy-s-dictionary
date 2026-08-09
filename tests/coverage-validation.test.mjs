@@ -153,3 +153,39 @@ test("textbook validation requires metadata and verified content sources", () =>
   assert(result.errors.some((error) => /contentSourceRefs\.pronunciation/i.test(error)));
   assert(result.errors.some((error) => /not approved for example|unknown source/i.test(error)));
 });
+
+test("verified coverage resolves both existing and newly imported canonical terms", () => {
+  const hashes = { artifactSha256: "a".repeat(64), extractedInputSha256: "b".repeat(64) };
+  const source = {
+    id: "source-a", registryId: "source-a", title: "Fixture", sourceClass: "textbook",
+    publisher: "Fixture", url: "https://example.invalid/source", retrievalMethod: "fixture",
+    retrievedAt: "2026-08-07", licenseStatus: "verified", approvedFor: ["word"],
+    permissionEvidence: { type: "public-url", ref: "https://example.invalid/permission" }
+  };
+  const registry = {
+    schemaVersion: 1,
+    sources: [source],
+    artifacts: [{ artifactId: "artifact-a", scopeId: "scope-a", registryId: "source-a", artifactType: "fixture", ...hashes, parserVersion: "v1", retrievedAt: "2026-08-07", sourceLink: source.url }]
+  };
+  const manifest = {
+    schemaVersion: 1,
+    sources: [source],
+    scopes: [{
+      scopeId: "scope-a", status: "verified",
+      artifacts: [{ artifactId: "artifact-a", scopeId: "scope-a", registryId: "source-a", status: "verified", ...hashes }],
+      termInventory: [
+        { term: "January", normalizedTerm: "january", scopeId: "scope-a", artifactId: "artifact-a", status: "expected" },
+        { term: "Lantern", normalizedTerm: "lantern", scopeId: "scope-a", artifactId: "artifact-a", status: "expected" }
+      ],
+      coverage: [
+        { canonicalId: 3490, term: "January", normalizedTerm: "january", scopeId: "scope-a", artifactId: "artifact-a", registryId: "source-a", sourceId: "source-a", ...hashes, status: "verified" },
+        { canonicalId: 3491, term: "Lantern", normalizedTerm: "lantern", scopeId: "scope-a", artifactId: "artifact-a", registryId: "source-a", sourceId: "source-a", ...hashes, status: "verified" }
+      ],
+      expectedArtifacts: 1, coveredArtifacts: 1, coverageRatio: 1,
+      expectedTermCount: 2, coveredTermCount: 2, termCoverageRatio: 1
+    }]
+  };
+  const result = validateCoverageData({ manifest, registry, textbook: { schemaVersion: 1, stats: { total: 0, textbook: 0 }, words: [] }, words: [{ id: 3490, word: "january" }, { id: 3491, word: "lantern" }] });
+  assert.deepEqual(result.errors, []);
+  assert.equal(result.summary.coveredArtifacts, 1);
+});

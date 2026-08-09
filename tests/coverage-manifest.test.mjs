@@ -84,11 +84,13 @@ test("validator detects duplicate inventory, stale hash, and false 100%", () => 
 });
 
 function validScope() {
+  const artifactSha256 = "a".repeat(64);
+  const extractedInputSha256 = "b".repeat(64);
   return {
     scopeId: "scope-a",
-    artifacts: [{ artifactId: "artifact-a", status: "verified" }],
+    artifacts: [{ artifactId: "artifact-a", status: "verified", registryId: "source-a", artifactSha256, extractedInputSha256 }],
     termInventory: [{ scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" }],
-    coverage: [{ scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "verified" }],
+    coverage: [{ scopeId: "scope-a", term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", canonicalId: 1, registryId: "source-a", sourceId: "source-a", artifactSha256, extractedInputSha256, status: "verified" }],
     expectedArtifacts: 1,
     coveredArtifacts: 1,
     coverageRatio: 1,
@@ -97,6 +99,17 @@ function validScope() {
     termCoverageRatio: 1
   };
 }
+
+test("verified coverage requires canonical and registry-bound provenance", () => {
+  const scope = validScope();
+  delete scope.coverage[0].canonicalId;
+  delete scope.coverage[0].sourceId;
+  delete scope.coverage[0].artifactSha256;
+  const report = validateManifest({ schemaVersion: 1, scopes: [scope] });
+  assert(report.errors.some((error) => /canonicalId/i.test(error)));
+  assert(report.errors.some((error) => /registryId and sourceId/i.test(error)));
+  assert(report.errors.some((error) => /artifactSha256/i.test(error)));
+});
 
 test("validator rejects duplicate coverage keys", () => {
   const scope = validScope();

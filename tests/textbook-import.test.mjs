@@ -6,7 +6,8 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 
-import { buildCoverageInput, buildImportedPayload, maxExistingId, normalizeTerm, validateAllocationOrders, validateImportInput } from "../scripts/import-textbook-corpus.mjs";
+import { buildCoverageInput, buildImportedPayload, maxExistingId, normalizeTerm, validateAllocationOrders, validateImportInput, writeImportOutputs } from "../scripts/import-textbook-corpus.mjs";
+import { buildManifest } from "../scripts/coverage-manifest.mjs";
 import { validateRegistry } from "../scripts/source-registry-validation.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -29,18 +30,24 @@ test("validated fixture imports with append-only positive IDs and deterministic 
   const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
   const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
   const validated = validateImportInput({ artifact, registry, sourcePath: verifiedSource, rootDir: ROOT });
-  const first = buildImportedPayload(validated, { maxId: 3489 });
-  const second = buildImportedPayload(validated, { maxId: 3489 });
+  const maxId = maxExistingId(ROOT);
+  const first = buildImportedPayload(validated, { maxId });
+  const second = buildImportedPayload(validated, { maxId });
   assert.deepEqual(first, second);
-  assert.deepEqual(first.words.map(({ id, word }) => ({ id, word })), [{ id: 3490, word: "lantern" }]);
+  assert.deepEqual(first.words.map(({ id, word }) => ({ id, word })), [{ id: maxId + 1, word: "lantern" }]);
   assert.equal(first.stats.total, 1);
   assert.equal(first.words[0].contentSourceRefs.meaning[0], "fixture-public-source");
-  const coverage = buildCoverageInput(validated);
-  assert.deepEqual(coverage.scopes[0].coverage.map(({ canonicalId, normalizedTerm, status }) => ({ canonicalId, normalizedTerm, status })), [{ canonicalId: 3490, normalizedTerm: "january", status: "verified" }]);
+  const coverage = buildCoverageInput(validated, { importedPayload: first });
+  assert.deepEqual(coverage.scopes[0].coverage.map(({ canonicalId, normalizedTerm, term, status }) => ({ canonicalId, normalizedTerm, term, status })), [
+    { canonicalId: 3490, normalizedTerm: "january", term: "january", status: "verified" },
+    { canonicalId: maxId + 1, normalizedTerm: "lantern", term: "lantern", status: "verified" }
+  ]);
   assert.deepEqual(coverage.scopes[0].termInventory.map(({ normalizedTerm, status }) => ({ normalizedTerm, status })), [
     { normalizedTerm: "january", status: "expected" },
     { normalizedTerm: "lantern", status: "expected" }
   ]);
+  assert.equal(buildManifest(coverage).scopes[0].termCoverageRatio, 1);
+  assert.equal(first.words.some((word) => normalizeTerm(word.word) === "january"), false);
   assert.equal(normalizeTerm("  LANtern  "), "lantern");
 });
 
@@ -164,4 +171,24 @@ test("CLI requires coverage output and preserves existing outputs on validation 
   assert.equal(fs.readFileSync(output, "utf8"), "old words\n");
   assert.equal(fs.readFileSync(coverageOutput, "utf8"), "old coverage\n");
   assert.throws(() => execFileSync("node", ["scripts/import-textbook-corpus.mjs", "--source", verifiedSource, "--registry", verifiedRegistry, "--output", output], { cwd: ROOT, encoding: "utf8", stdio: "pipe" }), /coverage-output/);
+});
+
+test("output replacement rolls back both existing files when the second rename fails", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "daddys-dictionary-rollback-"));
+  const output = path.join(dir, "words.json");
+  const coverageOutput = path.join(dir, "coverage.json");
+  fs.writeFileSync(output, "old words\n");
+  fs.writeFileSync(coverageOutput, "old coverage\n");
+  const realRename = fs.renameSync.bind(fs);
+  const fsImpl = {
+    ...fs,
+    renameSync(source, target) {
+      if (source.includes(".tmp-") && target === coverageOutput) throw new Error("simulated second rename failure");
+      return realRename(source, target);
+    }
+  };
+  assert.throws(() => writeImportOutputs([[output, { version: 2 }], [coverageOutput, { version: 2 }]], { fsImpl, processId: "rollback-test" }), /second rename failure/);
+  assert.equal(fs.readFileSync(output, "utf8"), "old words\n");
+  assert.equal(fs.readFileSync(coverageOutput, "utf8"), "old coverage\n");
+  assert.deepEqual(fs.readdirSync(dir).sort(), ["coverage.json", "words.json"]);
 });

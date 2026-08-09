@@ -10,6 +10,7 @@ export function normalizeTerm(value) {
 }
 
 function ratio(covered, expected) { return expected === 0 ? 0 : covered / expected; }
+const HEX_SHA256 = /^[a-f0-9]{64}$/;
 
 export function buildManifest(input) {
   const scopes = (input.scopes ?? []).map((scope) => {
@@ -97,12 +98,52 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
       const artifactKey = `${scopeId}+${item.artifactId}`;
       const termKey = `${scopeId}+${normalizedTerm}`;
       const coverageKey = `${artifactKey}+${normalizedTerm}`;
-      if (item.status !== "verified") errors.push(`coverage status must be verified in ${scopeId}`);
+      const verified = item.status === "verified";
+      if (!verified) errors.push(`coverage status must be verified in ${scopeId}`);
+      let provenanceValid = true;
+      if (verified) {
+        if (!Number.isInteger(item.canonicalId) || item.canonicalId <= 0) {
+          errors.push(`coverage canonicalId must be a positive integer in ${scopeId}`);
+          provenanceValid = false;
+        }
+        if (typeof item.registryId !== "string" || !item.registryId.trim() || typeof item.sourceId !== "string" || !item.sourceId.trim()) {
+          errors.push(`coverage registryId and sourceId are required in ${scopeId}`);
+          provenanceValid = false;
+        } else if (item.registryId !== item.sourceId) {
+          errors.push(`coverage registryId and sourceId must match in ${scopeId}`);
+          provenanceValid = false;
+        }
+        for (const field of ["artifactSha256", "extractedInputSha256"]) {
+          if (!HEX_SHA256.test(item[field] ?? "")) {
+            errors.push(`coverage ${field} must be a concrete SHA-256 in ${scopeId}`);
+            provenanceValid = false;
+          }
+        }
+        const artifact = artifacts.find((candidate) => candidate.artifactId === item.artifactId);
+        if (!artifact) provenanceValid = false;
+        if (artifact && item.registryId !== artifact.registryId) {
+          errors.push(`coverage source does not match artifact ${item.artifactId}`);
+          provenanceValid = false;
+        }
+        if (artifact && (item.artifactSha256 !== artifact.artifactSha256 || item.extractedInputSha256 !== artifact.extractedInputSha256)) {
+          errors.push(`coverage hashes do not match artifact ${item.artifactId}`);
+          provenanceValid = false;
+        }
+        const registered = registryIndex?.artifacts.find((candidate) => candidate.artifactId === item.artifactId);
+        if (registryIndex && !registered) {
+          errors.push(`coverage artifact ${item.artifactId} is not registered`);
+          provenanceValid = false;
+        }
+        if (registered && (item.registryId !== registered.registryId || item.artifactSha256 !== registered.artifactSha256 || item.extractedInputSha256 !== registered.extractedInputSha256)) {
+          errors.push(`coverage provenance does not match registry for ${item.artifactId}`);
+          provenanceValid = false;
+        }
+      }
       if (coverageKeys.has(coverageKey)) errors.push(`duplicate coverage ${coverageKey}`);
       coverageKeys.add(coverageKey);
       if (!artifactIds.has(item.artifactId)) errors.push(`coverage references unknown artifact ${item.artifactId}`);
       if (!termKeys.has(termKey)) errors.push(`coverage term is not in term inventory ${termKey}`);
-      if (artifactIds.has(item.artifactId) && termKeys.has(termKey)) {
+      if (verified && provenanceValid && artifactIds.has(item.artifactId) && termKeys.has(termKey)) {
         validCoverage.push({ artifactKey, termKey });
       }
     }

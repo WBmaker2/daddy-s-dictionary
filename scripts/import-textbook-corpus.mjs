@@ -131,8 +131,13 @@ export function buildImportedPayload(validated, { maxId }) {
   };
 }
 
-export function buildCoverageInput(validated) {
+export function buildCoverageInput(validated, { importedPayload } = {}) {
   const metadata = validated.metadata;
+  if (!importedPayload || !Array.isArray(importedPayload.words)) {
+    throw new Error("importedPayload with assigned textbook IDs is required for coverage input");
+  }
+  const assignedIds = new Map(importedPayload.words.map((word) => [normalizeTerm(word.word), word.id]));
+  const matchedIds = new Map(validated.matchedExistingTerms.map((term) => [term.normalizedTerm, term.canonicalId]));
   const artifact = {
     ...metadata,
     sourceId: metadata.registryId,
@@ -145,8 +150,8 @@ export function buildCoverageInput(validated) {
     artifactId: metadata.artifactId,
     status: "expected"
   }));
-  const coverage = validated.matchedExistingTerms.map((term) => ({
-    canonicalId: term.canonicalId,
+  const coverage = validated.terms.map((term) => ({
+    canonicalId: term.canonicalId ?? matchedIds.get(term.normalizedTerm) ?? assignedIds.get(term.normalizedTerm),
     term: term.term.trim(),
     normalizedTerm: term.normalizedTerm,
     scopeId: metadata.scopeId,
@@ -171,6 +176,43 @@ export function buildCoverageInput(validated) {
   };
 }
 
+export function writeImportOutputs(outputs, { fsImpl = fs, processId = process.pid } = {}) {
+  const temporaryPaths = [];
+  const backupPaths = [];
+  const replacedTargets = [];
+  const uniqueTargets = new Set(outputs.map(([targetPath]) => targetPath));
+  if (uniqueTargets.size !== outputs.length) throw new Error("import output paths must be distinct");
+  try {
+    for (const [targetPath, value] of outputs) {
+      fsImpl.mkdirSync(path.dirname(targetPath), { recursive: true });
+      const temporaryPath = `${targetPath}.tmp-${processId}-${temporaryPaths.length}`;
+      fsImpl.writeFileSync(temporaryPath, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+      temporaryPaths.push(temporaryPath);
+    }
+    for (const [targetPath] of outputs) {
+      if (!fsImpl.existsSync(targetPath)) continue;
+      const backupPath = `${targetPath}.bak-${processId}-${backupPaths.length}`;
+      fsImpl.renameSync(targetPath, backupPath);
+      backupPaths.push([backupPath, targetPath]);
+    }
+    for (let index = 0; index < outputs.length; index += 1) {
+      fsImpl.renameSync(temporaryPaths[index], outputs[index][0]);
+      replacedTargets.push(outputs[index][0]);
+    }
+    for (const [backupPath] of backupPaths) if (fsImpl.existsSync(backupPath)) fsImpl.unlinkSync(backupPath);
+  } catch (error) {
+    for (const targetPath of replacedTargets) if (fsImpl.existsSync(targetPath)) fsImpl.unlinkSync(targetPath);
+    for (const [backupPath, targetPath] of [...backupPaths].reverse()) {
+      if (fsImpl.existsSync(backupPath)) fsImpl.renameSync(backupPath, targetPath);
+    }
+    for (const temporaryPath of temporaryPaths) if (fsImpl.existsSync(temporaryPath)) fsImpl.unlinkSync(temporaryPath);
+    for (const [backupPath] of backupPaths) if (fsImpl.existsSync(backupPath)) fsImpl.unlinkSync(backupPath);
+    throw error;
+  } finally {
+    for (const temporaryPath of temporaryPaths) if (fsImpl.existsSync(temporaryPath)) fsImpl.unlinkSync(temporaryPath);
+  }
+}
+
 export function validateAllocationOrders(terms) {
   const allocationOrders = new Set();
   for (const [index, term] of terms.entries()) {
@@ -191,26 +233,15 @@ export function main(argv = process.argv.slice(2)) {
   const artifact = readJson(sourcePath);
   const validated = validateImportInput({ artifact, registry, sourcePath, rootDir: ROOT });
   const payload = buildImportedPayload(validated, { maxId: maxExistingId(ROOT) });
-  const coverage = buildCoverageInput(validated);
+  const coverage = buildCoverageInput(validated, { importedPayload: payload });
   const outputPath = resolveFromRoot(ROOT, args.output);
   const coverageOutputPath = resolveFromRoot(ROOT, args["coverage-output"]);
   const outputs = [
     [outputPath, payload],
     [coverageOutputPath, coverage]
   ];
-  const temporaryPaths = outputs.map(([targetPath, value]) => {
-    fs.mkdirSync(path.dirname(targetPath), { recursive: true });
-    const temporaryPath = `${targetPath}.tmp-${process.pid}`;
-    fs.writeFileSync(temporaryPath, `${JSON.stringify(value, null, 2)}\n`, "utf8");
-    return [temporaryPath, targetPath];
-  });
-  try {
-    for (const [temporaryPath, targetPath] of temporaryPaths) fs.renameSync(temporaryPath, targetPath);
-  } catch (error) {
-    for (const [temporaryPath] of temporaryPaths) if (fs.existsSync(temporaryPath)) fs.unlinkSync(temporaryPath);
-    throw error;
-  }
-  console.log(`Imported ${payload.words.length} new textbook terms and ${coverage.scopes[0].coverage.length} coverage-only terms`);
+  writeImportOutputs(outputs);
+  console.log(`Imported ${payload.words.length} new textbook terms and ${coverage.scopes[0].coverage.length} verified coverage terms`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
