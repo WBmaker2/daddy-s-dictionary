@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "policyVersion": "school-core-v1",
-  "sources": ["fixture"],
-  "stats": {"total": 1, "elementary": 1, "middle": 0},
+  "sources": ["school-core-policy-v1"],
+  "stats": {"total": 2, "elementary": 1, "middle": 1},
   "terms": [
     {
       "term": "january",
@@ -10,7 +10,16 @@
       "gradeRefs": ["3"],
       "domain": "calendar",
       "required": true,
-      "sourceRefs": ["fixture"],
+      "sourceRefs": ["school-core-policy-v1"],
+      "reason": "fixture calendar term"
+    },
+    {
+      "term": "summer",
+      "schoolLevels": ["middle"],
+      "gradeRefs": ["7"],
+      "domain": "calendar",
+      "required": true,
+      "sourceRefs": ["school-core-policy-v1"],
       "reason": "fixture calendar term"
     }
   ]

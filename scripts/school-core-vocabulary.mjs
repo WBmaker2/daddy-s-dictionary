@@ -8,6 +8,7 @@ export const SCHOOL_CORE_DOMAINS = new Set([
   "calendar", "classroom", "family", "daily-life", "action", "state",
   "place", "transport", "number", "color", "weather"
 ]);
+export const SCHOOL_CORE_POLICY_SOURCE_ID = "school-core-policy-v1";
 
 export function normalizeSchoolCoreTerm(value) {
   if (typeof value !== "string") return "";
@@ -46,6 +47,9 @@ export function validateSchoolCorePayload(payload, { registry } = {}) {
   if (payload.schemaVersion !== 1) errors.push("schemaVersion must be 1");
   if (payload.policyVersion !== "school-core-v1") errors.push("policyVersion must be school-core-v1");
   if (!nonEmptyStrings(payload.sources)) errors.push("sources must be a non-empty string array");
+  if (!payload.sources?.includes(SCHOOL_CORE_POLICY_SOURCE_ID)) {
+    errors.push(`sources must include ${SCHOOL_CORE_POLICY_SOURCE_ID}`);
+  }
 
   let sourceById = new Map();
   try {
@@ -53,6 +57,17 @@ export function validateSchoolCorePayload(payload, { registry } = {}) {
     sourceById = registryIndex.sourceById;
   } catch (error) {
     errors.push(`source registry: ${error.message}`);
+  }
+  const policySource = sourceById.get(SCHOOL_CORE_POLICY_SOURCE_ID);
+  if (!policySource) {
+    errors.push(`source registry must include ${SCHOOL_CORE_POLICY_SOURCE_ID}`);
+  } else {
+    if (policySource.sourceClass !== "product-policy") {
+      errors.push(`${SCHOOL_CORE_POLICY_SOURCE_ID} sourceClass must be product-policy`);
+    }
+    if (policySource.permissionEvidence?.type !== "repository-record") {
+      errors.push(`${SCHOOL_CORE_POLICY_SOURCE_ID} permissionEvidence.type must be repository-record`);
+    }
   }
   for (const sourceId of payload.sources ?? []) {
     const source = sourceById.get(sourceId);
@@ -91,6 +106,9 @@ export function validateSchoolCorePayload(payload, { registry } = {}) {
   }
 
   const expectedTotal = terms.filter((entry) => entry?.required === true).length;
+  for (const level of SCHOOL_CORE_LEVELS) {
+    if (levelCounts[level] < 1) errors.push(`at least one required term is needed for ${level}`);
+  }
   if (!payload.stats || typeof payload.stats !== "object") errors.push("stats must be an object");
   else {
     if (payload.stats.total !== expectedTotal) errors.push(`stats.total mismatch: expected ${expectedTotal}`);

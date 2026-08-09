@@ -14,12 +14,17 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const readJson = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, file), "utf8"));
 const payload = readJson("data/school-core-vocabulary.json");
 const registry = readJson("data/source-registry.json");
+const minimalPayload = readJson("tests/fixtures/school-core-minimal.json");
 
 test("production school-core inventory satisfies the fixed contract", () => {
   const result = validateSchoolCorePayload(payload, { registry });
   assert.deepEqual(result.errors, []);
   assert.equal(payload.schemaVersion, 1);
   assert.equal(payload.policyVersion, "school-core-v1");
+  const policySource = registry.sources.find((source) => source.registryId === "school-core-policy-v1");
+  assert.equal(policySource.sourceClass, "product-policy");
+  assert.equal(policySource.permissionEvidence.type, "repository-record");
+  assert.equal(policySource.permissionEvidence.ref, "docs/source-evidence/school-core-policy-v1.md");
   assert.equal(payload.stats.total, 90);
   assert.equal(payload.stats.elementary, 90);
   assert.equal(payload.stats.middle, 90);
@@ -62,4 +67,32 @@ test("validator keeps source verification and school-level stats strict", () => 
   assert(result.errors.some((error) => /gradeRefs/.test(error)));
   assert.equal(result.errors.some((error) => /not approved for word/.test(error)), false);
   assert(result.errors.some((error) => /stats.elementary mismatch/.test(error)));
+});
+
+test("minimal fixture validates with one required term per target level", () => {
+  const result = validateSchoolCorePayload(minimalPayload, { registry });
+  assert.deepEqual(result.errors, []);
+  assert.deepEqual(result.summary, { total: 2, elementary: 1, middle: 1 });
+});
+
+test("validator rejects a verified policy source with the wrong class or evidence type", () => {
+  for (const mutation of [
+    (source) => { source.sourceClass = "dictionary"; },
+    (source) => { source.permissionEvidence.type = "public-url"; }
+  ]) {
+    const mutatedRegistry = structuredClone(registry);
+    mutation(mutatedRegistry.sources.find((source) => source.registryId === "school-core-policy-v1"));
+    const result = validateSchoolCorePayload(payload, { registry: mutatedRegistry });
+    assert(result.errors.some((error) => /school-core-policy-v1 sourceClass must be product-policy|permissionEvidence.type must be repository-record/.test(error)));
+  }
+});
+
+test("validator rejects zero required terms for either target level even when stats agree", () => {
+  for (const level of ["elementary", "middle"]) {
+    const invalid = structuredClone(minimalPayload);
+    invalid.terms = invalid.terms.filter((entry) => !entry.schoolLevels.includes(level));
+    invalid.stats = { total: invalid.terms.length, elementary: level === "elementary" ? 0 : 1, middle: level === "middle" ? 0 : 1 };
+    const result = validateSchoolCorePayload(invalid, { registry });
+    assert(result.errors.some((error) => error === `at least one required term is needed for ${level}`));
+  }
 });
