@@ -41,6 +41,23 @@ test("manifest generator recomputes artifact and term counts from arrays", () =>
   });
 });
 
+test("manifest counts only explicit verified coverage records", () => {
+  const manifest = buildManifest({
+    schemaVersion: 1,
+    scopes: [{
+      scopeId: "scope-status",
+      status: "partial",
+      artifacts: [{ artifactId: "artifact-a", status: "expected" }],
+      termInventory: [{ term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "expected" }],
+      coverage: [{ term: "Lantern", normalizedTerm: "lantern", artifactId: "artifact-a", status: "pending" }]
+    }]
+  });
+  assert.equal(manifest.scopes[0].coveredArtifacts, 0);
+  assert.equal(manifest.scopes[0].coveredTermCount, 0);
+  assert.equal(manifest.scopes[0].coverage[0].status, "pending");
+  assert(validateManifest(manifest).errors.some((error) => /status must be verified/i.test(error)));
+});
+
 test("validator detects duplicate inventory, stale hash, and false 100%", () => {
   const manifest = {
     schemaVersion: 1,

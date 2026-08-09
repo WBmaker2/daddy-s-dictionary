@@ -8,10 +8,10 @@
   "retrievedAt": "2026-08-07T00:00:00.000Z",
   "terms": [
     {
-      "term": "lantern",
-      "gloss": "랜턴",
+      "term": "january",
+      "gloss": "1월",
       "partOfSpeech": "noun",
-      "pronunciationIpa": "ˈlæntərn",
+      "pronunciationIpa": "ˈdʒæn.ju.er",
       "allocationOrder": 1,
       "schoolLevels": ["elementary"],
       "gradeRefs": ["4"],
@@ -22,10 +22,10 @@
       }
     },
     {
-      "term": "meadow",
-      "gloss": "초원",
+      "term": "lantern",
+      "gloss": "랜턴",
       "partOfSpeech": "noun",
-      "pronunciationIpa": "ˈmedoʊ",
+      "pronunciationIpa": "ˈlæntərn",
       "allocationOrder": 2,
       "schoolLevels": ["elementary"],
       "gradeRefs": ["4"],

@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import { readJson, resolveFromRoot, validateArtifactBytes, validateRegistry } from "./source-registry-validation.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const HELP = `Usage: node scripts/import-textbook-corpus.mjs --source <path> --registry <path> --output <path>`;
+const HELP = `Usage: node scripts/import-textbook-corpus.mjs --source <path> --registry <path> --output <path> --coverage-output <path>`;
 
 export function normalizeTerm(value) {
   return String(value ?? "").trim().toLowerCase().replace(/\s+/g, " ");
@@ -19,7 +19,7 @@ function parseArgs(argv) {
     args[argv[index].slice(2)] = argv[index + 1];
     index += 1;
   }
-  for (const key of ["source", "registry", "output"]) if (!args[key]) throw new Error(HELP);
+  for (const key of ["source", "registry", "output", "coverage-output"]) if (!args[key]) throw new Error(HELP);
   return args;
 }
 
@@ -68,14 +68,34 @@ export function validateImportInput({ artifact, registry, sourcePath, rootDir = 
     return { ...term, normalizedTerm, source: source.registryId, artifactId: metadata.artifactId, scopeId: metadata.scopeId };
   }).sort((left, right) => left.allocationOrder - right.allocationOrder || left.normalizedTerm.localeCompare(right.normalizedTerm));
   const existing = loadExistingTerms(rootDir);
-  const namespace = new Set();
+  const namespace = new Map();
   for (const term of existing.terms) {
-    namespace.add(normalizeTerm(term.word));
-    for (const form of term.forms ?? []) namespace.add(normalizeTerm(form));
+    const canonicalId = term.id;
+    for (const value of [term.word, ...(term.forms ?? [])]) {
+      const normalized = normalizeTerm(value);
+      if (normalized && !namespace.has(normalized)) namespace.set(normalized, canonicalId);
+    }
   }
-  for (const alias of existing.aliases) namespace.add(normalizeTerm(alias.alias));
-  for (const term of terms) if (namespace.has(term.normalizedTerm)) throw new Error(`term collision: ${term.normalizedTerm}`);
-  return { artifact, metadata, source, terms };
+  for (const alias of existing.aliases) {
+    const normalized = normalizeTerm(alias.alias);
+    if (normalized && alias.canonicalId && !namespace.has(normalized)) namespace.set(normalized, alias.canonicalId);
+  }
+  const matchedExistingTerms = [];
+  const newTextbookTerms = [];
+  for (const term of terms) {
+    const canonicalId = namespace.get(term.normalizedTerm);
+    if (canonicalId !== undefined) matchedExistingTerms.push({ ...term, canonicalId });
+    else newTextbookTerms.push(term);
+  }
+  return {
+    artifact,
+    metadata,
+    source,
+    terms,
+    matchedExistingTerms,
+    newTextbookTerms,
+    registry
+  };
 }
 
 export function buildImportedPayload(validated, { maxId }) {
@@ -84,8 +104,8 @@ export function buildImportedPayload(validated, { maxId }) {
     schemaVersion: 1,
     generatedAt: validated.metadata.retrievedAt,
     sources: [validated.source.registryId],
-    stats: { total: validated.terms.length, textbook: validated.terms.length },
-    words: validated.terms.map((term, index) => ({
+    stats: { total: validated.newTextbookTerms.length, textbook: validated.newTextbookTerms.length },
+    words: validated.newTextbookTerms.map((term, index) => ({
       id: maxId + index + 1,
       word: term.term.trim(),
       forms: [term.term.trim()],
@@ -111,6 +131,46 @@ export function buildImportedPayload(validated, { maxId }) {
   };
 }
 
+export function buildCoverageInput(validated) {
+  const metadata = validated.metadata;
+  const artifact = {
+    ...metadata,
+    sourceId: metadata.registryId,
+    status: "verified"
+  };
+  const termInventory = validated.terms.map((term) => ({
+    term: term.term.trim(),
+    normalizedTerm: term.normalizedTerm,
+    scopeId: metadata.scopeId,
+    artifactId: metadata.artifactId,
+    status: "expected"
+  }));
+  const coverage = validated.matchedExistingTerms.map((term) => ({
+    canonicalId: term.canonicalId,
+    term: term.term.trim(),
+    normalizedTerm: term.normalizedTerm,
+    scopeId: metadata.scopeId,
+    artifactId: metadata.artifactId,
+    registryId: metadata.registryId,
+    sourceId: metadata.registryId,
+    artifactSha256: metadata.artifactSha256,
+    extractedInputSha256: metadata.extractedInputSha256,
+    status: "verified"
+  }));
+  return {
+    schemaVersion: 1,
+    generatedAt: validated.metadata.retrievedAt,
+    sources: [validated.source],
+    scopes: [{
+      scopeId: metadata.scopeId,
+      status: "verified",
+      artifacts: [artifact],
+      termInventory,
+      coverage
+    }]
+  };
+}
+
 export function validateAllocationOrders(terms) {
   const allocationOrders = new Set();
   for (const [index, term] of terms.entries()) {
@@ -131,12 +191,26 @@ export function main(argv = process.argv.slice(2)) {
   const artifact = readJson(sourcePath);
   const validated = validateImportInput({ artifact, registry, sourcePath, rootDir: ROOT });
   const payload = buildImportedPayload(validated, { maxId: maxExistingId(ROOT) });
+  const coverage = buildCoverageInput(validated);
   const outputPath = resolveFromRoot(ROOT, args.output);
-  fs.mkdirSync(path.dirname(outputPath), { recursive: true });
-  const temporaryPath = `${outputPath}.tmp-${process.pid}`;
-  fs.writeFileSync(temporaryPath, `${JSON.stringify(payload, null, 2)}\n`, "utf8");
-  fs.renameSync(temporaryPath, outputPath);
-  console.log(`Imported ${payload.words.length} textbook terms into ${outputPath}`);
+  const coverageOutputPath = resolveFromRoot(ROOT, args["coverage-output"]);
+  const outputs = [
+    [outputPath, payload],
+    [coverageOutputPath, coverage]
+  ];
+  const temporaryPaths = outputs.map(([targetPath, value]) => {
+    fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+    const temporaryPath = `${targetPath}.tmp-${process.pid}`;
+    fs.writeFileSync(temporaryPath, `${JSON.stringify(value, null, 2)}\n`, "utf8");
+    return [temporaryPath, targetPath];
+  });
+  try {
+    for (const [temporaryPath, targetPath] of temporaryPaths) fs.renameSync(temporaryPath, targetPath);
+  } catch (error) {
+    for (const [temporaryPath] of temporaryPaths) if (fs.existsSync(temporaryPath)) fs.unlinkSync(temporaryPath);
+    throw error;
+  }
+  console.log(`Imported ${payload.words.length} new textbook terms and ${coverage.scopes[0].coverage.length} coverage-only terms`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

@@ -94,6 +94,17 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
     canonicalTerms.add(normalized);
   }
   const scopes = manifest?.scopes ?? [];
+  const canonicalById = new Map((Array.isArray(words) ? words : []).map((word) => [word?.id, word]));
+  for (const scope of scopes) {
+    for (const coverage of scope.coverage ?? []) {
+      if (coverage.status !== "verified") continue;
+      const canonical = canonicalById.get(coverage.canonicalId);
+      if (!canonical) errors.push(`coverage canonicalId ${coverage.canonicalId} is unknown`);
+      else if (normalizeAlias(canonical.word) !== normalizeAlias(coverage.normalizedTerm ?? coverage.term)) {
+        errors.push(`coverage canonicalId ${coverage.canonicalId} does not match normalized term`);
+      }
+    }
+  }
   const status = scopes.some((scope) => scope.status === "unavailable") ? "unavailable" : "available";
   return {
     ok: errors.length === 0,

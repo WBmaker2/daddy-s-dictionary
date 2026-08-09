@@ -6,7 +6,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 
-import { buildImportedPayload, maxExistingId, normalizeTerm, validateAllocationOrders, validateImportInput } from "../scripts/import-textbook-corpus.mjs";
+import { buildCoverageInput, buildImportedPayload, maxExistingId, normalizeTerm, validateAllocationOrders, validateImportInput } from "../scripts/import-textbook-corpus.mjs";
 import { validateRegistry } from "../scripts/source-registry-validation.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
@@ -32,23 +32,28 @@ test("validated fixture imports with append-only positive IDs and deterministic 
   const first = buildImportedPayload(validated, { maxId: 3489 });
   const second = buildImportedPayload(validated, { maxId: 3489 });
   assert.deepEqual(first, second);
-  assert.deepEqual(first.words.map(({ id, word }) => ({ id, word })), [
-    { id: 3490, word: "lantern" },
-    { id: 3491, word: "meadow" }
-  ]);
-  assert.equal(first.stats.total, 2);
+  assert.deepEqual(first.words.map(({ id, word }) => ({ id, word })), [{ id: 3490, word: "lantern" }]);
+  assert.equal(first.stats.total, 1);
   assert.equal(first.words[0].contentSourceRefs.meaning[0], "fixture-public-source");
+  const coverage = buildCoverageInput(validated);
+  assert.deepEqual(coverage.scopes[0].coverage.map(({ canonicalId, normalizedTerm, status }) => ({ canonicalId, normalizedTerm, status })), [{ canonicalId: 3490, normalizedTerm: "january", status: "verified" }]);
+  assert.deepEqual(coverage.scopes[0].termInventory.map(({ normalizedTerm, status }) => ({ normalizedTerm, status })), [
+    { normalizedTerm: "january", status: "expected" },
+    { normalizedTerm: "lantern", status: "expected" }
+  ]);
   assert.equal(normalizeTerm("  LANtern  "), "lantern");
 });
 
 test("unverified artifact is rejected before output creation", () => {
   const output = path.join(fs.mkdtempSync(path.join(os.tmpdir(), "daddys-dictionary-import-")), "output.json");
-  assert.throws(() => execFileSync("node", ["scripts/import-textbook-corpus.mjs", "--source", unverifiedSource, "--registry", verifiedRegistry, "--output", output], {
+  const coverageOutput = `${output}.coverage.json`;
+  assert.throws(() => execFileSync("node", ["scripts/import-textbook-corpus.mjs", "--source", unverifiedSource, "--registry", verifiedRegistry, "--output", output, "--coverage-output", coverageOutput], {
     cwd: ROOT,
     encoding: "utf8",
     stdio: "pipe"
   }), /verified|permission|license/i);
   assert.equal(fs.existsSync(output), false);
+  assert.equal(fs.existsSync(coverageOutput), false);
 });
 
 test("CLI documents required import paths", () => {
@@ -56,6 +61,7 @@ test("CLI documents required import paths", () => {
   assert.match(output, /--source/);
   assert.match(output, /--registry/);
   assert.match(output, /--output/);
+  assert.match(output, /--coverage-output/);
 });
 
 test("registry validation rejects missing permission evidence", () => {
@@ -88,6 +94,10 @@ test("registry validation rejects ID mismatches and invalid source classes", () 
   assert.throws(() => validateRegistry(invalidClass), /sourceClass must be one of/i);
 });
 
+test("registry validation accepts the synthetic textbook source class", () => {
+  assert.doesNotThrow(() => validateRegistry(JSON.parse(fs.readFileSync(verifiedRegistry, "utf8")), { rootDir: ROOT }));
+});
+
 test("import rejects a missing artifact license before hash validation or writing", () => {
   const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
   delete artifact.licenseStatus;
@@ -99,6 +109,23 @@ test("import rejects a missing artifact license before hash validation or writin
 }), /licenseStatus/i);
 });
 
+for (const [label, field] of [["artifact", "artifactSha256"], ["extracted input", "extractedInputSha256"]]) {
+  test(`import rejects a stale ${label} hash without mutating outputs`, () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), "daddys-dictionary-hash-"));
+    const sourcePath = path.join(dir, "artifact.json");
+    const output = path.join(dir, "words.json");
+    const coverageOutput = path.join(dir, "coverage.json");
+    fs.copyFileSync(verifiedSource, sourcePath);
+    fs.writeFileSync(output, "old words\n");
+    fs.writeFileSync(coverageOutput, "old coverage\n");
+    const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+    registry.artifacts[0][field] = "f".repeat(64);
+    assert.throws(() => validateImportInput({ artifact: JSON.parse(fs.readFileSync(sourcePath, "utf8")), registry, sourcePath, rootDir: ROOT }), /mismatch/i);
+    assert.equal(fs.readFileSync(output, "utf8"), "old words\n");
+    assert.equal(fs.readFileSync(coverageOutput, "utf8"), "old coverage\n");
+  });
+}
+
 test("import rejects duplicate allocation orders", () => {
   const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
   artifact.terms[1].allocationOrder = artifact.terms[0].allocationOrder;
@@ -108,7 +135,7 @@ test("import rejects duplicate allocation orders", () => {
 test("re-import namespace includes textbook words and IDs", () => {
   const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), "daddys-dictionary-existing-"));
   fs.mkdirSync(path.join(rootDir, "data"));
-  for (const file of ["words.json", "supplemental-words.json", "textbook-expressions.json", "word-aliases.json"]) {
+  for (const file of ["words.json", "supplemental-words.json", "textbook-expressions.json", "school-core-words.json", "word-aliases.json"]) {
     fs.copyFileSync(path.join(ROOT, "data", file), path.join(rootDir, "data", file));
   }
   fs.writeFileSync(path.join(rootDir, "data", "textbook-words.json"), JSON.stringify({ words: [{ id: 4000, word: "already-there", forms: ["already-there"] }] }));
@@ -119,5 +146,22 @@ test("re-import namespace includes textbook words and IDs", () => {
   const payload = buildImportedPayload(validated, { maxId: maxExistingId(rootDir) });
   assert.equal(payload.words[0].id, 4001);
   fs.writeFileSync(path.join(rootDir, "data", "textbook-words.json"), JSON.stringify({ words: [{ id: 4000, word: "lantern", forms: ["lantern"] }] }));
-  assert.throws(() => validateImportInput({ artifact, registry, sourcePath: verifiedSource, rootDir }), /term collision: lantern/i);
+  const reimport = validateImportInput({ artifact, registry, sourcePath: verifiedSource, rootDir });
+  assert.deepEqual(reimport.newTextbookTerms.map((term) => term.normalizedTerm), []);
+  assert.deepEqual(reimport.matchedExistingTerms.map(({ normalizedTerm, canonicalId }) => ({ normalizedTerm, canonicalId })), [
+    { normalizedTerm: "january", canonicalId: 3490 },
+    { normalizedTerm: "lantern", canonicalId: 4000 }
+  ]);
+});
+
+test("CLI requires coverage output and preserves existing outputs on validation failure", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "daddys-dictionary-atomic-"));
+  const output = path.join(dir, "words.json");
+  const coverageOutput = path.join(dir, "coverage.json");
+  fs.writeFileSync(output, "old words\n");
+  fs.writeFileSync(coverageOutput, "old coverage\n");
+  assert.throws(() => execFileSync("node", ["scripts/import-textbook-corpus.mjs", "--source", unverifiedSource, "--registry", verifiedRegistry, "--output", output, "--coverage-output", coverageOutput], { cwd: ROOT, encoding: "utf8", stdio: "pipe" }));
+  assert.equal(fs.readFileSync(output, "utf8"), "old words\n");
+  assert.equal(fs.readFileSync(coverageOutput, "utf8"), "old coverage\n");
+  assert.throws(() => execFileSync("node", ["scripts/import-textbook-corpus.mjs", "--source", verifiedSource, "--registry", verifiedRegistry, "--output", output], { cwd: ROOT, encoding: "utf8", stdio: "pipe" }), /coverage-output/);
 });

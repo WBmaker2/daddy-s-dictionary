@@ -16,8 +16,9 @@ export function buildManifest(input) {
     const artifacts = scope.artifacts ?? [];
     const termInventory = scope.termInventory ?? [];
     const coverage = scope.coverage ?? [];
-    const coveredArtifactKeys = new Set(coverage.map((item) => `${item.scopeId ?? scope.scopeId}+${item.artifactId}`));
-    const coveredTermKeys = new Set(coverage.map((item) => `${item.scopeId ?? scope.scopeId}+${item.normalizedTerm ?? normalizeTerm(item.term)}`));
+    const verifiedCoverage = coverage.filter((item) => item.status === "verified");
+    const coveredArtifactKeys = new Set(verifiedCoverage.map((item) => `${item.scopeId ?? scope.scopeId}+${item.artifactId}`));
+    const coveredTermKeys = new Set(verifiedCoverage.map((item) => `${item.scopeId ?? scope.scopeId}+${item.normalizedTerm ?? normalizeTerm(item.term)}`));
     const expectedArtifacts = artifacts.length;
     const expectedTermCount = new Set(termInventory.map((item) => `${item.scopeId ?? scope.scopeId}+${item.normalizedTerm ?? normalizeTerm(item.term)}`)).size;
     const coveredArtifacts = artifacts.filter((item) => coveredArtifactKeys.has(`${scope.scopeId}+${item.artifactId}`)).length;
@@ -64,6 +65,7 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
       if (artifactKeys.has(key)) errors.push(`duplicate artifact ${key}`);
       artifactKeys.add(key);
       artifactIds.add(artifact.artifactId);
+      if (!["expected", "verified"].includes(artifact.status)) errors.push(`artifact status is invalid in ${scopeId}`);
       if (artifact.artifactSha256 && !/^[a-f0-9]{64}$/.test(artifact.artifactSha256)) errors.push(`stale hash for ${key}`);
       const registered = registryIndex?.artifacts.find((item) => item.artifactId === artifact.artifactId);
       if (registered && artifact.artifactSha256 !== registered.artifactSha256) errors.push(`stale artifact hash for ${key}`);
@@ -84,6 +86,7 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
       if (termKeys.has(key)) errors.push(`duplicate term inventory ${key}`);
       termKeys.add(key);
       if (term.artifactId && !artifactIds.has(term.artifactId)) errors.push(`term inventory references missing artifact ${term.artifactId}`);
+      if (!["expected", "verified"].includes(term.status)) errors.push(`term inventory status is invalid in ${scopeId}`);
     }
     const coverageKeys = new Set();
     const validCoverage = [];
@@ -94,6 +97,7 @@ export function validateManifest(manifest, { rootDir = ROOT, registry = null } =
       const artifactKey = `${scopeId}+${item.artifactId}`;
       const termKey = `${scopeId}+${normalizedTerm}`;
       const coverageKey = `${artifactKey}+${normalizedTerm}`;
+      if (item.status !== "verified") errors.push(`coverage status must be verified in ${scopeId}`);
       if (coverageKeys.has(coverageKey)) errors.push(`duplicate coverage ${coverageKey}`);
       coverageKeys.add(coverageKey);
       if (!artifactIds.has(item.artifactId)) errors.push(`coverage references unknown artifact ${item.artifactId}`);
