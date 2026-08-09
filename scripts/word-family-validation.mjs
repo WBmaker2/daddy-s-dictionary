@@ -88,7 +88,17 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
       : []
   );
   errors.push(...invalidRegistryEntries);
-  if (registryIsObject && sourcesAreArray && invalidRegistryEntries.length === 0) {
+  const artifactsAreArray = registryIsObject && Array.isArray(registry.artifacts);
+  if (registryIsObject && !artifactsAreArray) {
+    errors.push("source registry: artifacts must be an array");
+  }
+  const invalidArtifactEntries = (artifactsAreArray ? registry.artifacts : []).flatMap((artifact, index) =>
+    !artifact || typeof artifact !== "object" || Array.isArray(artifact)
+      ? [`source registry: artifacts[${index}] must be an object`]
+      : []
+  );
+  errors.push(...invalidArtifactEntries);
+  if (registryIsObject && sourcesAreArray && artifactsAreArray && invalidRegistryEntries.length === 0 && invalidArtifactEntries.length === 0) {
     try {
       validateRegistry(registry);
     } catch (error) {

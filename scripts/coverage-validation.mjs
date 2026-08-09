@@ -64,6 +64,7 @@ function validateTextbook(textbook, words, registry, errors) {
 export function validateCoverageData({ rootDir = process.cwd(), manifest, registry = null, textbook = null, words = [] } = {}) {
   const errors = [];
   let hasMalformedSources = false;
+  let hasMalformedArtifacts = false;
   const registryIsObject = registry && typeof registry === "object" && !Array.isArray(registry);
   if (!registryIsObject) {
     errors.push(`source registry: ${registry == null ? "required" : "must be an object"}`);
@@ -81,17 +82,29 @@ export function validateCoverageData({ rootDir = process.cwd(), manifest, regist
       errors.push(`source registry: sources[${index}] must be an object`);
     }
     hasMalformedSources = malformedSources.length > 0;
-    if (malformedSources.length === 0) {
+    const artifactsAreArray = Array.isArray(registry.artifacts);
+    if (!artifactsAreArray) {
+      errors.push("source registry: artifacts must be an array");
+    }
+    const malformedArtifacts = artifactsAreArray
+      ? registry.artifacts
+        .map((artifact, index) => ({ artifact, index }))
+        .filter(({ artifact }) => !artifact || typeof artifact !== "object" || Array.isArray(artifact))
+      : [];
+    for (const { index } of malformedArtifacts) {
+      errors.push(`source registry: artifacts[${index}] must be an object`);
+    }
+    hasMalformedArtifacts = malformedArtifacts.length > 0;
+    if (malformedSources.length === 0 && malformedArtifacts.length === 0 && artifactsAreArray) {
       try { validateRegistry(registry, { rootDir }); } catch (error) { errors.push(`source registry: ${error.message}`); }
     }
   }
   if (!manifest || manifest.schemaVersion !== 1) errors.push("coverage manifest schema is invalid");
-  if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry: hasMalformedSources ? null : registry }).errors);
-  if (manifest && registryIsObject && !hasMalformedSources && Array.isArray(registry.sources)) errors.push(...validateManifestSources(manifest.sources, registry, errors));
-  if (manifest && registryIsObject && Array.isArray(registry.sources) && !hasMalformedSources) {
-    const registeredArtifacts = new Map((Array.isArray(registry.artifacts) ? registry.artifacts : [])
-      .filter((artifact) => artifact && typeof artifact === "object" && !Array.isArray(artifact))
-      .map((artifact) => [artifact.artifactId, artifact]));
+  const registryShapeIsValid = registryIsObject && !hasMalformedSources && !hasMalformedArtifacts && Array.isArray(registry.sources) && Array.isArray(registry.artifacts);
+  if (manifest) errors.push(...validateManifest(manifest, { rootDir, registry: registryShapeIsValid ? registry : null }).errors);
+  if (manifest && registryShapeIsValid) errors.push(...validateManifestSources(manifest.sources, registry, errors));
+  if (manifest && registryShapeIsValid) {
+    const registeredArtifacts = new Map(registry.artifacts.map((artifact) => [artifact.artifactId, artifact]));
     for (const scope of manifest.scopes ?? []) {
       for (const artifact of scope.artifacts ?? []) {
         const registered = registeredArtifacts.get(artifact.artifactId);

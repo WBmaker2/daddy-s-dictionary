@@ -60,6 +60,7 @@ test("alias validation keeps official, dictionary-verified, and product-policy s
   const words = [{ id: 1, word: "teach" }];
   const registry = {
     schemaVersion: 1,
+    artifacts: [],
     sources: [
       { id: "official", registryId: "official", name: "Official", publisher: "Owner", retrievalMethod: "fixture", retrievedAt: "2026-08-07", url: "https://example.invalid/o", sourceClass: "official-curriculum", licenseStatus: "verified", approvedFor: ["word"], permissionEvidence: { type: "public-url", ref: "https://example.invalid/o" } },
       { id: "dictionary", registryId: "dictionary", name: "Dictionary", publisher: "Owner", retrievalMethod: "fixture", retrievedAt: "2026-08-07", url: "https://example.invalid/d", sourceClass: "dictionary", licenseStatus: "verified", approvedFor: ["word"], permissionEvidence: { type: "public-url", ref: "https://example.invalid/d" } },
@@ -126,5 +127,21 @@ test("invalid registry shapes return structured validation errors without throwi
       assert(result.errors.some((error) => /source registry: (sources must be an array|required)/i.test(error)));
       assert.equal(result.errors.some((error) => /TypeError|Cannot read properties/i.test(error)), false);
     });
+  }
+});
+
+test("alias validation rejects malformed registry artifacts without leaking TypeError", () => {
+  const payload = readJson("data/word-aliases.json");
+  const registry = readJson("data/source-registry.json");
+  for (const [index, artifact] of [null, "not-an-artifact", 42].entries()) {
+    const malformedRegistry = structuredClone(registry);
+    malformedRegistry.artifacts[index] = artifact;
+    let result;
+    assert.doesNotThrow(() => {
+      result = validateWordFamilyData({ words: allWords(), payload, registry: malformedRegistry });
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => new RegExp(`source registry: artifacts\\[${index}\\] must be an object`, "i").test(error)));
+    assert.equal(result.errors.some((error) => /TypeError|Cannot read properties|is not a function/i.test(error)), false);
   }
 });

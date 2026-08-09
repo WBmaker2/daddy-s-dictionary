@@ -91,6 +91,27 @@ test("coverage validation returns structured errors for a non-array registry sou
   assert.equal(result.errors.some((error) => /TypeError|Cannot read properties|is not a function/i.test(error)), false);
 });
 
+test("coverage validation rejects malformed registry artifacts without leaking TypeError", () => {
+  const registry = readJson("data/source-registry.json");
+  for (const [index, artifact] of [null, "not-an-artifact", 42].entries()) {
+    const malformedRegistry = structuredClone(registry);
+    malformedRegistry.artifacts[index] = artifact;
+    let result;
+    assert.doesNotThrow(() => {
+      result = validateCoverageData({
+        rootDir: ROOT,
+        manifest: readJson("data/coverage-manifest.json"),
+        registry: malformedRegistry,
+        textbook: readJson("data/textbook-words.json"),
+        words: readJson("data/words.json").words
+      });
+    });
+    assert.equal(result.ok, false);
+    assert(result.errors.some((error) => new RegExp(`source registry: artifacts\\[${index}\\] must be an object`, "i").test(error)));
+    assert.equal(result.errors.some((error) => /TypeError|Cannot read properties|is not a function/i.test(error)), false);
+  }
+});
+
 test("textbook words cannot collide with canonical normalized terms", () => {
   const result = validateCoverageData({
     manifest: { schemaVersion: 1, scopes: [] },
