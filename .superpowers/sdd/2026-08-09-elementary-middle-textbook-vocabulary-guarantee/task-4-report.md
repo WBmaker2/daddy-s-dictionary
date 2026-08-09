@@ -47,3 +47,21 @@
 ## Review Fix Commit
 
 - Commit: `852727a` (`fix: complete textbook coverage transaction boundary`)
+
+## Final Scoped P1 Fix
+
+- `buildCoverageInput()` now treats the final `buildImportedPayload()` payload as authoritative for new-term IDs. Input term fields cannot override IDs, and every artifact term must resolve to exactly one positive integer payload or matched canonical ID whose mapped word normalizes to the coverage term.
+- Missing IDs, duplicate payload normalized terms or IDs, mismatched payload words, and missing mappings fail before output mutation.
+- Existing `january` coverage and new `lantern` coverage remain present with `termCoverageRatio: 1`; no duplicate `january` textbook card is created.
+
+## Final P1 Tests
+
+- `npm run import:data:textbook -- --source tests/fixtures/verified-textbook-artifact.json --registry tests/fixtures/verified-source-registry.json --output /tmp/verified-textbook-words.json --coverage-output /tmp/verified-textbook-coverage-input.json` PASS: 1 new textbook term and 2 verified coverage terms.
+- `node scripts/coverage-manifest.mjs --input /tmp/verified-textbook-coverage-input.json --output /tmp/verified-coverage-manifest.json` PASS: `termCoverageRatio` is `1`.
+- `node --test tests/textbook-import.test.mjs tests/coverage-manifest.test.mjs tests/coverage-validation.test.mjs` PASS: 35 tests.
+- `node --test tests/coverage-index.test.mjs` PASS: 14 tests.
+- Syntax checks, `git diff --check`, production unavailable data checks, and line-count checks PASS.
+
+## Final P1 Commit
+
+- Commit: `5d84abc` (`fix: bind textbook coverage IDs to final payload`)
