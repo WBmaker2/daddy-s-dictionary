@@ -35,3 +35,10 @@ No UI source, data generator/importer, coverage manifest generator, source-regis
 - Code/test commit: `033f546` (`test: scope school core badge assertions`)
 - Earlier Task 6 implementation commit: `430187e` (`test: pin school core assets in pages and offline flow`)
 - Report hash commit: recorded separately after this correction is added.
+
+## Whole-Branch Corrective Review
+
+- Corrective code/test commit: `b8da824`.
+- Focused corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
+- Report SHA-256: `10b92b1eb4ed08fcc1db4ddba069aa19c231924bbb3e9aa215e038ca237b0985`.
+- The prior `teacher -> teach` E2E expectation was corrected to the intended school-core canonical `teacher` result; full search-flow is now `23 passed, 1 skipped, 0 failed` across desktop/mobile.
