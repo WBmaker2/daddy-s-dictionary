@@ -76,26 +76,45 @@ function validateContent(entry, content) {
   }
 }
 
+function nonEmptyRefs(value) {
+  return Array.isArray(value) ? unique(value) : [];
+}
+
+function mergeExistingRecords(canonical, schoolCore) {
+  if (!canonical) return schoolCore;
+  if (!schoolCore) return canonical;
+  const merged = { ...canonical, ...schoolCore };
+  for (const field of ["pronunciationIpa", "koreanGlosses", "koreanDefinitions", "englishHints", "matchedDictionaryForms", "exampleSentence"]) {
+    if (!schoolCore[field]?.length && canonical[field]) merged[field] = canonical[field];
+  }
+  const contentSourceRefs = {};
+  for (const field of ["meaning", "pronunciation", "example"]) {
+    contentSourceRefs[field] = unique([
+      ...nonEmptyRefs(schoolCore.contentSourceRefs?.[field]),
+      ...nonEmptyRefs(canonical.contentSourceRefs?.[field])
+    ]);
+  }
+  if (Object.values(contentSourceRefs).some((refs) => refs.length)) merged.contentSourceRefs = contentSourceRefs;
+  return merged;
+}
+
 function makeRecord(entry, existing, id, exampleSentence) {
   const term = normalized(entry.term);
   const content = NEW_CONTENT[term];
   const [category, categoryMeta] = entry.schoolLevels.includes("elementary") && !entry.schoolLevels.includes("middle") ? ["elementary", CATEGORY_META.elementary] : ["middle", CATEGORY_META.middle];
-  validateContent(entry, content ?? [existing?.koreanGlosses?.[0], existing?.pronunciationIpa, exampleSentence]);
+  validateContent(entry, content ?? [existing?.koreanGlosses?.[0], existing?.pronunciationIpa, exampleSentence ?? existing?.exampleSentence]);
   const glosses = existing?.koreanGlosses?.length ? existing.koreanGlosses : [content[0]];
   const definitions = existing?.koreanDefinitions?.length ? existing.koreanDefinitions : [content[0]];
   const sentence = existing?.exampleSentence || exampleSentence || content[2];
-  const forms = unique([...(existing?.forms ?? []), entry.term]);
-  const contentSourceRefs = existing
-    ? existing.contentSourceRefs
-    : {
-      meaning: [CONTENT_SOURCE],
-      pronunciation: [CONTENT_SOURCE],
-      example: [CONTENT_SOURCE]
-    };
+  const forms = unique([...(existing?.forms ?? []), existing?.word, entry.term]);
+  const contentSourceRefs = Object.fromEntries(["meaning", "pronunciation", "example"].map((field) => {
+    const refs = nonEmptyRefs(existing?.contentSourceRefs?.[field]);
+    return [field, refs.length ? refs : [CONTENT_SOURCE]];
+  }));
   const record = {
     ...(existing ?? {}),
     id,
-    word: existing?.word ?? entry.term,
+    word: entry.term,
     forms,
     speakText: existing?.speakText ?? entry.term,
     category: existing?.category ?? category,
@@ -137,25 +156,30 @@ export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, re
   }
   const canonical = existingWords ?? loadCanonical(rootDir);
   const schoolCoreOutput = existingSchoolCore ?? loadExistingSchoolCore(rootDir);
-  const byTerm = new Map();
+  const canonicalByTerm = new Map();
+  const schoolCoreByTerm = new Map();
   const canonicalTerms = new Set();
-  const ids = new Set();
   for (const word of canonical) {
     const key = normalized(word.word);
-    if (byTerm.has(key)) throw new Error(`duplicate normalized canonical term ${key}`);
-    byTerm.set(key, word);
+    if (canonicalByTerm.has(key)) throw new Error(`duplicate normalized canonical term ${key}`);
+    canonicalByTerm.set(key, word);
     canonicalTerms.add(key);
-    ids.add(word.id);
     for (const form of word.forms ?? []) {
-      byTerm.set(normalized(form), word);
+      const formKey = normalized(form);
+      if (canonicalByTerm.has(formKey) && canonicalByTerm.get(formKey) !== word) throw new Error(`duplicate normalized canonical term ${formKey}`);
+      canonicalByTerm.set(formKey, word);
       canonicalTerms.add(normalized(form));
     }
   }
   for (const word of schoolCoreOutput) {
     const key = normalized(word.word);
-    if (!byTerm.has(key)) byTerm.set(key, word);
-    for (const form of word.forms ?? []) if (!byTerm.has(normalized(form))) byTerm.set(normalized(form), word);
-    ids.add(word.id);
+    if (schoolCoreByTerm.has(key)) throw new Error(`duplicate normalized school-core term ${key}`);
+    schoolCoreByTerm.set(key, word);
+    for (const form of word.forms ?? []) {
+      const formKey = normalized(form);
+      if (schoolCoreByTerm.has(formKey) && schoolCoreByTerm.get(formKey) !== word) throw new Error(`duplicate normalized school-core term ${formKey}`);
+      schoolCoreByTerm.set(formKey, word);
+    }
   }
   const exampleById = new Map((examples ?? (fs.existsSync(path.join(rootDir, "data", "example-sentences.json")) ? readJson(path.join(rootDir, "data", "example-sentences.json")).items : [])).map((item) => [item.id, item.exampleSentence]));
   const maxId = Math.max(0, ...canonical.map((word) => word.id ?? 0), ...schoolCoreOutput.map((word) => word.id ?? 0));
@@ -165,7 +189,8 @@ export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, re
   const allocated = new Set();
   for (const entry of payload.terms) {
     const key = normalized(entry.term);
-    const existing = byTerm.get(key);
+    const schoolCoreExisting = schoolCoreByTerm.get(key);
+    const existing = mergeExistingRecords(canonicalByTerm.get(key), schoolCoreExisting);
     const id = existing?.id ?? ++nextId;
     if (!canonicalTerms.has(key)) newRecordCount++;
     if (allocated.has(id)) throw new Error(`duplicate generated ID ${id}`);

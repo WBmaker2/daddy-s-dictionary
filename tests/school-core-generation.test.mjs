@@ -72,10 +72,69 @@ test("produces byte-stable output across consecutive runs", () => {
   assert.equal(hash(generateSchoolCorePayload(input)), hash(generateSchoolCorePayload(input)));
 });
 
+test("regenerates the checked-in production payload byte-for-byte", () => {
+  const expected = fs.readFileSync(path.join(ROOT, "data/school-core-words.json"), "utf8");
+  const generated = generateSchoolCorePayload({ rootDir: ROOT });
+  assert.equal(`${JSON.stringify(generated, null, 2)}\n`, expected);
+});
+
+test("prefers existing school-core terms and keeps canonical content with field-level provenance fallback", () => {
+  const input = fixtureInputs();
+  input.inventory.terms = [{
+    term: "student",
+    schoolLevels: ["elementary", "middle"],
+    gradeRefs: ["3", "7"],
+    domain: "classroom",
+    required: true,
+    sourceRefs: ["school-core-policy-v1"],
+    reason: "fixture overlap"
+  }];
+  input.inventory.stats = { total: 1, elementary: 1, middle: 1 };
+  input.existingWords = [{
+    ...read("data/words.json").words.find((word) => word.word === "study"),
+    exampleSentence: "A student studies every day.",
+    contentSourceRefs: {
+      meaning: ["dictionary-verified"],
+      pronunciation: [],
+      example: ["dictionary-verified"]
+    }
+  }];
+  input.existingSchoolCore = [{
+    ...input.existingWords[0],
+    word: "study",
+    contentSourceRefs: {
+      meaning: ["school-core-reviewed-meaning"],
+      pronunciation: [],
+      example: ["school-core-reviewed-example"]
+    }
+  }];
+  const student = generateSchoolCorePayload(input).words[0];
+  assert.equal(student.word, "student");
+  assert.equal(student.id, 2570);
+  assert.deepEqual(student.koreanGlosses, input.existingWords[0].koreanGlosses);
+  assert.deepEqual(student.contentSourceRefs, {
+    meaning: ["school-core-reviewed-meaning", "dictionary-verified"],
+    pronunciation: ["school-core-authored-content-v1"],
+    example: ["school-core-reviewed-example", "dictionary-verified"]
+  });
+  assert.ok(student.forms.includes("study"));
+  assert.ok(student.forms.includes("student"));
+  assert.ok(student.searchKeywords.english.includes("student"));
+});
+
 test("production output contains the approved 90-entry inventory and 27 new records", () => {
   const payload = read("data/school-core-words.json");
   assert.equal(payload.stats.total, 90);
   assert.equal(payload.stats.newRecords, 27);
   assert.equal(payload.words.find((word) => word.word === "january").id, 3490);
   assert.equal(new Set(payload.words.map((word) => word.word)).size, 90);
+  for (const term of ["student", "tired", "hungry"]) {
+    const record = payload.words.find((word) => word.word === term);
+    assert.ok(record);
+    assert.ok(record.forms.includes(term));
+    for (const field of ["meaning", "pronunciation", "example"]) {
+      assert.ok(record.contentSourceRefs[field]?.length);
+      assert.deepEqual(record.contentSourceRefs[field], ["school-core-authored-content-v1"]);
+    }
+  }
 });
