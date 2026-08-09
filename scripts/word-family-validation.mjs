@@ -28,7 +28,11 @@ function comparePayloadSources(payload, registry, referencedSourceIds, errors) {
     payloadById.set(sourceId, source);
     if (!sourceId) errors.push(`payload source ${index} has no ID`);
   }
-  const registryById = new Map((registry?.sources ?? []).map((source) => [source.registryId ?? source.id, source]));
+  const registryById = new Map();
+  for (const [index, source] of (registry?.sources ?? []).entries()) {
+    if (!source || typeof source !== "object" || Array.isArray(source)) continue;
+    registryById.set(source.registryId ?? source.id, source);
+  }
   const sourceIds = new Set([...payloadById.keys(), ...referencedSourceIds]);
   for (const sourceId of sourceIds) {
     const payloadSource = payloadById.get(sourceId);
@@ -67,10 +71,18 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
     try { return buildCanonicalLookup(words); } catch (error) { errors.push(error.message); return new Map(); }
   })();
 
-  try {
-    validateRegistry(registry);
-  } catch (error) {
-    errors.push(`source registry: ${error.message}`);
+  const invalidRegistryEntries = (registry?.sources ?? []).flatMap((source, index) =>
+    !source || typeof source !== "object" || Array.isArray(source)
+      ? [`source registry: sources[${index}] must be an object`]
+      : []
+  );
+  errors.push(...invalidRegistryEntries);
+  if (invalidRegistryEntries.length === 0) {
+    try {
+      validateRegistry(registry);
+    } catch (error) {
+      errors.push(`source registry: ${error.message}`);
+    }
   }
   const hasSchoolCore = words.some((word) => word?.sourceTier === "school-core");
   errors.push(...(validateAliasPayload(payload, { words, allowRuntimeCollisions: hasSchoolCore }).errors ?? []));

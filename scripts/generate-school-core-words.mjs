@@ -85,15 +85,17 @@ function makeRecord(entry, existing, id, exampleSentence) {
   const definitions = existing?.koreanDefinitions?.length ? existing.koreanDefinitions : [content[0]];
   const sentence = existing?.exampleSentence || exampleSentence || content[2];
   const forms = unique([...(existing?.forms ?? []), entry.term]);
-  const contentSourceRefs = {
-    meaning: existing?.contentSourceRefs?.meaning?.length ? existing.contentSourceRefs.meaning : [CONTENT_SOURCE],
-    pronunciation: existing?.contentSourceRefs?.pronunciation?.length ? existing.contentSourceRefs.pronunciation : [CONTENT_SOURCE],
-    example: existing?.contentSourceRefs?.example?.length ? existing.contentSourceRefs.example : [CONTENT_SOURCE]
-  };
+  const contentSourceRefs = existing
+    ? existing.contentSourceRefs
+    : {
+      meaning: [CONTENT_SOURCE],
+      pronunciation: [CONTENT_SOURCE],
+      example: [CONTENT_SOURCE]
+    };
   const record = {
     ...(existing ?? {}),
     id,
-    word: entry.term,
+    word: existing?.word ?? entry.term,
     forms,
     speakText: existing?.speakText ?? entry.term,
     category: existing?.category ?? category,
@@ -118,7 +120,7 @@ function makeRecord(entry, existing, id, exampleSentence) {
     sourceRefs: unique(entry.sourceRefs),
     allocationOrder: entry.allocationOrder ?? undefined
   };
-  record.contentSourceRefs = contentSourceRefs;
+  if (contentSourceRefs !== undefined) record.contentSourceRefs = contentSourceRefs;
   return record;
 }
 

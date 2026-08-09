@@ -103,3 +103,16 @@ test("unreferenced payload sources must still be registered", () => {
   });
   assert(result.errors.some((error) => /payload source extra-unregistered is missing from source registry/i.test(error)));
 });
+
+test("null and non-object registry entries return structured validation errors", () => {
+  const payload = readJson("data/word-aliases.json");
+  const registry = structuredClone(readJson("data/source-registry.json"));
+  registry.sources.unshift(null, "not-a-source");
+
+  const result = validateWordFamilyData({ words: allWords(), payload, registry });
+
+  assert.equal(result.ok, false);
+  assert(result.errors.some((error) => /source registry: sources\[0\] must be an object/i.test(error)));
+  assert(result.errors.some((error) => /source registry: sources\[1\] must be an object/i.test(error)));
+  assert.equal(result.errors.some((error) => /TypeError|Cannot read properties/i.test(error)), false);
+});
