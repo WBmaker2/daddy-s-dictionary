@@ -14,6 +14,7 @@ import { trackOfflineReadiness } from "./lib/offline-status.js";
 import { createAppStartup } from "./lib/app-startup.js";
 import { createLiveAnnouncer } from "./lib/live-announcer.js";
 import { createCoverageSummary, UNAVAILABLE } from "./lib/coverage-summary.js";
+import { findCoverageForWord } from "./lib/coverage-index.js";
 
 const state = {
   dictionary: null,
@@ -49,6 +50,8 @@ const DICTIONARY_FILES = {
   textbookExpressions: { path: "./data/textbook-expressions.json", optional: true },
   textbookWords: { path: "./data/textbook-words.json", optional: true },
   coverageManifest: { path: "./data/coverage-manifest.json", optional: true },
+  schoolCoreWords: { path: "./data/school-core-words.json", optional: true },
+  sourceRegistry: { path: "./data/source-registry.json", optional: true },
   exampleSentences: { path: "./data/example-sentences.json", optional: true }
 };
 const MOBILE_COMPACT_MEDIA = "(max-width: 540px)";
@@ -183,6 +186,8 @@ function renderList(result, rawQuery) {
     const ipa = fragment.querySelector(".word-ipa");
     const forms = fragment.querySelector(".word-forms");
     const badge = fragment.querySelector(".category-badge");
+    const provenanceBadges = fragment.querySelector(".provenance-badges");
+    const coverageDetail = fragment.querySelector(".coverage-detail");
     const glossList = fragment.querySelector(".gloss-list");
     const detailHeading = fragment.querySelector(".detail-heading");
     const definitionList = fragment.querySelector(".definition-list");
@@ -204,6 +209,27 @@ function renderList(result, rawQuery) {
     forms.textContent = alternativeForms.length > 0 ? `같이 찾기: ${alternativeForms.join(", ")}` : "";
     badge.textContent = word.categoryLabel;
     badge.dataset.category = word.category;
+    for (const [level, label] of [["elementary", "초등 기초 보강"], ["middle", "중등 기초 보강"]]) {
+      if (word.schoolCoreLevels?.includes(level)) {
+        const coreBadge = document.createElement("span");
+        coreBadge.className = "provenance-badge school-core-badge";
+        coreBadge.dataset.level = level;
+        coreBadge.textContent = label;
+        provenanceBadges.append(coreBadge);
+      }
+    }
+    const coverage = findCoverageForWord(state.metadata?.coverageIndex, word);
+    if (coverage) {
+      const textbookBadge = document.createElement("span");
+      textbookBadge.className = "provenance-badge textbook-badge";
+      textbookBadge.textContent = "교과서 확인";
+      provenanceBadges.append(textbookBadge);
+      const scopeDetails = [coverage.publisher, coverage.textbookRefs?.join(", "), coverage.gradeRefs?.length ? `학년 ${coverage.gradeRefs.join(", ")}` : ""]
+        .filter(Boolean)
+        .join(" · ");
+      coverageDetail.hidden = !scopeDetails;
+      coverageDetail.textContent = scopeDetails;
+    }
     const match = matchDetails[index];
     if (match?.source === "alias" && match.matchedTerm) {
       const matchNote = document.createElement("p");
@@ -310,6 +336,12 @@ function updateInfoSummary() {
   refs.stats.manifest.textContent = Number.isFinite(scopeCount) ? `${scopeCount}개 범위` : UNAVAILABLE;
   refs.coverageTextbook.textContent = summary.textbookValue;
   refs.coverageManifest.textContent = summary.coverageValue;
+  const coreLine = refs.coverageSchoolCore;
+  if (coreLine) {
+    coreLine.textContent = state.metadata?.schoolCoreStatus === "ready"
+      ? `총 ${state.metadata.schoolCoreCount}개 · 초등 ${state.metadata.schoolCoreElementaryCount}개 · 중등 ${state.metadata.schoolCoreMiddleCount}개`
+      : UNAVAILABLE;
+  }
 }
 
 function bindEvents() {

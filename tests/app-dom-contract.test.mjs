@@ -93,6 +93,8 @@ function createTemplateContentNodeMap(overrides = {}) {
     ".word-ipa": createNode("word-ipa"),
     ".word-forms": createNode("word-forms"),
     ".category-badge": createNode("category-badge"),
+    ".provenance-badges": createNode("provenance-badges"),
+    ".coverage-detail": createNode("coverage-detail"),
     ".gloss-list": createNode("gloss-list"),
     ".detail-heading": createNode("detail-heading"),
     ".definition-list": createNode("definition-list"),

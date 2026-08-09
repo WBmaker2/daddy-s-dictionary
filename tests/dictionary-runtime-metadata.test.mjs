@@ -9,6 +9,12 @@ test("runtime metadata starts with explicit unavailable coverage states", () => 
     aliasCount: 0,
     coverageStatus: "unavailable",
     textbookStatus: "unavailable",
-    coverageMetadata: null
+    coverageMetadata: null,
+    coverageIndex: null,
+    schoolCoreStatus: "unavailable",
+    schoolCoreCount: 0,
+    schoolCoreElementaryCount: 0,
+    schoolCoreMiddleCount: 0,
+    schoolCoreMetadata: { total: 0, elementary: 0, middle: 0 }
   });
 });

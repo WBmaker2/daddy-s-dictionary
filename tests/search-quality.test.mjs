@@ -36,6 +36,8 @@ function loadCommittedWords() {
 
 const committedWords = loadCommittedWords();
 const aliasPayload = loadPayload("data/word-aliases.json");
+const schoolCoreWords = loadPayload("data/school-core-words.json").words;
+const runtimeWords = [...committedWords, ...schoolCoreWords.filter((core) => !committedWords.some((word) => word.word === core.word))];
 
 function search(query) {
   return filterWords({
@@ -175,6 +177,23 @@ test("searchWords counts all matches before limiting results", () => {
 
   assert(result.total > 60);
   assert.equal(result.items.length, 6);
+});
+
+test("runtime school core resolves January spelling variants to one canonical card", () => {
+  for (const query of ["january", "January", "JANUARY"]) {
+    const result = searchWords({ words: runtimeWords, rawQuery: query, category: "all" });
+    assert.equal(result.items.length, 1, query);
+    assert.equal(result.items[0].word, "january");
+  }
+});
+
+test("school core category filters include shared levels but exclude elementary-only records", () => {
+  const shared = { id: 9001, word: "shared-core", forms: ["shared-core"], searchKeywords: { english: ["shared-core"], korean: [] }, schoolCoreLevels: ["elementary", "middle"], category: "middle" };
+  const elementaryOnly = { id: 9002, word: "elementary-core", forms: ["elementary-core"], searchKeywords: { english: ["elementary-core"], korean: [] }, schoolCoreLevels: ["elementary"], category: "elementary" };
+  const words = [...runtimeWords, shared, elementaryOnly];
+  assert.equal(searchWords({ words, rawQuery: "shared-core", category: "elementary" }).items.some((word) => word.word === "shared-core"), true);
+  assert.equal(searchWords({ words, rawQuery: "shared-core", category: "middle" }).items.some((word) => word.word === "shared-core"), true);
+  assert.equal(searchWords({ words, rawQuery: "elementary-core", category: "middle" }).items.some((word) => word.word === "elementary-core"), false);
 });
 
 test("filterWords preserves the legacy default limit of 60 results", () => {

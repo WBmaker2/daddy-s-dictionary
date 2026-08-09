@@ -22,6 +22,17 @@ test("search UI keeps the speech actions discoverable", () => {
   assert.match(source, /class="check-button"[^>]*>말하기 점검</);
 });
 
+test("search UI exposes separate school-core and verified textbook provenance hooks", () => {
+  const source = indexHtml();
+  const appSource = fs.readFileSync(path.join(ROOT, "app.js"), "utf8");
+  assert.match(source, /class="provenance-badges"[^>]*aria-label="어휘 근거"/);
+  assert.match(source, /class="coverage-detail"[^>]*hidden/);
+  assert.match(source, /id="coverage-school-core"/);
+  assert.match(appSource, /초등 기초 보강/);
+  assert.match(appSource, /중등 기초 보강/);
+  assert.match(appSource, /교과서 확인/);
+});
+
 test("coverage summary uses stable Korean labels and honest unavailable values", () => {
   assert.deepEqual(createCoverageSummary({
     aliasStatus: "ready",

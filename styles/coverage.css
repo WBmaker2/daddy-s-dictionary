@@ -27,6 +27,40 @@
   color: var(--ink);
 }
 
+.provenance-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  min-width: 0;
+}
+
+.provenance-badge {
+  max-width: 100%;
+  padding: 4px 8px;
+  border: 1px solid rgba(15, 124, 115, 0.2);
+  border-radius: 999px;
+  color: var(--accent-strong);
+  background: rgba(15, 124, 115, 0.08);
+  font-size: 0.76rem;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.textbook-badge {
+  border-color: rgba(239, 156, 86, 0.32);
+  color: #8a4c17;
+  background: rgba(239, 156, 86, 0.12);
+}
+
+.coverage-detail {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
 .match-note {
   margin: -2px 0 14px;
   padding: 8px 11px;

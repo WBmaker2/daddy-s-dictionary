@@ -19,7 +19,8 @@ function createWord(overrides = {}) {
     searchKeywords: overrides.searchKeywords ?? {
       english: [word.toLowerCase()],
       korean: [`뜻-${id}`]
-    }
+    },
+    ...(overrides.schoolCoreLevels ? { schoolCoreLevels: overrides.schoolCoreLevels } : {})
   };
 }
 
@@ -28,6 +29,13 @@ const DICTIONARY_FILES = {
   supplemental: { path: "./data/supplemental-words.json", optional: true },
   textbookExpressions: { path: "./data/textbook-expressions.json", optional: true },
   exampleSentences: { path: "./data/example-sentences.json", optional: true }
+};
+
+const SCHOOL_CORE_FILES = {
+  ...DICTIONARY_FILES,
+  schoolCoreWords: { path: "./data/school-core-words.json", optional: true },
+  sourceRegistry: { path: "./data/source-registry.json", optional: true },
+  coverageManifest: { path: "./data/coverage-manifest.json", optional: true }
 };
 
 function createBaseDictionary() {
@@ -265,4 +273,43 @@ test("loadDictionaryData forwards custom paths and optional flags from the file 
     ["/custom/expressions.json", true],
     ["/custom/examples.json", true]
   ]);
+});
+
+test("school core is optional, keeps official stats unchanged, and exposes counts", async () => {
+  const core = { stats: { total: 1, elementary: 1, middle: 1 }, words: [createWord({
+    id: 2,
+    word: "january",
+    category: "middle",
+    schoolCoreLevels: ["elementary", "middle"]
+  })] };
+  const result = await loadDictionaryData({
+    files: SCHOOL_CORE_FILES,
+    loadFile: async (path) => {
+      if (path === "./data/words.json") return createBaseDictionary();
+      if (path === "./data/school-core-words.json") return core;
+      return null;
+    }
+  });
+
+  assert.equal(result.metadata.schoolCoreStatus, "ready");
+  assert.deepEqual(result.metadata.schoolCoreMetadata, { total: 1, elementary: 1, middle: 1 });
+  assert.deepEqual(result.dictionary.stats, { elementary: 1 });
+  assert.equal(result.dictionary.words.some((word) => word.word === "january"), true);
+});
+
+test("malformed school core reports an optional error without breaking search data", async () => {
+  const reports = [];
+  const result = await loadDictionaryData({
+    files: SCHOOL_CORE_FILES,
+    loadFile: async (path) => {
+      if (path === "./data/words.json") return createBaseDictionary();
+      if (path === "./data/school-core-words.json") return { words: null };
+      return null;
+    },
+    onOptionalError: (report) => reports.push(report)
+  });
+
+  assert.equal(result.metadata.schoolCoreStatus, "unavailable");
+  assert.equal(result.dictionary.words[0].word, "Apple");
+  assert(reports.some((report) => report.path === "./data/school-core-words.json"));
 });
