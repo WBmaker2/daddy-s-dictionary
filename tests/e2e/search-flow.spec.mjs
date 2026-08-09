@@ -42,7 +42,7 @@ test("upgrades from a legacy cache-first controller without a second reload", as
   const offlineJanuaryCard = page.locator(".result-card").first();
   await expect(offlineJanuaryCard.locator(".word-title")).toHaveText("january");
   await expect(offlineJanuaryCard).toContainText("1월");
-  await expect(offlineJanuaryCard.locator(".school-core-badge")).toHaveText("초등 기초 보강");
+  await expect(offlineJanuaryCard.locator('.school-core-badge[data-level="elementary"]')).toHaveText("초등 기초 보강");
   await context.setOffline(false);
 });
 
@@ -94,7 +94,7 @@ test("searches school-core calendar vocabulary case-insensitively", async ({ pag
     const card = page.locator(".result-card").first();
     await expect(card.locator(".word-title")).toHaveText("january");
     await expect(card).toContainText("1월");
-    await expect(card.locator(".school-core-badge")).toHaveText("초등 기초 보강");
+    await expect(card.locator('.school-core-badge[data-level="elementary"]')).toHaveText("초등 기초 보강");
     await expect(card.locator(".textbook-badge")).toHaveCount(0);
     canonicalIds.push(await card.getAttribute("data-word-id"));
   }
