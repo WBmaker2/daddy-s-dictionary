@@ -4,7 +4,7 @@
 
 - Base review HEAD: `8e3ddfb`
 - Corrective code/test commit: `b8da824`
-- Final provenance code/test follow-up: `0425985`
+- Final provenance code/test follow-ups: `0425985`, `c172c0b`
 - Repository: `/Users/kimhongnyeon/Dev/codex/daddy's-dictionary`
 - Production textbook scope remains `unavailable`; no textbook terms or artifacts were added.
 - The user plan/spec, `.playwright-mcp/`, Task 6 screenshots, and the pre-existing Task 1 report edit were not staged.
@@ -19,7 +19,7 @@
 
 ## Verification
 
-- `npm run test:data`: **314 passed, 0 failed**. The nine additional tests cover final-review provenance and scope metadata regressions.
+- `npm run test:data`: **316 passed, 0 failed**. The eleven additional tests cover final-review provenance and scope metadata regressions.
 - `npm run generate:data:aliases`: **passed**; `data/word-aliases.json` had no diff afterward.
 - `npm run check:data:partial`: **passed**; base `3000/800/1200/1000`, school-core `90/90`, textbook `unavailable 0/0`.
 - `npm run check:data:strict`: **passed** with the same counts and availability state.

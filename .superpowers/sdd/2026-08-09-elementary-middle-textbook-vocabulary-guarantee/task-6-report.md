@@ -2,14 +2,14 @@
 
 ## Current Verification
 
-This section supersedes earlier intermediate review snapshots. The final review correction is code/test commit `0425985`; report hash documentation is committed separately.
+This section supersedes earlier intermediate review snapshots. The final review correction is code/test commits `0425985` and `c172c0b`; report hash documentation is committed separately.
 
-- `npm run test:data` - PASS, 314/314 tests. The nine additional tests cover textbook provenance and scope metadata fail-closed behavior.
+- `npm run test:data` - PASS, 316/316 tests. The eleven additional tests cover textbook provenance and scope metadata fail-closed behavior.
 - `npm run generate:data:aliases` - PASS; `data/word-aliases.json` has no diff.
 - `npm run check:data:partial` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
 - `npm run check:data:strict` - PASS; school-core `90/90`, textbook scope `unavailable 0/0`.
 - `npm run analyze:data` - PASS; school-core searchable coverage `90/90`, merged unique `3516`.
-- `node --test tests/coverage-index.test.mjs tests/precache-coverage.test.mjs tests/build-pages.test.mjs tests/performance-budgets.test.mjs` - PASS, 50/50.
+- `node --test tests/coverage-index.test.mjs tests/precache-coverage.test.mjs tests/build-pages.test.mjs tests/performance-budgets.test.mjs` - PASS, 52/52.
 - `npm run build:pages` - PASS.
 - `npm run check:performance` - PASS. Data payload `2,780,424` bytes (2.65 MiB / 6 MiB); service-worker precache `3,844,664` bytes (3.67 MiB / 8 MiB).
 - Targeted desktop/mobile Playwright search flow - PASS, 12/12, including offline `january`, canonical ID case variants, school filters, focus/search-first flow, and unavailable textbook coverage.
@@ -35,9 +35,9 @@ This section supersedes earlier intermediate review snapshots. The final review 
 - Original Task 6 implementation: `430187e`.
 - Task 6 test/review corrections: `19c6474`, `033f546`.
 - Whole-branch corrective code/test commit: `b8da824`.
-- Final provenance code/test commit: `0425985`.
+- Final provenance code/test commits: `0425985`, `c172c0b`.
 - Whole-branch corrective report: `.superpowers/sdd/2026-08-09-elementary-middle-textbook-vocabulary-guarantee/whole-branch-corrective-report.md`.
-- Whole-branch corrective report SHA-256: `1692b0d33854f1323c7467b3f880922037eb1bff9a029bdc662099ffd8b26a49`.
+- Whole-branch corrective report SHA-256: `fabf0ca6c7a886daec4fd5388154f4895935587276964a89d45949386f6984ff`.
 
 ## Scope Guard
 
