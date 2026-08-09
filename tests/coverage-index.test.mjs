@@ -61,7 +61,9 @@ for (const [label, change] of [
   ["missing gradeRefs", (payload) => { delete payload.scopes[0].gradeRefs; }],
   ["empty gradeRefs", (payload) => { payload.scopes[0].gradeRefs = []; }],
   ["missing schoolLevels", (payload) => { delete payload.scopes[0].schoolLevels; }],
-  ["empty schoolLevels", (payload) => { payload.scopes[0].schoolLevels = []; }]
+  ["empty schoolLevels", (payload) => { payload.scopes[0].schoolLevels = []; }],
+  ["non-string schoolLevels", (payload) => { payload.scopes[0].schoolLevels = ["elementary", 4]; }],
+  ["non-string gradeRefs", (payload) => { payload.scopes[0].gradeRefs = [4]; }]
 ]) {
   test(`coverage index rejects ${label} provenance metadata`, () => {
     const payload = structuredClone(manifest);
