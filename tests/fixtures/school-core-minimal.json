@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "policyVersion": "school-core-v1",
+  "sources": ["fixture"],
+  "stats": {"total": 1, "elementary": 1, "middle": 0},
+  "terms": [
+    {
+      "term": "january",
+      "schoolLevels": ["elementary"],
+      "gradeRefs": ["3"],
+      "domain": "calendar",
+      "required": true,
+      "sourceRefs": ["fixture"],
+      "reason": "fixture calendar term"
+    }
+  ]
+}

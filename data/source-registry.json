@@ -38,6 +38,25 @@
         "type": "public-url",
         "ref": "https://krdict.korean.go.kr/"
       }
+    },
+    {
+      "id": "school-core-policy-v1",
+      "registryId": "school-core-policy-v1",
+      "title": "초·중등 기초 어휘 기준선 정책 v1",
+      "name": "초·중등 기초 어휘 기준선 정책 v1",
+      "publisher": "Hong's Vibe Coding Lab",
+      "owner": "Hong's Vibe Coding Lab",
+      "sourceClass": "product-policy",
+      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-policy-v1.md",
+      "retrievalMethod": "checked-in-repository-record",
+      "retrievedAt": "2026-08-09T00:00:00.000Z",
+      "licenseStatus": "verified",
+      "approvedFor": ["word"],
+      "artifacts": [],
+      "permissionEvidence": {
+        "type": "repository-record",
+        "ref": "docs/source-evidence/school-core-policy-v1.md"
+      }
     }
   ]
 }

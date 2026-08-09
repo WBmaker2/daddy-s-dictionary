@@ -13,6 +13,7 @@
     "import:data:supplemental": "python3 scripts/import-wordbook-xls.py",
     "import:data:textbook": "node scripts/import-textbook-corpus.mjs",
     "check:data": "node scripts/check-data.mjs",
+    "check:data:school-core": "node scripts/school-core-vocabulary.mjs",
     "check:data:strict": "node scripts/check-data.mjs --strict",
     "check:data:partial": "node scripts/check-data.mjs --partial",
     "check:performance": "node scripts/check-performance-budgets.mjs",
