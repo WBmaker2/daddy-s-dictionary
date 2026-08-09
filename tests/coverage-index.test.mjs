@@ -135,6 +135,22 @@ test("coverage-only extracted input hash mismatch never enters the index", () =>
   assert.equal(findCoverageForWord(index, word), null);
 });
 
+for (const [label, change] of [
+  ["malformed artifact hash", (payload) => { payload.scopes[0].artifacts[0].artifactSha256 = "not-a-sha"; }],
+  ["malformed coverage hash", (payload) => { payload.scopes[0].coverage[0].extractedInputSha256 = "NOT-A-SHA"; }],
+  ["uppercase hash", (payload) => { payload.scopes[0].coverage[0].artifactSha256 = "A".repeat(64); }]
+]) {
+  test(`coverage index rejects ${label} and stays empty`, () => {
+    const payload = structuredClone(manifest);
+    change(payload);
+    const index = buildCoverageIndex({ manifest: payload, registry, words: [word] });
+
+    assert.equal(index.valid, false);
+    assert.deepEqual(index.entries, []);
+    assert.equal(findCoverageForWord(index, word), null);
+  });
+}
+
 test("term-only lookup is safely ambiguous across verified scopes while canonical lookup aggregates", () => {
   const secondManifest = structuredClone(manifest);
   secondManifest.scopes[0].scopeId = "grade-5";
