@@ -188,3 +188,14 @@ test("partial mode keeps complete school-core checks while textbook scope stays 
   assert.equal(result.summary.textbookScopeCoverage.status, "unavailable");
   assert.equal(result.summary.textbookScopeCoverage.expectedArtifactCount, 0);
 });
+
+test("partial mode fails closed when school-core provenance registry is unavailable", () => {
+  const tempRoot = copyRepositoryFixture("check-school-core-provenance-registry-");
+  fs.rmSync(path.join(tempRoot, "data/source-registry.json"));
+
+  const result = validateDataSet(loadRepositoryData({ rootDir: tempRoot, mode: "partial" }));
+
+  assert.equal(result.ok, false);
+  assert(result.errors.some((error) => /source-registry.*required.*school-core provenance.*partial mode/i.test(error)));
+  assert.equal(result.summary.schoolCoreCoverage.status, "ready");
+});

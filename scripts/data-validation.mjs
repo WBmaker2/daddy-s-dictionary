@@ -131,6 +131,7 @@ export function validateDataSet(dataSet, options = {}) {
       try { canonicalSnapshot = loadJson(snapshotPath); } catch (error) { errors.push(`canonical ID snapshot could not be loaded: ${snapshotPath} (${error.message})`); }
     }
   }
+  if (!sourceRegistry && mode === "partial") errors.push("source-registry payload is required to validate school-core provenance in partial mode");
   if (base) {
     validateDictionaryPayload(base, "base", errors); validateWordEntries(base.words, "base", errors, { allowedCategories: DATASET_CONFIG.base.allowedCategories });
     validateStats(base.stats, errors, "base", countWordsByCategory(base.words ?? []), DATASET_CONFIG.base.allowedCategories); validateBaseDerivedStats(base.stats, base.words, errors); validateExpectedStats(base.stats, expectedStats.base, errors, "base");
