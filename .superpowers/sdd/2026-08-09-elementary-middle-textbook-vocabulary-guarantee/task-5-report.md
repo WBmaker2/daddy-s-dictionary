@@ -38,4 +38,4 @@
 ## Commit
 
 - Commit: `test: enforce school core vocabulary coverage`
-- Hash: pending until commit is created.
+- Hash: `23e5844`
