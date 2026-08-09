@@ -53,3 +53,13 @@
 - Exact brief verification: focused command PASS, 36 tests; `npm run check:data:partial` PASS; `npm run check:data:strict` PASS; `npm run analyze:data` PASS.
 - Connected regression suite: PASS, 70 tests.
 - Review fix commit: `30cb26e`
+
+## Follow-up Review Fix
+
+- Partial validation now fails closed when `source-registry.json` is unavailable, because school-core provenance cannot be verified without it.
+- Regression coverage removes the source registry from a temporary partial fixture and asserts validation failure with the school-core provenance error.
+- Focused validation tests: PASS, 25 tests.
+- `npm run check:data:partial`: PASS.
+- `npm run check:data:strict`: PASS.
+- `npm run analyze:data`: PASS. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
+- Code fix commit: `74f6af5`.
