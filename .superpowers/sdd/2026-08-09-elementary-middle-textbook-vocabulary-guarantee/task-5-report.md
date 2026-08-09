@@ -63,3 +63,15 @@
 - `npm run check:data:strict`: PASS.
 - `npm run analyze:data`: PASS. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
 - Code fix commit: `74f6af5`.
+
+## Final Review Fix
+
+- `scripts/word-family-validation.mjs` now reports null and non-object source-registry entries as structured errors without allowing `TypeError` to escape in partial or strict validation paths.
+- Added a direct regression test covering both null and non-object registry entries.
+- Restored `scripts/generate-school-core-words.mjs` to the Task 5 기준 commit `1cd6e99`; generated data and validation checks remain unchanged.
+- Final focused tests: PASS, 51 tests.
+- Null registry direct fixture: PASS; no `TypeError` or property-access exception.
+- `npm run check:data:partial`: PASS.
+- `npm run check:data:strict`: PASS.
+- `npm run analyze:data`: PASS. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
+- Fix commit: `cb131ff`.
