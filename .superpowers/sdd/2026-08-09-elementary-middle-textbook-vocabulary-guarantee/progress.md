@@ -12,6 +12,7 @@
 - Task 6: complete (commits `430187e`, `5c7e072`, `19c6474`, `1efd5fd`, `033f546`, `8e3ddfb`; final scoped review approved; corrective E2E now 23 passed/1 skipped)
 - Whole-branch review: complete (corrective code/test `b8da824`, report/hash docs `aa72661`; all listed findings closed; Node 305/305, targeted E2E 10 passed, full E2E 23 passed/1 skipped)
 - Final review P1/P2 follow-up: code/test `e618fe6`; scope metadata and generator split verified; Node 332/332, full search-flow 23 passed/1 skipped; documentation/hash kept separate
+- Generator reproducibility P1 follow-up: code/test `36ed9d2`; school-core regeneration is byte-stable, Node 334/334, direct search-flow 23 passed/1 skipped; corrective reports/hash documentation kept separate
 
 ## Rules
 
