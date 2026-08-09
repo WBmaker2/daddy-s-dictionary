@@ -1,6 +1,6 @@
 # 학교 어휘 기준선 보고서
 
-- 기준선 입력 fingerprint: f88abe8069ebfb5a3e7fd819a56a10d5d950350f837fca341ad69bcd11bc9953
+- 기준선 입력 fingerprint: 6f91b8128be18d869d7c4a0a5a80f27e4fc5572f4dfdb6ba7df1090ca9c3de8f
 - 기본 어휘: 3000개 (초등 800, 중등 1200, 고등 1000)
 - 보강 어휘: 407개
 - 교과서 표현: 82개

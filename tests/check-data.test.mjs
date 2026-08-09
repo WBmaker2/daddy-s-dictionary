@@ -17,6 +17,19 @@ test("validateDataSet returns errors instead of throwing for malformed word payl
   });
 });
 
+test("partial validation fails closed when the school-core baseline is absent", () => {
+  const result = validateDataSet({
+    mode: "partial",
+    base: createDictionary([], { total: 0, elementary: 0, middle: 0, high: 0, dictUnmatched: 0, missingGlosses: 0 }),
+    supplemental: null,
+    textbookExpressions: null,
+    exampleSentences: null
+  });
+  assert.equal(result.ok, false);
+  assert(result.errors.some((error) => /school-core dataset is required in all validation modes/i.test(error)));
+  assert(result.errors.some((error) => /school-core inventory is required in all validation modes/i.test(error)));
+});
+
 test("validateDataSet reports merged word shape, id integrity, and example join issues", () => {
   const result = validateDataSet({
     mode: "strict",
@@ -180,29 +193,21 @@ test("validateDataSet applies default strict example coverage thresholds", () =>
 });
 
 test("validateDataSet does not enforce example coverage in partial mode when optional files are missing", () => {
-  const result = validateDataSet({
-    mode: "partial",
-    base: createDictionary(
-      [createWord({ id: 1, category: "elementary", matchedDictionaryForms: [] })],
-      {
-        total: 1,
-        elementary: 1,
-        middle: 0,
-        high: 0,
-        dictUnmatched: 1,
-        missingGlosses: 0
-      }
-    ),
-    supplemental: null,
-    textbookExpressions: null,
-    exampleSentences: null
-  });
+  const dataset = loadRepositoryData({ rootDir: new URL("..", import.meta.url).pathname, mode: "partial" });
+  dataset.exampleSentences = null;
+  dataset.supplemental = null;
+  dataset.textbookExpressions = null;
+  dataset.wordAliases = null;
+  dataset.coverageManifest = null;
+  dataset.textbookWords = null;
+  const result = validateDataSet(dataset);
 
   assert.equal(result.ok, true);
-  assert.equal(result.summary.exampleCoverage.base.total, 1);
+  assert.equal(result.summary.exampleCoverage.base.total, 3000);
   assert.equal(result.summary.exampleCoverage.base.covered, 0);
   assert.equal(result.summary.exampleCoverage.base.ratio, 0);
   assert.equal(result.summary.exampleCoverage.supplemental.total, 0);
+  assert.equal(result.summary.schoolCoreCoverage.status, "incomplete");
 });
 
 test("validateDataSet rejects strict example coverage misses", () => {

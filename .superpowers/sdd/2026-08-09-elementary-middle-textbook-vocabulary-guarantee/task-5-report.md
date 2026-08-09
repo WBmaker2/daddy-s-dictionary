@@ -39,3 +39,17 @@
 
 - Commit: `test: enforce school core vocabulary coverage`
 - Hash: `23e5844`
+
+## Review Fixes
+
+- Analyzer searchable coverage now intersects required inventory terms by normalized canonical word; extra generated terms cannot compensate for missing `january`.
+- School-core inventory and generated output are required in both strict and partial loading/validation modes. Partial mode still permits optional supporting/textbook data to be unavailable when the core baseline is complete.
+- Required inventory terms must equal generated core `word`; forms alone no longer satisfy coverage. Existing base canonical word/forms/category and IDs remain preserved in the merged validation graph.
+- The duplicate graph now includes school-core cross-dataset and internal collisions. Production remains `90/90`, with base stats unchanged.
+- Generated existing core records receive registry-approved content refs when missing, and the output uses required canonical words for `student`, `tired`, and `hungry`.
+
+## Review Verification
+
+- Exact brief verification: focused command PASS, 36 tests; `npm run check:data:partial` PASS; `npm run check:data:strict` PASS; `npm run analyze:data` PASS.
+- Connected regression suite: PASS, 70 tests.
+- Review fix commit: pending until commit is created.

@@ -24,7 +24,7 @@ function validateExpectedStats(stats, expectedStats, errors, label) {
 function buildSchoolCoreCoverage({ inventory, schoolCore, exampleCoverage, mergedWords }) {
   const required = buildRequiredSchoolCoreLookup(inventory);
   const outputByTerm = new Map();
-  for (const word of schoolCore?.words ?? []) for (const term of [word?.word, ...(word?.forms ?? [])]) outputByTerm.set(normalizeSchoolCoreTerm(term), word);
+  for (const word of schoolCore?.words ?? []) outputByTerm.set(normalizeSchoolCoreTerm(word?.word), word);
   const searchable = [...required.keys()].filter((term) => {
     const word = outputByTerm.get(term);
     if (!word) return false;
@@ -87,7 +87,7 @@ export function loadRepositoryData({ rootDir = process.cwd(), mode = "strict" } 
     } else result[key] = loadJson(filePath);
   }
   const schoolCoreInventoryPath = path.join(rootDir, DATA_DIR, "school-core-vocabulary.json");
-  if (normalizedMode === "strict" && !fs.existsSync(schoolCoreInventoryPath)) throw new Error(`Missing required data file: ${schoolCoreInventoryPath}`);
+  if (!fs.existsSync(schoolCoreInventoryPath)) throw new Error(`Missing required data file: ${schoolCoreInventoryPath}`);
   if (fs.existsSync(schoolCoreInventoryPath)) result.schoolCoreInventory = loadJson(schoolCoreInventoryPath);
   const snapshotPath = path.join(rootDir, "tests", "fixtures", "canonical-id-snapshot.json");
   if (normalizedMode === "strict" && !fs.existsSync(snapshotPath)) throw new Error(`Missing required canonical ID snapshot: ${snapshotPath}`);
@@ -116,6 +116,8 @@ export function validateDataSet(dataSet, options = {}) {
   let canonicalSnapshot = options.canonicalSnapshot ?? dataSet?.canonicalSnapshot ?? null;
 
   if (!base) errors.push("base dataset is required");
+  if (!schoolCore) errors.push("school-core dataset is required in all validation modes");
+  if (!schoolCoreInventory) errors.push("school-core inventory is required in all validation modes");
   if (mode === "strict") {
     if (!supplemental) errors.push("supplemental dataset is required in strict mode");
     if (!textbookExpressions) errors.push("textbook-expressions dataset is required in strict mode");
@@ -124,8 +126,6 @@ export function validateDataSet(dataSet, options = {}) {
     if (!coverageManifest) errors.push("coverage-manifest payload is required in strict mode");
     if (!sourceRegistry) errors.push("source-registry payload is required in strict mode");
     if (!textbookWords) errors.push("textbook-words payload is required in strict mode");
-    if (!schoolCore) errors.push("school-core dataset is required in strict mode");
-    if (!schoolCoreInventory) errors.push("school-core inventory is required in strict mode");
     if (!fs.existsSync(snapshotPath)) errors.push(`canonical ID snapshot is required in strict mode: ${snapshotPath}`);
     else if (!canonicalSnapshot) {
       try { canonicalSnapshot = loadJson(snapshotPath); } catch (error) { errors.push(`canonical ID snapshot could not be loaded: ${snapshotPath} (${error.message})`); }
@@ -157,11 +157,8 @@ export function validateDataSet(dataSet, options = {}) {
     for (const word of schoolCore.words ?? []) {
       const term = normalizeSchoolCoreTerm(word?.word);
       if (outputByTerm.has(term)) errors.push(`school-core output duplicate normalized term ${term}`);
-      for (const form of [word.word, ...(word.forms ?? [])]) {
-        const normalizedForm = normalizeSchoolCoreTerm(form);
-        if (required.has(normalizedForm)) outputByTerm.set(normalizedForm, word);
-      }
-      const inventoryEntry = required.get(term) ?? required.get((word.forms ?? []).map(normalizeSchoolCoreTerm).find((form) => required.has(form)));
+      outputByTerm.set(term, word);
+      const inventoryEntry = required.get(term);
       if (!inventoryEntry) errors.push(`school-core output term ${term} is not required by inventory`);
       else {
         for (const field of ["schoolLevels", "gradeRefs"]) {

@@ -11,7 +11,7 @@ export const DATASET_CONFIG = {
   coverageManifest: { filename: "coverage-manifest.json", label: "coverage-manifest", required: false },
   sourceRegistry: { filename: "source-registry.json", label: "source-registry", required: false },
   textbookWords: { filename: "textbook-words.json", label: "textbook-words", required: false },
-  schoolCore: { filename: "school-core-words.json", label: "school-core", required: false }
+  schoolCore: { filename: "school-core-words.json", label: "school-core", required: true }
 };
 export const MERGED_CATEGORY_KEYS = new Set([
   ...DATASET_CONFIG.base.allowedCategories,
@@ -128,7 +128,10 @@ export function buildMergedWords({ base, supplemental, textbookExpressions, scho
   ];
   for (const core of schoolCore?.words ?? []) {
     const index = words.findIndex((word) => word?.id === core?.id || normalizeEnglish(String(word?.word ?? "")) === normalizeEnglish(String(core?.word ?? "")));
-    if (index >= 0) words[index] = { ...words[index], ...core, id: words[index].id };
+    if (index >= 0) {
+      const canonical = words[index];
+      words[index] = { ...canonical, ...core, id: canonical.id, word: canonical.word, forms: canonical.forms, category: canonical.category };
+    }
     else if (core?.id) words.push(core);
   }
   if (!exampleSentences || !Array.isArray(exampleSentences.items)) return words;

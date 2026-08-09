@@ -158,7 +158,7 @@ test("validates word-family fixtures and their source registry contract", () => 
   assert.deepEqual(collidedAliases, ["left", "saw"]);
 });
 
-test("has no normalized canonical duplicates across baseline files", () => {
+test("reports school-core overlaps in the merged duplicate graph", () => {
   const entries = [
     ...readEntries("data/words.json"),
     ...readEntries("data/supplemental-words.json"),
@@ -168,7 +168,7 @@ test("has no normalized canonical duplicates across baseline files", () => {
   const keys = entries.map((entry) => normalize(entry.word));
 
   assert.equal(new Set(keys).size, keys.length);
-  assert.deepEqual(buildReport(ROOT).normalizedDuplicateKeys, []);
+  assert(buildReport(ROOT).normalizedDuplicateKeys.some((entry) => entry.key === "book" && entry.datasets.includes("schoolCore")));
 });
 
 test("requires one non-empty example for every baseline ID", () => {
@@ -200,4 +200,36 @@ test("reports removed required school-core terms by school level", () => {
   const report = buildReport(tempRoot);
   assert.deepEqual(report.schoolCore.missingRequiredTerms, ["january"]);
   assert.deepEqual(report.schoolCore.missingRequiredTermsByLevel, { elementary: ["january"], middle: ["january"] });
+});
+
+test("school-core searchable coverage intersects required canonical terms", () => {
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "school-core-searchable-intersection-"));
+  fs.cpSync(path.join(ROOT, "data"), path.join(tempRoot, "data"), { recursive: true });
+  const schoolCorePath = path.join(tempRoot, "data", "school-core-words.json");
+  const schoolCore = JSON.parse(fs.readFileSync(schoolCorePath, "utf8"));
+  const january = schoolCore.words.find((entry) => entry.word === "january");
+  schoolCore.words = schoolCore.words.filter((entry) => entry.word !== "january");
+  schoolCore.words.push({ ...january, id: 99999, word: "extra-core", forms: ["extra-core"], searchKeywords: { ...january.searchKeywords, english: ["extra-core"] } });
+  fs.writeFileSync(schoolCorePath, `${JSON.stringify(schoolCore, null, 2)}\n`);
+
+  const report = buildReport(tempRoot);
+  assert.deepEqual(report.schoolCore.missingRequiredTerms, ["january"]);
+  assert.equal(report.schoolCoreCoverage.searchableTotal, 89);
+  assert.equal(report.schoolCoreCoverage.termCoverageRatio, 89 / 90);
+  assert.equal(report.schoolCoreCoverage.status, "incomplete");
+});
+
+test("school-core canonical and internal duplicate terms appear in the merged duplicate graph", () => {
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "school-core-duplicate-graph-"));
+  fs.cpSync(path.join(ROOT, "data"), path.join(tempRoot, "data"), { recursive: true });
+  const schoolCorePath = path.join(tempRoot, "data", "school-core-words.json");
+  const schoolCore = JSON.parse(fs.readFileSync(schoolCorePath, "utf8"));
+  const duplicate = { ...schoolCore.words[0], id: 99998, word: "abandon", forms: ["abandon"], searchKeywords: { english: ["abandon"], korean: ["버리다"] } };
+  schoolCore.words.push(duplicate, { ...duplicate, id: 99997 });
+  fs.writeFileSync(schoolCorePath, `${JSON.stringify(schoolCore, null, 2)}\n`);
+
+  const duplicateKeys = buildReport(tempRoot).normalizedDuplicateKeys;
+  const abandon = duplicateKeys.find((entry) => entry.key === "abandon");
+  assert(abandon);
+  assert.deepEqual(abandon.datasets, ["base", "schoolCore"]);
 });

@@ -41,13 +41,22 @@ test("strict mode requires committed supporting datasets to exist", () => {
 });
 
 test("partial mode allows missing supporting datasets", () => {
-  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "check-data-partial-"));
-  writeJson(path.join(tempRoot, "data", "words.json"), createDictionary([createWord({ id: 1 })], { total: 3000, elementary: 800, middle: 1200, high: 1000 }));
+  const tempRoot = copyRepositoryFixture("check-data-partial-");
+  for (const relativePath of [
+    "data/supplemental-words.json",
+    "data/textbook-expressions.json",
+    "data/example-sentences.json",
+    "data/word-aliases.json",
+    "data/coverage-manifest.json",
+    "data/textbook-words.json"
+  ]) fs.rmSync(path.join(tempRoot, relativePath));
   const dataset = loadRepositoryData({ rootDir: tempRoot, mode: "partial" });
   assert.equal(dataset.mode, "partial");
   assert.equal(dataset.supplemental, null);
   assert.equal(dataset.textbookExpressions, null);
   assert.equal(dataset.exampleSentences, null);
+  assert(dataset.schoolCore);
+  assert(dataset.schoolCoreInventory);
 });
 
 test("strict mode requires the canonical ID snapshot while partial mode keeps it optional", () => {
@@ -100,7 +109,9 @@ test("strict loading requires both school-core inventory and generated output", 
   for (const relativePath of ["data/school-core-vocabulary.json", "data/school-core-words.json"]) {
     const tempRoot = copyRepositoryFixture("check-school-core-required-");
     fs.rmSync(path.join(tempRoot, relativePath));
-    assert.throws(() => loadRepositoryData({ rootDir: tempRoot, mode: "strict" }), /Missing required data file/);
+    for (const mode of ["strict", "partial"]) {
+      assert.throws(() => loadRepositoryData({ rootDir: tempRoot, mode }), /Missing required data file/);
+    }
   }
 });
 
@@ -151,6 +162,21 @@ test("strict validation compares school-core terms, metadata, stats, and content
     assert.equal(result.ok, false);
     assert(result.errors.some((error) => pattern.test(error)), `${pattern} was not reported: ${result.errors.join(" | ")}`);
   }
+});
+
+test("required school-core terms must be canonical words, not only forms", () => {
+  const tempRoot = copyRepositoryFixture("check-school-core-canonical-word-");
+  const outputPath = path.join(tempRoot, "data/school-core-words.json");
+  const output = JSON.parse(fs.readFileSync(outputPath, "utf8"));
+  const january = output.words.find((word) => word.word === "january");
+  january.word = "calendar";
+  january.forms = ["calendar", "january"];
+  january.searchKeywords.english = ["calendar", "january"];
+  fs.writeFileSync(outputPath, `${JSON.stringify(output, null, 2)}\n`);
+
+  const result = validateDataSet(loadRepositoryData({ rootDir: tempRoot, mode: "strict" }));
+  assert.equal(result.ok, false);
+  assert(result.errors.some((error) => /output term calendar is not required|required term january is missing/i.test(error)));
 });
 
 test("partial mode keeps complete school-core checks while textbook scope stays unavailable", () => {

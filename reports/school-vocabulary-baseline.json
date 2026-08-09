@@ -1,5 +1,5 @@
 {
-  "inputFingerprint": "f88abe8069ebfb5a3e7fd819a56a10d5d950350f837fca341ad69bcd11bc9953",
+  "inputFingerprint": "6f91b8128be18d869d7c4a0a5a80f27e4fc5572f4dfdb6ba7df1090ca9c3de8f",
   "inputs": [
     {
       "path": "data/words.json",
@@ -33,8 +33,8 @@
     },
     {
       "path": "data/school-core-words.json",
-      "sha256": "b6d2e3d431e6f99807486a4f5b9cfe4bda71c73b4eb4f1c65c0adafc31b60ca5",
-      "bytes": 95645
+      "sha256": "9a44a8bb198fb31d00d6fe85839a485cb09a2aa52ef3eace2de602a24c1e4676",
+      "bytes": 95648
     },
     {
       "path": "data/coverage-manifest.json",
@@ -141,7 +141,428 @@
   "extraForms": 530,
   "unmatchedBaseDictionaryEntries": 168,
   "missingGlosses": 0,
-  "normalizedDuplicateKeys": [],
+  "normalizedDuplicateKeys": [
+    {
+      "key": "black",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "blue",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "book",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "brother",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "bus",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "car",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "cold",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "come",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "date",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "day",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "evening",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "fall",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "family",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "father",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "first",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "food",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "friend",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "go",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "green",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "happy",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "home",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "hot",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "learn",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "library",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "listen",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "may",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "month",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "morning",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "mother",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "number",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "one",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "paper",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "park",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "pencil",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "play",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "read",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "ready",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "red",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "room",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "sad",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "school",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "sister",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "speak",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "spring",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "store",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "summer",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "today",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "tomorrow",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "train",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "two",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "walk",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "water",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "weather",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "week",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "white",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "winter",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "write",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "year",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "yellow",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    },
+    {
+      "key": "yesterday",
+      "datasets": [
+        "base",
+        "schoolCore"
+      ]
+    }
+  ],
   "representativeMissingFamilyCandidates": [
     "is"
   ],

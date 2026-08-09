@@ -80,7 +80,7 @@ function collectDuplicateKeys(datasets) {
   }
 
   return [...locations.entries()]
-    .filter(([, datasetNames]) => new Set(datasetNames).size > 1)
+    .filter(([, datasetNames]) => datasetNames.length > 1)
     .sort(([left], [right]) => left.localeCompare(right))
     .map(([key, datasetNames]) => ({ key, datasets: [...new Set(datasetNames)].sort() }));
 }
@@ -118,10 +118,12 @@ function buildReport(rootDir = process.cwd()) {
       .map(([term]) => term)
       .sort()
   ]));
-  const schoolCoreSearchableTerms = getEntries(schoolCore).filter((entry) => {
+  const schoolCoreSearchableTerms = new Set(getEntries(schoolCore).flatMap((entry) => {
+    const canonicalTerm = normalizedWordKey(entry.word);
+    if (!requiredSchoolCore.has(canonicalTerm)) return [];
     const keywords = new Set((entry.searchKeywords?.english ?? []).map(normalizedWordKey));
-    return keywords.has(normalizedWordKey(entry.word)) && (entry.forms ?? []).every((form) => keywords.has(normalizedWordKey(form)));
-  });
+    return keywords.has(canonicalTerm) && (entry.forms ?? []).every((form) => keywords.has(normalizedWordKey(form))) ? [canonicalTerm] : [];
+  }));
   const forms = merged.flatMap((entry) => entry.forms ?? []);
   const extraForms = merged.flatMap((entry) =>
     (entry.forms ?? []).filter((form) => normalizedWordKey(form) !== normalizedWordKey(entry.word))
@@ -163,16 +165,16 @@ function buildReport(rootDir = process.cwd()) {
     },
     schoolCoreCoverage: {
       requiredTotal: requiredSchoolCore.size,
-      searchableTotal: schoolCoreSearchableTerms.length,
-      termCoverageRatio: requiredSchoolCore.size ? schoolCoreSearchableTerms.length / requiredSchoolCore.size : 0,
-      status: schoolCoreSearchableTerms.length === requiredSchoolCore.size ? "ready" : "incomplete",
+      searchableTotal: schoolCoreSearchableTerms.size,
+      termCoverageRatio: requiredSchoolCore.size ? schoolCoreSearchableTerms.size / requiredSchoolCore.size : 0,
+      status: schoolCoreSearchableTerms.size === requiredSchoolCore.size ? "ready" : "incomplete",
       elementary: {
         required: [...requiredSchoolCore.values()].filter((entry) => entry.schoolLevels.includes("elementary")).length,
-        searchable: schoolCoreSearchableTerms.filter((entry) => entry.schoolCoreLevels?.includes("elementary")).length
+        searchable: [...schoolCoreSearchableTerms].filter((term) => requiredSchoolCore.get(term)?.schoolLevels.includes("elementary")).length
       },
       middle: {
         required: [...requiredSchoolCore.values()].filter((entry) => entry.schoolLevels.includes("middle")).length,
-        searchable: schoolCoreSearchableTerms.filter((entry) => entry.schoolCoreLevels?.includes("middle")).length
+        searchable: [...schoolCoreSearchableTerms].filter((term) => requiredSchoolCore.get(term)?.schoolLevels.includes("middle")).length
       }
     },
     mergedUnique: new Set(merged.map((entry) => normalizedWordKey(entry.word))).size,
@@ -189,7 +191,7 @@ function buildReport(rootDir = process.cwd()) {
       (entry) => (entry.matchedDictionaryForms ?? []).length === 0
     ).length,
     missingGlosses: datasets.base.filter((entry) => (entry.koreanGlosses ?? []).length === 0).length,
-    normalizedDuplicateKeys: collectDuplicateKeys(datasets),
+    normalizedDuplicateKeys: collectDuplicateKeys({ ...datasets, schoolCore: getEntries(schoolCore) }),
     representativeMissingFamilyCandidates: MISSING_FAMILY_CANDIDATES.filter(
       (candidate) => !canonicalTerms.has(candidate)
     ),
