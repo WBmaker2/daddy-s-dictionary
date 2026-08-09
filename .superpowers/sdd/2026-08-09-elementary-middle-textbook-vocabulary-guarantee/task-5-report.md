@@ -87,3 +87,12 @@
 - `npm run check:data:strict`: PASS.
 - `npm run analyze:data`: PASS. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
 - Fix commit: `46dc77a`.
+
+## Final Registry Shape Fix
+
+- `validateCoverageData` now fails closed with structured `source registry: required` or `sources must be an array` errors when the registry shape is missing or invalid, while preserving manifest and coverage error collection.
+- `validateWordFamilyData` and its payload-source comparison path now guard missing, non-object, non-array, null, and string registry entries without leaking `TypeError` exceptions.
+- Added `assert.doesNotThrow` regressions for coverage registry `null`, coverage `sources: "bad"`, and word-family registry `sources: "bad"` or `null`.
+- `generate-school-core-words.mjs` remains identical to Task 5 기준 commit `1cd6e99`.
+- Verification: focused coverage/word-family tests 20 passed; `npm run check:data:partial`, `npm run check:data:strict`, and `npm run analyze:data` passed. School-core remains `90/90`; textbook scope remains `unavailable`, `0/0` artifacts and `0/0` terms.
+- Fix commit: `4997b03`.
