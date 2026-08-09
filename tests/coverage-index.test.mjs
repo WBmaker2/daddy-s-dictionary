@@ -17,7 +17,7 @@ const source = {
 const registry = {
   schemaVersion: 1,
   sources: [source],
-  artifacts: [{ artifactId: "artifact-1", scopeId: "grade-4", registryId: source.registryId, ...hashes }]
+  artifacts: [{ artifactId: "artifact-1", scopeId: "grade-4", registryId: source.registryId, licenseStatus: "verified", ...hashes }]
 };
 const manifest = {
   schemaVersion: 1,
@@ -29,7 +29,7 @@ const manifest = {
     publisher: "Test publisher",
     textbookRefs: ["Test book"],
     artifacts: [{ artifactId: "artifact-1", scopeId: "grade-4", registryId: source.registryId, ...hashes }],
-    coverage: [{ artifactId: "artifact-1", scopeId: "grade-4", term: "January", status: "verified", ...hashes }]
+    coverage: [{ artifactId: "artifact-1", scopeId: "grade-4", canonicalId: 3490, term: "January", status: "verified", ...hashes }]
   }]
 };
 const word = { id: 3490, word: "january" };
@@ -45,6 +45,38 @@ test("coverage index rejects verified product-policy evidence as textbook covera
   const policyRegistry = structuredClone(registry);
   policyRegistry.sources[0].sourceClass = "product-policy";
   const index = buildCoverageIndex({ manifest, registry: policyRegistry, words: [word] });
+
+  assert.equal(index.valid, false);
+  assert.deepEqual(index.entries, []);
+  assert.equal(findCoverageForWord(index, word), null);
+  assert(index.errors.some((error) => /source is not verified/i.test(error)));
+});
+
+for (const [label, canonicalId] of [
+  ["missing canonicalId", undefined],
+  ["string canonicalId", "3490"],
+  ["zero canonicalId", 0],
+  ["negative canonicalId", -1],
+  ["non-integer canonicalId", 3490.5]
+]) {
+  test(`coverage index rejects ${label} without term fallback`, () => {
+    const payload = structuredClone(manifest);
+    if (canonicalId === undefined) delete payload.scopes[0].coverage[0].canonicalId;
+    else payload.scopes[0].coverage[0].canonicalId = canonicalId;
+    const index = buildCoverageIndex({ manifest: payload, registry, words: [word] });
+
+    assert.equal(index.valid, false);
+    assert.deepEqual(index.entries, []);
+    assert.equal(index.byCanonicalId.size, 0);
+    assert.equal(findCoverageForWord(index, word), null);
+    assert(index.errors.some((error) => /canonicalId/i.test(error)));
+  });
+}
+
+test("coverage index rejects a registered artifact with missing license status", () => {
+  const unlicensedRegistry = structuredClone(registry);
+  delete unlicensedRegistry.artifacts[0].licenseStatus;
+  const index = buildCoverageIndex({ manifest, registry: unlicensedRegistry, words: [word] });
 
   assert.equal(index.valid, false);
   assert.deepEqual(index.entries, []);
