@@ -7,7 +7,8 @@ import { buildRequiredSchoolCoreLookup, normalizeSchoolCoreTerm, validateSchoolC
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DICTIONARY_FILES = ["words.json", "supplemental-words.json", "textbook-expressions.json", "textbook-words.json"];
-const CONTENT_SOURCE = "krdict-reader";
+const SCHOOL_CORE_OUTPUT = "school-core-words.json";
+const CONTENT_SOURCE = "school-core-authored-content-v1";
 const CATEGORY_META = {
   elementary: ["초등학교 필수 영단어", "학교생활의 기초 표현을 익히는 초등 기준선 어휘"],
   middle: ["중학교 필수 영단어", "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘"]
@@ -57,6 +58,11 @@ function loadCanonical(rootDir) {
   });
 }
 
+function loadExistingSchoolCore(rootDir) {
+  const filePath = path.join(rootDir, "data", SCHOOL_CORE_OUTPUT);
+  return fs.existsSync(filePath) ? readJson(filePath).words ?? [] : [];
+}
+
 function validateAllocationOrder(terms) {
   const orders = terms.map((entry, index) => entry.allocationOrder ?? index + 1);
   if (new Set(orders).size !== orders.length) throw new Error("conflicting allocation order: duplicate allocationOrder");
@@ -77,7 +83,7 @@ function makeRecord(entry, existing, id, exampleSentence) {
   validateContent(entry, content ?? [existing?.koreanGlosses?.[0], existing?.pronunciationIpa, exampleSentence]);
   const glosses = existing?.koreanGlosses?.length ? existing.koreanGlosses : [content[0]];
   const definitions = existing?.koreanDefinitions?.length ? existing.koreanDefinitions : [content[0]];
-  const sentence = exampleSentence || content[2];
+  const sentence = existing?.exampleSentence || exampleSentence || content[2];
   const forms = unique([...(existing?.forms ?? []), entry.term]);
   return {
     ...(existing ?? {}),
@@ -114,7 +120,7 @@ function makeRecord(entry, existing, id, exampleSentence) {
   };
 }
 
-export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, registry = null, existingWords = null, examples = null } = {}) {
+export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, registry = null, existingWords = null, existingSchoolCore = null, examples = null } = {}) {
   const payload = inventory ?? readJson(path.join(rootDir, "data", "school-core-vocabulary.json"));
   const sourceRegistry = registry ?? readJson(path.join(rootDir, "data", "source-registry.json"));
   const validation = validateSchoolCorePayload(payload, { registry: sourceRegistry });
@@ -126,24 +132,38 @@ export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, re
     throw new Error(`${CONTENT_SOURCE} must be approved for meaning, pronunciation, and example`);
   }
   const canonical = existingWords ?? loadCanonical(rootDir);
+  const schoolCoreOutput = existingSchoolCore ?? loadExistingSchoolCore(rootDir);
   const byTerm = new Map();
+  const canonicalTerms = new Set();
   const ids = new Set();
   for (const word of canonical) {
     const key = normalized(word.word);
     if (byTerm.has(key)) throw new Error(`duplicate normalized canonical term ${key}`);
     byTerm.set(key, word);
+    canonicalTerms.add(key);
     ids.add(word.id);
-    for (const form of word.forms ?? []) byTerm.set(normalized(form), word);
+    for (const form of word.forms ?? []) {
+      byTerm.set(normalized(form), word);
+      canonicalTerms.add(normalized(form));
+    }
+  }
+  for (const word of schoolCoreOutput) {
+    const key = normalized(word.word);
+    if (!byTerm.has(key)) byTerm.set(key, word);
+    for (const form of word.forms ?? []) if (!byTerm.has(normalized(form))) byTerm.set(normalized(form), word);
+    ids.add(word.id);
   }
   const exampleById = new Map((examples ?? (fs.existsSync(path.join(rootDir, "data", "example-sentences.json")) ? readJson(path.join(rootDir, "data", "example-sentences.json")).items : [])).map((item) => [item.id, item.exampleSentence]));
-  const maxId = Math.max(0, ...canonical.map((word) => word.id ?? 0));
+  const maxId = Math.max(0, ...canonical.map((word) => word.id ?? 0), ...schoolCoreOutput.map((word) => word.id ?? 0));
   let nextId = maxId;
+  let newRecordCount = 0;
   const records = [];
   const allocated = new Set();
   for (const entry of payload.terms) {
     const key = normalized(entry.term);
     const existing = byTerm.get(key);
     const id = existing?.id ?? ++nextId;
+    if (!canonicalTerms.has(key)) newRecordCount++;
     if (allocated.has(id)) throw new Error(`duplicate generated ID ${id}`);
     allocated.add(id);
     const record = makeRecord(entry, existing, id, existing ? exampleById.get(existing.id) : null);
@@ -158,7 +178,7 @@ export function generateSchoolCorePayload({ rootDir = ROOT, inventory = null, re
       total: records.length,
       elementary: records.filter((record) => record.schoolCoreLevels.includes("elementary")).length,
       middle: records.filter((record) => record.schoolCoreLevels.includes("middle")).length,
-      newRecords: records.filter((record) => record.id > maxId).length
+      newRecords: newRecordCount
     },
     words: records
   };

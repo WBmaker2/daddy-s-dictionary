@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 
 import { buildReport } from "../scripts/analyze-word-coverage.mjs";
@@ -175,5 +176,17 @@ test("requires one non-empty example for every baseline ID", () => {
 });
 
 test("records representative canonical search gaps before alias generation", () => {
-  assert.deepEqual(buildReport(ROOT).representativeMissingFamilyCandidates, ["is", "student"]);
+  assert.deepEqual(buildReport(ROOT).representativeMissingFamilyCandidates, ["is"]);
+});
+
+test("reports removed required school-core terms by school level", () => {
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "school-core-coverage-"));
+  fs.cpSync(path.join(ROOT, "data"), path.join(tempRoot, "data"), { recursive: true });
+  const schoolCorePath = path.join(tempRoot, "data", "school-core-words.json");
+  const schoolCore = JSON.parse(fs.readFileSync(schoolCorePath, "utf8"));
+  schoolCore.words = schoolCore.words.filter((entry) => entry.word !== "january");
+  fs.writeFileSync(schoolCorePath, `${JSON.stringify(schoolCore, null, 2)}\n`);
+  const report = buildReport(tempRoot);
+  assert.deepEqual(report.schoolCore.missingRequiredTerms, ["january"]);
+  assert.deepEqual(report.schoolCore.missingRequiredTermsByLevel, { elementary: ["january"], middle: ["january"] });
 });

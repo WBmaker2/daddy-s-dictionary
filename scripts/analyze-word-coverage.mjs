@@ -3,6 +3,7 @@ import path from "node:path";
 import { createHash } from "node:crypto";
 
 import { normalizeEnglish } from "../lib/dictionary-logic.js";
+import { buildRequiredSchoolCoreLookup } from "./school-core-vocabulary.mjs";
 
 const DATA_FILES = {
   base: "data/words.json",
@@ -94,6 +95,7 @@ function buildReport(rootDir = process.cwd()) {
   const textbook = readJson(rootDir, "data/textbook-words.json");
   const manifest = readJson(rootDir, "data/coverage-manifest.json");
   const registry = readJson(rootDir, "data/source-registry.json");
+  const inventory = readJson(rootDir, "data/school-core-vocabulary.json");
   const datasets = {
     base: getEntries(base),
     supplemental: getEntries(supplemental),
@@ -103,7 +105,19 @@ function buildReport(rootDir = process.cwd()) {
   const exampleIds = new Set(
     (examples.items ?? []).filter((item) => Number.isInteger(item?.id)).map((item) => item.id)
   );
-  const canonicalTerms = new Set(merged.map((entry) => normalizedWordKey(entry.word)));
+  const canonicalTerms = new Set(merged.flatMap((entry) => [entry.word, ...(entry.forms ?? [])].map(normalizedWordKey)));
+  const requiredSchoolCore = buildRequiredSchoolCoreLookup(inventory);
+  const missingRequiredTerms = [...requiredSchoolCore.entries()]
+    .filter(([term]) => !canonicalTerms.has(term))
+    .map(([term]) => term)
+    .sort();
+  const missingRequiredTermsByLevel = Object.fromEntries(["elementary", "middle"].map((level) => [
+    level,
+    [...requiredSchoolCore.entries()]
+      .filter(([term, entry]) => entry.schoolLevels.includes(level) && !canonicalTerms.has(term))
+      .map(([term]) => term)
+      .sort()
+  ]));
   const forms = merged.flatMap((entry) => entry.forms ?? []);
   const extraForms = merged.flatMap((entry) =>
     (entry.forms ?? []).filter((form) => normalizedWordKey(form) !== normalizedWordKey(entry.word))
@@ -139,7 +153,8 @@ function buildReport(rootDir = process.cwd()) {
       middle: getEntries(schoolCore).filter((entry) => entry.schoolCoreLevels?.includes("middle")).length,
       newRecords: getEntries(schoolCore).filter((entry) => entry.id > Math.max(...Object.values(datasets).flat().map((item) => item.id))).length,
       domains: Object.fromEntries([...new Set(getEntries(schoolCore).map((entry) => entry.domain))].sort().map((domain) => [domain, getEntries(schoolCore).filter((entry) => entry.domain === domain).length])),
-      missingRequiredTerms: [],
+      missingRequiredTerms,
+      missingRequiredTermsByLevel,
       duplicateTerms: collectDuplicateKeys({ schoolCore: getEntries(schoolCore) })
     },
     mergedUnique: new Set(merged.map((entry) => normalizedWordKey(entry.word))).size,

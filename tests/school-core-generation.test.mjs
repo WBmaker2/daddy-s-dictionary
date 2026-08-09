@@ -13,7 +13,7 @@ const hash = (value) => createHash("sha256").update(JSON.stringify(value)).diges
 
 function fixtureInputs() {
   const base = [{ id: 10, word: "summer", forms: ["summer"], category: "elementary", koreanGlosses: ["여름"], koreanDefinitions: ["여름"], pronunciationIpa: "ˈsʌmər", searchKeywords: { english: ["summer"], korean: ["여름"] } }];
-  return { inventory: read("tests/fixtures/school-core-minimal.json"), registry: read("data/source-registry.json"), existingWords: base, examples: [{ id: 10, exampleSentence: "Summer is warm." }] };
+  return { inventory: read("tests/fixtures/school-core-minimal.json"), registry: read("data/source-registry.json"), existingWords: base, existingSchoolCore: [], examples: [{ id: 10, exampleSentence: "Summer is warm." }] };
 }
 
 test("preserves existing IDs, appends after the complete namespace, and emits evidence", () => {
@@ -27,8 +27,14 @@ test("preserves existing IDs, appends after the complete namespace, and emits ev
   assert.deepEqual(january.gradeRefs, ["3"]);
   assert.equal(january.domain, "calendar");
   assert.deepEqual(january.sourceRefs, ["school-core-policy-v1"]);
-  for (const type of ["meaning", "pronunciation", "example"]) assert.deepEqual(january.contentSourceRefs[type], ["krdict-reader"]);
+  for (const type of ["meaning", "pronunciation", "example"]) assert.deepEqual(january.contentSourceRefs[type], ["school-core-authored-content-v1"]);
   assert.equal(result.words.filter((word) => word.word === "summer").length, 1);
+});
+
+test("allocates after an existing school-core output ID even when canonical data is smaller", () => {
+  const input = fixtureInputs();
+  const result = generateSchoolCorePayload({ ...input, existingSchoolCore: [{ id: 42 }] });
+  assert.equal(result.words.find((word) => word.word === "january").id, 43);
 });
 
 test("rejects duplicate terms, unknown or missing content, and conflicting allocation order", () => {

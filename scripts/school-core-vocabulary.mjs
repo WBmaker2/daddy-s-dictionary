@@ -131,6 +131,68 @@ export function buildRequiredSchoolCoreLookup(payload) {
   return lookup;
 }
 
+function validateOutputSourceRefs(word, index, sourceById, errors) {
+  if (!nonEmptyStrings(word?.sourceRefs)) errors.push(`words[${index}].sourceRefs must be non-empty`);
+  for (const sourceId of word?.sourceRefs ?? []) {
+    const source = sourceById.get(sourceId);
+    if (!source) errors.push(`words[${index}] references unknown source ${sourceId}`);
+    else if (source.licenseStatus !== "verified" || !source.approvedFor?.includes("word")) {
+      errors.push(`words[${index}] source ${sourceId} is not registry-approved for word`);
+    }
+  }
+  for (const contentType of ["meaning", "pronunciation", "example"]) {
+    const refs = word?.contentSourceRefs?.[contentType];
+    if (!nonEmptyStrings(refs)) {
+      errors.push(`words[${index}].contentSourceRefs.${contentType} must be non-empty`);
+      continue;
+    }
+    for (const sourceId of refs) {
+      const source = sourceById.get(sourceId);
+      if (!source) errors.push(`words[${index}] content source ${sourceId} is unknown`);
+      else if (source.licenseStatus !== "verified" || !source.approvedFor?.includes(contentType)) {
+        errors.push(`words[${index}] content source ${sourceId} is not registry-approved for ${contentType}`);
+      }
+    }
+  }
+}
+
+export function validateSchoolCoreWordsPayload(payload, { registry, rootDir = process.cwd() } = {}) {
+  const errors = [];
+  if (!payload || typeof payload !== "object" || Array.isArray(payload)) return ["school-core words payload must be an object"];
+  if (payload.schemaVersion !== 1) errors.push("school-core words schemaVersion must be 1");
+  if (payload.policyVersion !== "school-core-v1") errors.push("school-core words policyVersion must be school-core-v1");
+  if (!nonEmptyStrings(payload.sources) || !payload.sources.includes(SCHOOL_CORE_POLICY_SOURCE_ID)) errors.push(`school-core words sources must include ${SCHOOL_CORE_POLICY_SOURCE_ID}`);
+  if (!Array.isArray(payload.words)) return [...errors, "school-core words must be an array"];
+  let sourceById = new Map();
+  try {
+    sourceById = validateRegistry(registry, { rootDir }).sourceById;
+  } catch (error) {
+    errors.push(`source registry: ${error.message}`);
+  }
+  for (const sourceId of payload.sources ?? []) {
+    const source = sourceById.get(sourceId);
+    if (!source) errors.push(`school-core words source ${sourceId} is unknown`);
+    else if (source.licenseStatus !== "verified") errors.push(`school-core words source ${sourceId} is not verified`);
+  }
+  const ids = new Set();
+  for (const [index, word] of payload.words.entries()) {
+    if (!word || typeof word !== "object" || Array.isArray(word)) {
+      errors.push(`words[${index}] must be an object`);
+      continue;
+    }
+    if (!Number.isInteger(word.id) || word.id <= 0) errors.push(`words[${index}].id must be positive`);
+    if (ids.has(word.id)) errors.push(`words[${index}] duplicates id ${word.id}`);
+    ids.add(word.id);
+    for (const field of ["word", "pronunciationIpa", "exampleSentence"]) if (typeof word[field] !== "string" || !word[field].trim()) errors.push(`words[${index}].${field} is required`);
+    for (const field of ["koreanGlosses", "koreanDefinitions", "schoolCoreLevels", "gradeRefs", "sourceRefs"]) if (!nonEmptyStrings(word[field])) errors.push(`words[${index}].${field} must be non-empty`);
+    if (word.sourceTier !== "school-core") errors.push(`words[${index}].sourceTier must be school-core`);
+    if (!Array.isArray(word.evidenceClass) || !word.evidenceClass.includes("school-core-policy")) errors.push(`words[${index}].evidenceClass must include school-core-policy`);
+    validateOutputSourceRefs(word, index, sourceById, errors);
+  }
+  if (!payload.stats || payload.stats.total !== payload.words.length) errors.push("school-core words stats.total must match words length");
+  return errors;
+}
+
 function loadJson(filePath) {
   return JSON.parse(fs.readFileSync(filePath, "utf8"));
 }

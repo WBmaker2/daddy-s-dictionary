@@ -73,3 +73,17 @@ test("strict direct validation requires release payloads without a rootDir", () 
   assert(result.errors.some((error) => /source-registry.*required in strict mode/i.test(error)));
   assert(result.errors.some((error) => /textbook-words.*required in strict mode/i.test(error)));
 });
+
+test("strict validation rejects a school-core content source ref outside the registry contract", () => {
+  const root = path.resolve(import.meta.dirname, "..");
+  const tempRoot = fs.mkdtempSync(path.join(os.tmpdir(), "check-school-core-contract-"));
+  fs.cpSync(path.join(root, "data"), path.join(tempRoot, "data"), { recursive: true });
+  fs.cpSync(path.join(root, "tests", "fixtures"), path.join(tempRoot, "tests", "fixtures"), { recursive: true });
+  const schoolCorePath = path.join(tempRoot, "data", "school-core-words.json");
+  const schoolCore = JSON.parse(fs.readFileSync(schoolCorePath, "utf8"));
+  schoolCore.words[0].contentSourceRefs.example = ["not-in-source-registry"];
+  fs.writeFileSync(schoolCorePath, `${JSON.stringify(schoolCore, null, 2)}\n`);
+  const result = validateDataSet(loadRepositoryData({ rootDir: tempRoot, mode: "strict" }));
+  assert.equal(result.ok, false);
+  assert(result.errors.some((error) => /content source not-in-source-registry is unknown/i.test(error)));
+});

@@ -9,6 +9,7 @@ import {
   validateDictionaryPayload, validateStats, validateWordEntries
 } from "./base-data-validation.mjs";
 import { buildExampleCoverage, normalizeExampleCoverageThresholds, validateExampleCoverage, validateExamplePayload } from "./example-data-validation.mjs";
+import { validateSchoolCoreWordsPayload } from "./school-core-vocabulary.mjs";
 
 export { DEFAULT_EXPECTED_STATS, DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS };
 
@@ -95,6 +96,7 @@ export function validateDataSet(dataSet, options = {}) {
     validateStats(textbookExpressions.stats, errors, "textbook-expressions", countWordsByCategory(textbookExpressions.words ?? []), DATASET_CONFIG.textbookExpressions.allowedCategories); validateExpectedStats(textbookExpressions.stats, expectedStats.textbookExpressions, errors, "textbook-expressions");
   }
   const mergedWords = buildMergedWords({ base, supplemental, textbookExpressions, schoolCore, exampleSentences });
+  if (schoolCore && sourceRegistry) errors.push(...validateSchoolCoreWordsPayload(schoolCore, { registry: sourceRegistry, rootDir: validationRoot }));
   if (mode === "strict" && canonicalSnapshot) errors.push(...validateCanonicalIdSnapshot(mergedWords, canonicalSnapshot));
   const knownWordCategoriesById = new Map(); const seenWordIds = new Set();
   for (const word of mergedWords) {
