@@ -136,8 +136,27 @@ export function buildCoverageInput(validated, { importedPayload } = {}) {
   if (!importedPayload || !Array.isArray(importedPayload.words)) {
     throw new Error("importedPayload with assigned textbook IDs is required for coverage input");
   }
-  const assignedIds = new Map(importedPayload.words.map((word) => [normalizeTerm(word.word), word.id]));
-  const matchedIds = new Map(validated.matchedExistingTerms.map((term) => [term.normalizedTerm, term.canonicalId]));
+  const assignedIds = new Map();
+  for (const [index, word] of importedPayload.words.entries()) {
+    const normalized = normalizeTerm(word?.word);
+    if (!normalized) throw new Error(`importedPayload.words[${index}].word is required for coverage`);
+    if (!Number.isInteger(word.id) || word.id <= 0) throw new Error(`importedPayload.words[${index}].id must be a positive integer for coverage`);
+    if (assignedIds.has(normalized)) throw new Error(`duplicate payload term mapping ${normalized}`);
+    assignedIds.set(normalized, { id: word.id, word: word.word });
+  }
+  const matchedIds = new Map();
+  const idOwners = new Map();
+  for (const [normalized, mapping] of assignedIds) {
+    if (idOwners.has(mapping.id)) throw new Error(`duplicate payload ID mapping ${mapping.id}`);
+    idOwners.set(mapping.id, normalized);
+  }
+  for (const term of validated.matchedExistingTerms) {
+    if (!Number.isInteger(term.canonicalId) || term.canonicalId <= 0) throw new Error(`matched canonical ID must be a positive integer for ${term.normalizedTerm}`);
+    if (matchedIds.has(term.normalizedTerm)) throw new Error(`duplicate matched term mapping ${term.normalizedTerm}`);
+    if (idOwners.has(term.canonicalId)) throw new Error(`duplicate canonical ID mapping ${term.canonicalId}`);
+    idOwners.set(term.canonicalId, term.normalizedTerm);
+    matchedIds.set(term.normalizedTerm, { id: term.canonicalId, word: term.canonicalWord ?? term.term });
+  }
   const artifact = {
     ...metadata,
     sourceId: metadata.registryId,
@@ -150,18 +169,23 @@ export function buildCoverageInput(validated, { importedPayload } = {}) {
     artifactId: metadata.artifactId,
     status: "expected"
   }));
-  const coverage = validated.terms.map((term) => ({
-    canonicalId: term.canonicalId ?? matchedIds.get(term.normalizedTerm) ?? assignedIds.get(term.normalizedTerm),
-    term: term.term.trim(),
-    normalizedTerm: term.normalizedTerm,
-    scopeId: metadata.scopeId,
-    artifactId: metadata.artifactId,
-    registryId: metadata.registryId,
-    sourceId: metadata.registryId,
-    artifactSha256: metadata.artifactSha256,
-    extractedInputSha256: metadata.extractedInputSha256,
-    status: "verified"
-  }));
+  const coverage = validated.terms.map((term) => {
+    const mapping = matchedIds.get(term.normalizedTerm) ?? assignedIds.get(term.normalizedTerm);
+    if (!mapping) throw new Error(`coverage term ${term.normalizedTerm} has no payload or canonical ID mapping`);
+    if (normalizeTerm(mapping.word) !== term.normalizedTerm) throw new Error(`coverage term ${term.normalizedTerm} does not match mapped word`);
+    return {
+      canonicalId: mapping.id,
+      term: term.term.trim(),
+      normalizedTerm: term.normalizedTerm,
+      scopeId: metadata.scopeId,
+      artifactId: metadata.artifactId,
+      registryId: metadata.registryId,
+      sourceId: metadata.registryId,
+      artifactSha256: metadata.artifactSha256,
+      extractedInputSha256: metadata.extractedInputSha256,
+      status: "verified"
+    };
+  });
   return {
     schemaVersion: 1,
     generatedAt: validated.metadata.retrievedAt,

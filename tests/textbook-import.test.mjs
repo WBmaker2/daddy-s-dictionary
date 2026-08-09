@@ -37,7 +37,9 @@ test("validated fixture imports with append-only positive IDs and deterministic 
   assert.deepEqual(first.words.map(({ id, word }) => ({ id, word })), [{ id: maxId + 1, word: "lantern" }]);
   assert.equal(first.stats.total, 1);
   assert.equal(first.words[0].contentSourceRefs.meaning[0], "fixture-public-source");
-  const coverage = buildCoverageInput(validated, { importedPayload: first });
+  const inputWithCorruptCanonicalId = structuredClone(validated);
+  inputWithCorruptCanonicalId.terms[0].canonicalId = 999999;
+  const coverage = buildCoverageInput(inputWithCorruptCanonicalId, { importedPayload: first });
   assert.deepEqual(coverage.scopes[0].coverage.map(({ canonicalId, normalizedTerm, term, status }) => ({ canonicalId, normalizedTerm, term, status })), [
     { canonicalId: 3490, normalizedTerm: "january", term: "january", status: "verified" },
     { canonicalId: maxId + 1, normalizedTerm: "lantern", term: "lantern", status: "verified" }
@@ -49,6 +51,23 @@ test("validated fixture imports with append-only positive IDs and deterministic 
   assert.equal(buildManifest(coverage).scopes[0].termCoverageRatio, 1);
   assert.equal(first.words.some((word) => normalizeTerm(word.word) === "january"), false);
   assert.equal(normalizeTerm("  LANtern  "), "lantern");
+});
+
+test("coverage fails closed when the final payload ID mapping is missing, duplicated, or mismatched", () => {
+  const artifact = JSON.parse(fs.readFileSync(verifiedSource, "utf8"));
+  const registry = JSON.parse(fs.readFileSync(verifiedRegistry, "utf8"));
+  const validated = validateImportInput({ artifact, registry, sourcePath: verifiedSource, rootDir: ROOT });
+  const payload = buildImportedPayload(validated, { maxId: maxExistingId(ROOT) });
+  for (const [label, corrupt] of [
+    ["missing ID", (value) => { delete value.words[0].id; }],
+    ["duplicate term", (value) => { value.words.push({ ...value.words[0], id: value.words[0].id + 1 }); }],
+    ["duplicate ID", (value) => { value.words.push({ ...value.words[0], word: "lampshade" }); }],
+    ["mismatched term", (value) => { value.words[0].word = "lampshade"; }]
+  ]) {
+    const corruptedPayload = structuredClone(payload);
+    corrupt(corruptedPayload);
+    assert.throws(() => buildCoverageInput(validated, { importedPayload: corruptedPayload }), /coverage|mapping|positive|duplicate/i, label);
+  }
 });
 
 test("unverified artifact is rejected before output creation", () => {
