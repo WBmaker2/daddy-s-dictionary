@@ -24,9 +24,12 @@ function parseArgs(argv) {
 }
 
 function loadExistingTerms(rootDir) {
-  const files = ["data/words.json", "data/supplemental-words.json", "data/textbook-expressions.json", "data/textbook-words.json"];
+  const files = ["data/words.json", "data/supplemental-words.json", "data/textbook-expressions.json", "data/textbook-words.json", "data/school-core-words.json"];
   const terms = [];
-  for (const file of files) terms.push(...(readJson(path.join(rootDir, file)).words ?? []));
+  for (const file of files) {
+    const filePath = path.join(rootDir, file);
+    if (fs.existsSync(filePath)) terms.push(...(readJson(filePath).words ?? []));
+  }
   const aliases = readJson(path.join(rootDir, "data/word-aliases.json")).aliases ?? [];
   return { terms, aliases };
 }

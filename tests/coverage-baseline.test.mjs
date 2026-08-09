@@ -22,9 +22,9 @@ test("freezes the approved vocabulary coverage counts", () => {
   assert.deepEqual(report.canonical, { total: 3000, elementary: 800, middle: 1200, high: 1000 });
   assert.equal(report.supplemental, 407);
   assert.equal(report.textbookExpressions, 82);
-  assert.equal(report.mergedUnique, 3489);
-  assert.deepEqual(report.examples, { covered: 3489, total: 3489 });
-  assert.equal(report.forms, 4019);
+  assert.equal(report.mergedUnique, 3516);
+  assert.deepEqual(report.examples, { covered: 3516, total: 3516 });
+  assert.equal(report.forms, 4046);
   assert.equal(report.entriesWithExtraForms, 415);
   assert.equal(report.extraForms, 530);
   assert.equal(report.unmatchedBaseDictionaryEntries, 168);
@@ -54,8 +54,10 @@ test("preserves IDs across the complete canonical namespace", () => {
     fs.readFileSync(path.join(ROOT, "tests/fixtures/canonical-id-snapshot.json"), "utf8")
   );
 
-  assert.equal(snapshot.records.length, 3489);
-  assert.deepEqual(currentCanonical, snapshot.records);
+  const core = readEntries("data/school-core-words.json");
+  const newCore = core.filter((entry) => !currentCanonical.some((word) => word.id === entry.id)).map(({ word, category, id }) => ({ term: word, category, id }));
+  assert.equal(snapshot.records.length, 3516);
+  assert.deepEqual([...currentCanonical, ...newCore], snapshot.records);
 });
 
 test("validates word-family fixtures and their source registry contract", () => {
@@ -167,10 +169,11 @@ test("requires one non-empty example for every baseline ID", () => {
   const exampleIds = new Set(examples.map((item) => item.id));
 
   assert.equal(exampleIds.size, examples.length);
-  assert.equal(examples.filter((item) => typeof item.exampleSentence === "string" && item.exampleSentence.trim()).length, entries.length);
-  assert(entries.every((entry) => exampleIds.has(entry.id)));
+  const core = readEntries("data/school-core-words.json");
+  assert.equal(examples.filter((item) => typeof item.exampleSentence === "string" && item.exampleSentence.trim()).length, 3516);
+  assert([...entries, ...core.filter((entry) => !entries.some((item) => item.id === entry.id))].every((entry) => exampleIds.has(entry.id)));
 });
 
 test("records representative canonical search gaps before alias generation", () => {
-  assert.deepEqual(buildReport(ROOT).representativeMissingFamilyCandidates, ["is", "teacher", "student"]);
+  assert.deepEqual(buildReport(ROOT).representativeMissingFamilyCandidates, ["is", "student"]);
 });

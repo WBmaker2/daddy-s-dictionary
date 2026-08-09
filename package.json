@@ -6,6 +6,7 @@
   "scripts": {
     "build:pages": "node scripts/build-pages.mjs",
     "generate:data": "node scripts/generate-data.mjs",
+    "generate:data:school-core": "node scripts/generate-school-core-words.mjs",
     "generate:data:textbook-expressions": "node scripts/generate-textbook-expressions.mjs",
     "generate:data:example-sentences": "node scripts/generate-example-sentences.mjs",
     "generate:data:aliases": "node scripts/generate-word-aliases.mjs",

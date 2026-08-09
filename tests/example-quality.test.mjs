@@ -16,10 +16,11 @@ function loadCommittedCorpus() {
   const base = loadPayload("data/words.json");
   const supplemental = loadPayload("data/supplemental-words.json");
   const textbookExpressions = loadPayload("data/textbook-expressions.json");
+  const schoolCore = loadPayload("data/school-core-words.json");
   const examples = loadPayload("data/example-sentences.json");
 
   return {
-    words: [...base.words, ...supplemental.words, ...textbookExpressions.words],
+    words: [...base.words, ...supplemental.words, ...textbookExpressions.words, ...schoolCore.words.filter((entry) => ![...base.words, ...supplemental.words, ...textbookExpressions.words].some((word) => word.id === entry.id))],
     items: examples.items
   };
 }
@@ -37,9 +38,9 @@ test("committed corpus contains one non-empty example for every dictionary ID", 
   const wordIds = new Set(words.map((word) => word.id));
   const exampleIds = new Set(items.map((item) => item.id));
 
-  assert.equal(items.filter((item) => item.exampleSentence.trim().length > 0).length, 3489);
-  assert.equal(items.length, 3489);
-  assert.equal(exampleIds.size, 3489);
+  assert.equal(items.filter((item) => item.exampleSentence.trim().length > 0).length, 3516);
+  assert.equal(items.length, 3516);
+  assert.equal(exampleIds.size, 3516);
   assert.deepEqual([...exampleIds].sort((left, right) => left - right), [...wordIds].sort((left, right) => left - right));
 });
 

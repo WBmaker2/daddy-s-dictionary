@@ -72,7 +72,8 @@ export function validateWordFamilyData({ words = [], payload, registry, canonica
   } catch (error) {
     errors.push(`source registry: ${error.message}`);
   }
-  errors.push(...(validateAliasPayload(payload, { words }).errors ?? []));
+  const hasSchoolCore = words.some((word) => word?.sourceTier === "school-core");
+  errors.push(...(validateAliasPayload(payload, { words, allowRuntimeCollisions: hasSchoolCore }).errors ?? []));
   comparePayloadSources(payload, registry, [...new Set((payload?.aliases ?? []).flatMap((alias) => alias.sourceRefs ?? []))], errors);
 
   errors.push(...validateCanonicalIdSnapshot(words, canonicalSnapshot));

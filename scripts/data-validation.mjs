@@ -20,7 +20,7 @@ function validateExpectedStats(stats, expectedStats, errors, label) {
   if (!expectedStats || !isPlainObject(stats)) return;
   for (const [key, expected] of Object.entries(expectedStats)) if (stats[key] !== expected) errors.push(`${label} stats.${key} expected committed value ${expected}, got ${stats[key]}`);
 }
-function summarizeDataSet({ base, supplemental, textbookExpressions, exampleSentences, exampleCoverage = null, aliasValidation = null, coverageValidation = null }) {
+function summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore, exampleSentences, exampleCoverage = null, aliasValidation = null, coverageValidation = null }) {
   return {
     base: base?.stats ?? null,
     supplemental: supplemental?.stats ?? null,
@@ -29,7 +29,7 @@ function summarizeDataSet({ base, supplemental, textbookExpressions, exampleSent
     exampleCoverage,
     aliasCoverage: aliasValidation?.summary ?? null,
     coverage: coverageValidation?.summary ?? null,
-    mergedTotal: (base?.stats?.total ?? 0) + (supplemental?.stats?.total ?? 0) + (textbookExpressions?.stats?.total ?? 0)
+    mergedTotal: (base?.stats?.total ?? 0) + (supplemental?.stats?.total ?? 0) + (textbookExpressions?.stats?.total ?? 0) + (schoolCore?.stats?.newRecords ?? 0)
   };
 }
 
@@ -63,6 +63,7 @@ export function validateDataSet(dataSet, options = {}) {
   const coverageManifest = dataSet?.coverageManifest ?? null;
   const sourceRegistry = dataSet?.sourceRegistry ?? null;
   const textbookWords = dataSet?.textbookWords ?? null;
+  const schoolCore = dataSet?.schoolCore ?? null;
   const validationRoot = options.rootDir ?? dataSet?.rootDir ?? process.cwd();
   const snapshotPath = path.join(validationRoot, "tests", "fixtures", "canonical-id-snapshot.json");
   let canonicalSnapshot = options.canonicalSnapshot ?? dataSet?.canonicalSnapshot ?? null;
@@ -93,7 +94,7 @@ export function validateDataSet(dataSet, options = {}) {
     validateDictionaryPayload(textbookExpressions, "textbook-expressions", errors); validateWordEntries(textbookExpressions.words, "textbook-expressions", errors, { allowedCategories: DATASET_CONFIG.textbookExpressions.allowedCategories });
     validateStats(textbookExpressions.stats, errors, "textbook-expressions", countWordsByCategory(textbookExpressions.words ?? []), DATASET_CONFIG.textbookExpressions.allowedCategories); validateExpectedStats(textbookExpressions.stats, expectedStats.textbookExpressions, errors, "textbook-expressions");
   }
-  const mergedWords = buildMergedWords({ base, supplemental, textbookExpressions, exampleSentences });
+  const mergedWords = buildMergedWords({ base, supplemental, textbookExpressions, schoolCore, exampleSentences });
   if (mode === "strict" && canonicalSnapshot) errors.push(...validateCanonicalIdSnapshot(mergedWords, canonicalSnapshot));
   const knownWordCategoriesById = new Map(); const seenWordIds = new Set();
   for (const word of mergedWords) {
@@ -115,5 +116,5 @@ export function validateDataSet(dataSet, options = {}) {
     errors.push(...aliasValidation.errors, ...coverageValidation.errors);
     if (expectedStats.textbookWords && textbookWords) validateExpectedStats(textbookWords.stats, expectedStats.textbookWords, errors, "textbook-words");
   }
-  return { ok: errors.length === 0, errors, summary: summarizeDataSet({ base, supplemental, textbookExpressions, exampleSentences, exampleCoverage, aliasValidation, coverageValidation }), aliasValidation, coverageValidation };
+  return { ok: errors.length === 0, errors, summary: summarizeDataSet({ base, supplemental, textbookExpressions, schoolCore, exampleSentences, exampleCoverage, aliasValidation, coverageValidation }), aliasValidation, coverageValidation };
 }

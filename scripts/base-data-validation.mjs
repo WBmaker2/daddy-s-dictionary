@@ -10,7 +10,8 @@ export const DATASET_CONFIG = {
   wordAliases: { filename: "word-aliases.json", label: "word-aliases", required: false },
   coverageManifest: { filename: "coverage-manifest.json", label: "coverage-manifest", required: false },
   sourceRegistry: { filename: "source-registry.json", label: "source-registry", required: false },
-  textbookWords: { filename: "textbook-words.json", label: "textbook-words", required: false }
+  textbookWords: { filename: "textbook-words.json", label: "textbook-words", required: false },
+  schoolCore: { filename: "school-core-words.json", label: "school-core", required: false }
 };
 export const MERGED_CATEGORY_KEYS = new Set([
   ...DATASET_CONFIG.base.allowedCategories,
@@ -22,7 +23,7 @@ export const DEFAULT_EXPECTED_STATS = {
   base: { total: 3000, elementary: 800, middle: 1200, high: 1000 },
   supplemental: { total: 407, supplemental: 407 },
   textbookExpressions: { total: 82, "elementary-expressions": 50, "middle-expressions": 32 },
-  exampleSentences: { total: 3489, elementary: 800, middle: 1200, high: 1000, supplemental: 407, "elementary-expressions": 50, "middle-expressions": 32 },
+  exampleSentences: { total: 3516, elementary: 800, middle: 1227, high: 1000, supplemental: 407, "elementary-expressions": 50, "middle-expressions": 32 },
   textbookWords: { total: 0, textbook: 0 }
 };
 export const DEFAULT_EXAMPLE_COVERAGE_THRESHOLDS = { base: 1, supplemental: 1, textbookExpressions: 1 };
@@ -119,12 +120,17 @@ export function validateBaseDerivedStats(stats, words, errors) {
     else if (stats[key] !== actual[key]) errors.push(`base stats.${key} expected ${actual[key]}, got ${stats[key]}`);
   }
 }
-export function buildMergedWords({ base, supplemental, textbookExpressions, exampleSentences }) {
+export function buildMergedWords({ base, supplemental, textbookExpressions, schoolCore, exampleSentences }) {
   const words = [
     ...(Array.isArray(base?.words) ? base.words : []),
     ...(Array.isArray(supplemental?.words) ? supplemental.words : []),
     ...(Array.isArray(textbookExpressions?.words) ? textbookExpressions.words : [])
   ];
+  for (const core of schoolCore?.words ?? []) {
+    const index = words.findIndex((word) => word?.id === core?.id || normalizeEnglish(String(word?.word ?? "")) === normalizeEnglish(String(core?.word ?? "")));
+    if (index >= 0) words[index] = { ...words[index], ...core, id: words[index].id };
+    else if (core?.id) words.push(core);
+  }
   if (!exampleSentences || !Array.isArray(exampleSentences.items)) return words;
   const examples = new Map(exampleSentences.items.map((item) => [item?.id, item?.exampleSentence]));
   return words.map((word) => {

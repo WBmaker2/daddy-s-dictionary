@@ -1,0 +1,6376 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-09T00:00:00.000Z",
+  "policyVersion": "school-core-v1",
+  "sources": [
+    "curriculum-2022-basic",
+    "school-core-policy-v1"
+  ],
+  "stats": {
+    "total": 90,
+    "elementary": 90,
+    "middle": 90,
+    "newRecords": 27
+  },
+  "words": [
+    {
+      "id": 3490,
+      "word": "january",
+      "forms": [
+        "january"
+      ],
+      "speakText": "january",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈdʒæn.ju.er",
+      "koreanGlosses": [
+        "1월"
+      ],
+      "koreanDefinitions": [
+        "1월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "january"
+        ],
+        "korean": [
+          "1월"
+        ]
+      },
+      "exampleSentence": "January is the first month of the year.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3491,
+      "word": "february",
+      "forms": [
+        "february"
+      ],
+      "speakText": "february",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈfeb.ruː.er.i",
+      "koreanGlosses": [
+        "2월"
+      ],
+      "koreanDefinitions": [
+        "2월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "february"
+        ],
+        "korean": [
+          "2월"
+        ]
+      },
+      "exampleSentence": "February is a short month.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3492,
+      "word": "march",
+      "forms": [
+        "march"
+      ],
+      "speakText": "march",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "mɑːrtʃ",
+      "koreanGlosses": [
+        "3월"
+      ],
+      "koreanDefinitions": [
+        "3월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "march"
+        ],
+        "korean": [
+          "3월"
+        ]
+      },
+      "exampleSentence": "March comes after February.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3493,
+      "word": "april",
+      "forms": [
+        "april"
+      ],
+      "speakText": "april",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈeɪ.prəl",
+      "koreanGlosses": [
+        "4월"
+      ],
+      "koreanDefinitions": [
+        "4월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "april"
+        ],
+        "korean": [
+          "4월"
+        ]
+      },
+      "exampleSentence": "My birthday is in April.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1646,
+      "word": "may",
+      "forms": [
+        "may"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "meɪ",
+      "koreanGlosses": [
+        "~일지도 모른다",
+        "~해도 좋다"
+      ],
+      "koreanDefinitions": [
+        "~일지도 모른다, ~해도 좋다"
+      ],
+      "englishHints": [
+        "May",
+        "The fifth month in a year.",
+        "1. not know",
+        "To have no knowledge or understanding of a person, object or fact."
+      ],
+      "matchedDictionaryForms": [
+        "may"
+      ],
+      "searchKeywords": {
+        "english": [
+          "may"
+        ],
+        "korean": [
+          "~일지도 모른다",
+          "~해도 좋다",
+          "~일지도 모른다, ~해도 좋다"
+        ]
+      },
+      "speakText": "may",
+      "partOfSpeech": "n",
+      "exampleSentence": "You may sit here.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3494,
+      "word": "june",
+      "forms": [
+        "june"
+      ],
+      "speakText": "june",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "dʒuːn",
+      "koreanGlosses": [
+        "6월"
+      ],
+      "koreanDefinitions": [
+        "6월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "june"
+        ],
+        "korean": [
+          "6월"
+        ]
+      },
+      "exampleSentence": "School ends in June.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3495,
+      "word": "july",
+      "forms": [
+        "july"
+      ],
+      "speakText": "july",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "dʒuˈlaɪ",
+      "koreanGlosses": [
+        "7월"
+      ],
+      "koreanDefinitions": [
+        "7월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "july"
+        ],
+        "korean": [
+          "7월"
+        ]
+      },
+      "exampleSentence": "July is a warm summer month.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3496,
+      "word": "august",
+      "forms": [
+        "august"
+      ],
+      "speakText": "august",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈɔː.ɡəst",
+      "koreanGlosses": [
+        "8월"
+      ],
+      "koreanDefinitions": [
+        "8월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "august"
+        ],
+        "korean": [
+          "8월"
+        ]
+      },
+      "exampleSentence": "Our summer vacation starts in August.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3497,
+      "word": "september",
+      "forms": [
+        "september"
+      ],
+      "speakText": "september",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "sepˈtem.bər",
+      "koreanGlosses": [
+        "9월"
+      ],
+      "koreanDefinitions": [
+        "9월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "september"
+        ],
+        "korean": [
+          "9월"
+        ]
+      },
+      "exampleSentence": "The new school year starts in September.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3498,
+      "word": "october",
+      "forms": [
+        "october"
+      ],
+      "speakText": "october",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ɑːkˈtoʊ.bər",
+      "koreanGlosses": [
+        "10월"
+      ],
+      "koreanDefinitions": [
+        "10월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "october"
+        ],
+        "korean": [
+          "10월"
+        ]
+      },
+      "exampleSentence": "The leaves turn red in October.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3499,
+      "word": "november",
+      "forms": [
+        "november"
+      ],
+      "speakText": "november",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "noʊˈvem.bər",
+      "koreanGlosses": [
+        "11월"
+      ],
+      "koreanDefinitions": [
+        "11월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "november"
+        ],
+        "korean": [
+          "11월"
+        ]
+      },
+      "exampleSentence": "November comes before December.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3500,
+      "word": "december",
+      "forms": [
+        "december"
+      ],
+      "speakText": "december",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "dɪˈsem.bər",
+      "koreanGlosses": [
+        "12월"
+      ],
+      "koreanDefinitions": [
+        "12월"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "december"
+        ],
+        "korean": [
+          "12월"
+        ]
+      },
+      "exampleSentence": "December is the last month of the year.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3501,
+      "word": "monday",
+      "forms": [
+        "monday"
+      ],
+      "speakText": "monday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈmʌn.deɪ",
+      "koreanGlosses": [
+        "월요일"
+      ],
+      "koreanDefinitions": [
+        "월요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "monday"
+        ],
+        "korean": [
+          "월요일"
+        ]
+      },
+      "exampleSentence": "We have English class on Monday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3502,
+      "word": "tuesday",
+      "forms": [
+        "tuesday"
+      ],
+      "speakText": "tuesday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈtuːz.deɪ",
+      "koreanGlosses": [
+        "화요일"
+      ],
+      "koreanDefinitions": [
+        "화요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "tuesday"
+        ],
+        "korean": [
+          "화요일"
+        ]
+      },
+      "exampleSentence": "Our class meets on Tuesday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3503,
+      "word": "wednesday",
+      "forms": [
+        "wednesday"
+      ],
+      "speakText": "wednesday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈwenz.deɪ",
+      "koreanGlosses": [
+        "수요일"
+      ],
+      "koreanDefinitions": [
+        "수요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "wednesday"
+        ],
+        "korean": [
+          "수요일"
+        ]
+      },
+      "exampleSentence": "Wednesday is the middle of the school week.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3504,
+      "word": "thursday",
+      "forms": [
+        "thursday"
+      ],
+      "speakText": "thursday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈθɜːrz.deɪ",
+      "koreanGlosses": [
+        "목요일"
+      ],
+      "koreanDefinitions": [
+        "목요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "thursday"
+        ],
+        "korean": [
+          "목요일"
+        ]
+      },
+      "exampleSentence": "We practice reading on Thursday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3505,
+      "word": "friday",
+      "forms": [
+        "friday"
+      ],
+      "speakText": "friday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈfraɪ.deɪ",
+      "koreanGlosses": [
+        "금요일"
+      ],
+      "koreanDefinitions": [
+        "금요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "friday"
+        ],
+        "korean": [
+          "금요일"
+        ]
+      },
+      "exampleSentence": "Our club meets on Friday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3506,
+      "word": "saturday",
+      "forms": [
+        "saturday"
+      ],
+      "speakText": "saturday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈsæt̬.ɚ.deɪ",
+      "koreanGlosses": [
+        "토요일"
+      ],
+      "koreanDefinitions": [
+        "토요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "saturday"
+        ],
+        "korean": [
+          "토요일"
+        ]
+      },
+      "exampleSentence": "I ride my bicycle on Saturday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3507,
+      "word": "sunday",
+      "forms": [
+        "sunday"
+      ],
+      "speakText": "sunday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈsʌn.deɪ",
+      "koreanGlosses": [
+        "일요일"
+      ],
+      "koreanDefinitions": [
+        "일요일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "sunday"
+        ],
+        "korean": [
+          "일요일"
+        ]
+      },
+      "exampleSentence": "My family rests on Sunday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2506,
+      "word": "spring",
+      "forms": [
+        "spring"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "sprɪŋ",
+      "koreanGlosses": [
+        "봄",
+        "샘",
+        "용수철",
+        "튀어 오르다"
+      ],
+      "koreanDefinitions": [
+        "봄, 샘, 용수철, 튀어 오르다"
+      ],
+      "englishHints": [
+        "spring",
+        "A roll of a long, thin steel strip that is unrolled to generate power to move a clock, etc.",
+        "A screw-shaped object that is coiled round and round, made to stretch and shrink easily.",
+        "1. leap; jump; spring"
+      ],
+      "matchedDictionaryForms": [
+        "spring"
+      ],
+      "searchKeywords": {
+        "english": [
+          "spring"
+        ],
+        "korean": [
+          "봄",
+          "샘",
+          "용수철",
+          "튀어 오르다",
+          "봄, 샘, 용수철, 튀어 오르다"
+        ]
+      },
+      "speakText": "spring",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher wrote \"spring\" on the board.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2595,
+      "word": "summer",
+      "forms": [
+        "summer"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈsʌmər",
+      "koreanGlosses": [
+        "여름"
+      ],
+      "koreanDefinitions": [
+        "여름"
+      ],
+      "englishHints": [
+        "summer; summer season",
+        "The summer time.",
+        "summer; summer seaon",
+        "The season of summer."
+      ],
+      "matchedDictionaryForms": [
+        "summer"
+      ],
+      "searchKeywords": {
+        "english": [
+          "summer"
+        ],
+        "korean": [
+          "여름"
+        ]
+      },
+      "speakText": "summer",
+      "partOfSpeech": "n",
+      "exampleSentence": "We looked up the meaning of \"summer\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1029,
+      "word": "fall",
+      "forms": [
+        "fall"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "fɔːl",
+      "koreanGlosses": [
+        "떨어지다",
+        "넘어지다",
+        "하락",
+        "가을"
+      ],
+      "koreanDefinitions": [
+        "떨어지다, 넘어지다, 하락, 가을"
+      ],
+      "englishHints": [
+        "fall; capture; collapse",
+        "An act of attacking and destroying an enemy's castle, military facility, etc.",
+        "drop; fall; decrease",
+        "A state in which price, value, or grade, etc., goes down."
+      ],
+      "matchedDictionaryForms": [
+        "fall"
+      ],
+      "searchKeywords": {
+        "english": [
+          "fall"
+        ],
+        "korean": [
+          "떨어지다",
+          "넘어지다",
+          "하락",
+          "가을",
+          "떨어지다, 넘어지다, 하락, 가을"
+        ]
+      },
+      "speakText": "fall",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our group checked how to use \"fall\" correctly.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2961,
+      "word": "winter",
+      "forms": [
+        "winter"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈwɪntər",
+      "koreanGlosses": [
+        "겨울",
+        "겨울의"
+      ],
+      "koreanDefinitions": [
+        "겨울, 겨울의"
+      ],
+      "englishHints": [
+        "1. midwinter; middle of winter; the height of winter",
+        "The time in winter when the cold is most severe.",
+        "2. winter; winter season",
+        "Winter time."
+      ],
+      "matchedDictionaryForms": [
+        "winter"
+      ],
+      "searchKeywords": {
+        "english": [
+          "winter"
+        ],
+        "korean": [
+          "겨울",
+          "겨울의",
+          "겨울, 겨울의"
+        ]
+      },
+      "speakText": "winter",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our class discussed how to use \"winter\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1718,
+      "word": "month",
+      "forms": [
+        "month"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "mʌnθ",
+      "koreanGlosses": [
+        "달",
+        "개월"
+      ],
+      "koreanDefinitions": [
+        "달, 개월"
+      ],
+      "englishHints": [
+        "month",
+        "A unit used for counting months..",
+        "A bound noun that serves as a unit for counting one of 12 divisions of a year.",
+        "A bound noun that serves as a unit for counting the number of months."
+      ],
+      "matchedDictionaryForms": [
+        "month"
+      ],
+      "searchKeywords": {
+        "english": [
+          "month"
+        ],
+        "korean": [
+          "달",
+          "개월",
+          "달, 개월"
+        ]
+      },
+      "speakText": "month",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"month\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3508,
+      "word": "weekday",
+      "forms": [
+        "weekday"
+      ],
+      "speakText": "weekday",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈwiːk.deɪ",
+      "koreanGlosses": [
+        "평일"
+      ],
+      "koreanDefinitions": [
+        "평일"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "weekday"
+        ],
+        "korean": [
+          "평일"
+        ]
+      },
+      "exampleSentence": "I walk to school on a weekday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 718,
+      "word": "date",
+      "forms": [
+        "date"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "deɪt",
+      "koreanGlosses": [
+        "날짜",
+        "시기",
+        "데이트",
+        "날짜를 적다",
+        "데이트하다"
+      ],
+      "koreanDefinitions": [
+        "날짜, 시기, 데이트, 날짜를 적다, 데이트하다"
+      ],
+      "englishHints": [
+        "1. letter; character",
+        "A sign used to write down a spoken word.",
+        "2. letter",
+        "A unit of counting letters."
+      ],
+      "matchedDictionaryForms": [
+        "date"
+      ],
+      "searchKeywords": {
+        "english": [
+          "date"
+        ],
+        "korean": [
+          "날짜",
+          "시기",
+          "데이트",
+          "날짜를 적다",
+          "데이트하다",
+          "날짜, 시기, 데이트, 날짜를 적다, 데이트하다"
+        ]
+      },
+      "speakText": "date",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"date\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 722,
+      "word": "day",
+      "forms": [
+        "day"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "deɪ",
+      "koreanGlosses": [
+        "하루",
+        "낮",
+        "시기"
+      ],
+      "koreanDefinitions": [
+        "하루, 낮, 시기"
+      ],
+      "englishHints": [
+        "1. sun",
+        "The star at the center of a solar system which is extremely hot and emits light.",
+        "2. year",
+        "The time during which the earth rotates around the sun once."
+      ],
+      "matchedDictionaryForms": [
+        "day"
+      ],
+      "searchKeywords": {
+        "english": [
+          "day"
+        ],
+        "korean": [
+          "하루",
+          "낮",
+          "시기",
+          "하루, 낮, 시기"
+        ]
+      },
+      "speakText": "day",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher wrote \"day\" on the board.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2924,
+      "word": "week",
+      "forms": [
+        "week"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "wiːk",
+      "koreanGlosses": [
+        "주",
+        "일주일"
+      ],
+      "koreanDefinitions": [
+        "주, 일주일"
+      ],
+      "englishHints": [
+        "week",
+        "A bound noun used to count a seven-day period from Monday through Sunday.",
+        "A bound noun that serves as a unit for counting the number of weeks.",
+        "The seven-day period from Monday to Sunday."
+      ],
+      "matchedDictionaryForms": [
+        "week"
+      ],
+      "searchKeywords": {
+        "english": [
+          "week"
+        ],
+        "korean": [
+          "주",
+          "일주일",
+          "주, 일주일"
+        ]
+      },
+      "speakText": "week",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"week\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2988,
+      "word": "year",
+      "forms": [
+        "year"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "jɪr",
+      "koreanGlosses": [
+        "해",
+        "년",
+        "나이"
+      ],
+      "koreanDefinitions": [
+        "해, 년, 나이"
+      ],
+      "englishHints": [
+        "year",
+        "A bound noun that serves as a unit for counting a recurring period that spans a year.",
+        "A bound noun that serves as a unit for counting the number of years.",
+        "1. sun"
+      ],
+      "matchedDictionaryForms": [
+        "year"
+      ],
+      "searchKeywords": {
+        "english": [
+          "year"
+        ],
+        "korean": [
+          "해",
+          "년",
+          "나이",
+          "해, 년, 나이"
+        ]
+      },
+      "speakText": "year",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"year\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2736,
+      "word": "today",
+      "forms": [
+        "today"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "təˈdeɪ",
+      "koreanGlosses": [
+        "오늘",
+        "오늘날"
+      ],
+      "koreanDefinitions": [
+        "오늘, 오늘날"
+      ],
+      "englishHints": [
+        "today",
+        "The day that is passing at the present time.",
+        "1. now; present; today",
+        "The present time."
+      ],
+      "matchedDictionaryForms": [
+        "today"
+      ],
+      "searchKeywords": {
+        "english": [
+          "today"
+        ],
+        "korean": [
+          "오늘",
+          "오늘날",
+          "오늘, 오늘날"
+        ]
+      },
+      "speakText": "today",
+      "partOfSpeech": "n",
+      "exampleSentence": "He spoke today in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2741,
+      "word": "tomorrow",
+      "forms": [
+        "tomorrow"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "təˈmɔːroʊ",
+      "koreanGlosses": [
+        "내일",
+        "미래"
+      ],
+      "koreanDefinitions": [
+        "내일, 내일, 미래"
+      ],
+      "englishHints": [
+        "tomorrow",
+        "On the day after today.",
+        "The day after today."
+      ],
+      "matchedDictionaryForms": [
+        "tomorrow"
+      ],
+      "searchKeywords": {
+        "english": [
+          "tomorrow"
+        ],
+        "korean": [
+          "내일",
+          "미래",
+          "내일, 내일, 미래"
+        ]
+      },
+      "speakText": "tomorrow",
+      "partOfSpeech": "n",
+      "exampleSentence": "He spoke tomorrow in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2992,
+      "word": "yesterday",
+      "forms": [
+        "yesterday"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈjestərdeɪ",
+      "koreanGlosses": [
+        "어제",
+        "과거"
+      ],
+      "koreanDefinitions": [
+        "어제, 어제, 과거"
+      ],
+      "englishHints": [
+        "yesterday",
+        "On the day before today.",
+        "1. yesterday",
+        "The day before the present day."
+      ],
+      "matchedDictionaryForms": [
+        "yesterday"
+      ],
+      "searchKeywords": {
+        "english": [
+          "yesterday"
+        ],
+        "korean": [
+          "어제",
+          "과거",
+          "어제, 어제, 과거"
+        ]
+      },
+      "speakText": "yesterday",
+      "partOfSpeech": "n",
+      "exampleSentence": "He spoke yesterday in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "calendar",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3509,
+      "word": "classroom",
+      "forms": [
+        "classroom"
+      ],
+      "speakText": "classroom",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈklæs.ruːm",
+      "koreanGlosses": [
+        "교실"
+      ],
+      "koreanDefinitions": [
+        "교실"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "classroom"
+        ],
+        "korean": [
+          "교실"
+        ]
+      },
+      "exampleSentence": "Our classroom is bright and clean.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "classroom",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3510,
+      "word": "teacher",
+      "forms": [
+        "teacher"
+      ],
+      "speakText": "teacher",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈtiː.tʃər",
+      "koreanGlosses": [
+        "선생님"
+      ],
+      "koreanDefinitions": [
+        "선생님"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "teacher"
+        ],
+        "korean": [
+          "선생님"
+        ]
+      },
+      "exampleSentence": "The teacher explains the lesson clearly.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "classroom",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2570,
+      "word": "study",
+      "forms": [
+        "study",
+        "student"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈstʌdi",
+      "koreanGlosses": [
+        "공부하다",
+        "조사하다",
+        "공부",
+        "연구",
+        "서재",
+        "학생"
+      ],
+      "koreanDefinitions": [
+        "공부하다, 조사하다, 공부, 연구, 서재"
+      ],
+      "englishHints": [
+        "learning; study",
+        "To study and learn something.",
+        "The act of studying a certain field systematically; or such knowledge.",
+        "1. grinding; polishing; abrasion"
+      ],
+      "matchedDictionaryForms": [
+        "study",
+        "student"
+      ],
+      "searchKeywords": {
+        "english": [
+          "study",
+          "student"
+        ],
+        "korean": [
+          "공부하다",
+          "조사하다",
+          "공부",
+          "연구",
+          "서재",
+          "학생",
+          "공부하다, 조사하다, 공부, 연구, 서재"
+        ]
+      },
+      "speakText": "student",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student wrote a sentence with the verb \"study\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "classroom",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 314,
+      "word": "book",
+      "forms": [
+        "book"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "bʊk",
+      "koreanGlosses": [
+        "책",
+        "예약하다"
+      ],
+      "koreanDefinitions": [
+        "책, 예약하다"
+      ],
+      "englishHints": [
+        "1. volume; book",
+        "A bound noun that serves as a unit for counting the number of books or notebooks.",
+        "2. volume; book",
+        "A bound noun used to indicate the ordinal number of a volume, as in a series of books."
+      ],
+      "matchedDictionaryForms": [
+        "book"
+      ],
+      "searchKeywords": {
+        "english": [
+          "book"
+        ],
+        "korean": [
+          "책",
+          "예약하다",
+          "책, 예약하다"
+        ]
+      },
+      "speakText": "book",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher wrote \"book\" on the board.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "classroom",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1929,
+      "word": "pencil",
+      "forms": [
+        "pencil"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈpensl",
+      "koreanGlosses": [
+        "연필",
+        "연필로 쓰다"
+      ],
+      "koreanDefinitions": [
+        "연필, 연필로 쓰다"
+      ],
+      "englishHints": [
+        "pencil",
+        "An implement used to write or draw by putting thin and long black lead in a wooden stick."
+      ],
+      "matchedDictionaryForms": [
+        "pencil"
+      ],
+      "searchKeywords": {
+        "english": [
+          "pencil"
+        ],
+        "korean": [
+          "연필",
+          "연필로 쓰다",
+          "연필, 연필로 쓰다"
+        ]
+      },
+      "speakText": "pencil",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our class discussed how to use \"pencil\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "classroom",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1892,
+      "word": "paper",
+      "forms": [
+        "paper"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈpeɪpər",
+      "koreanGlosses": [
+        "종이",
+        "신문",
+        "논문",
+        "종이로 바르다"
+      ],
+      "koreanDefinitions": [
+        "종이, 신문, 논문, 종이로 바르다"
+      ],
+      "englishHints": [
+        "paper",
+        "The paper of a newspaper.",
+        "1. paper",
+        "The surface of a piece of paper."
+      ],
+      "matchedDictionaryForms": [
+        "paper"
+      ],
+      "searchKeywords": {
+        "english": [
+          "paper"
+        ],
+        "korean": [
+          "종이",
+          "신문",
+          "논문",
+          "종이로 바르다",
+          "종이, 신문, 논문, 종이로 바르다"
+        ]
+      },
+      "speakText": "paper",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"paper\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "classroom",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1033,
+      "word": "family",
+      "forms": [
+        "family"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈfæməli",
+      "koreanGlosses": [
+        "가족",
+        "가문"
+      ],
+      "koreanDefinitions": [
+        "가족, 가문"
+      ],
+      "englishHints": [
+        "1. family; same family",
+        "A family living together in the same house.",
+        "2. family",
+        "A family formed by parents, children, siblings, etc., who are related by blood."
+      ],
+      "matchedDictionaryForms": [
+        "family"
+      ],
+      "searchKeywords": {
+        "english": [
+          "family"
+        ],
+        "korean": [
+          "가족",
+          "가문",
+          "가족, 가문"
+        ]
+      },
+      "speakText": "family",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our class discussed how to use \"family\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "family",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1726,
+      "word": "mother",
+      "forms": [
+        "mother",
+        "mom",
+        "mommy"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈmʌðər",
+      "koreanGlosses": [
+        "어머니",
+        "낳다",
+        "돌보다",
+        "엄마",
+        "엄마(어린아이의 말투)"
+      ],
+      "koreanDefinitions": [
+        "어머니, 낳다, 돌보다"
+      ],
+      "englishHints": [
+        "1. mom; mother",
+        "(low form) A word used to refer to or address a woman who has children.",
+        "2. daughter",
+        "A word used by parents to refer to their daughter who is married and has children."
+      ],
+      "matchedDictionaryForms": [
+        "mother",
+        "mom"
+      ],
+      "searchKeywords": {
+        "english": [
+          "mother",
+          "mom",
+          "mommy"
+        ],
+        "korean": [
+          "어머니",
+          "낳다",
+          "돌보다",
+          "엄마",
+          "엄마(어린아이의 말투)",
+          "어머니, 낳다, 돌보다"
+        ]
+      },
+      "speakText": "mother",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"mother\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "family",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1046,
+      "word": "father",
+      "forms": [
+        "father",
+        "dad",
+        "daddy"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈfɑːðər",
+      "koreanGlosses": [
+        "아버지",
+        "조상",
+        "아이를 낳다",
+        "아빠",
+        "아빠(어린아이의 말투)"
+      ],
+      "koreanDefinitions": [
+        "아버지, 조상, 아이를 낳다"
+      ],
+      "englishHints": [
+        "1. founder of a family; first forefather",
+        "The first ancestor of a family.",
+        "2. originator; father; progenitor",
+        "A person who began something for the first time."
+      ],
+      "matchedDictionaryForms": [
+        "father",
+        "dad",
+        "daddy"
+      ],
+      "searchKeywords": {
+        "english": [
+          "father",
+          "dad",
+          "daddy"
+        ],
+        "korean": [
+          "아버지",
+          "조상",
+          "아이를 낳다",
+          "아빠",
+          "아빠(어린아이의 말투)",
+          "아버지, 조상, 아이를 낳다"
+        ]
+      },
+      "speakText": "father",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"father\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "family",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 353,
+      "word": "brother",
+      "forms": [
+        "brother"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈbrʌðər",
+      "koreanGlosses": [
+        "형제",
+        "남동생",
+        "형"
+      ],
+      "koreanDefinitions": [
+        "형제, 남동생, 형"
+      ],
+      "englishHints": [
+        "1. brothers",
+        "A compound noun for older and younger brothers.",
+        "2. siblings",
+        "Children born to or raised by the same parents."
+      ],
+      "matchedDictionaryForms": [
+        "brother"
+      ],
+      "searchKeywords": {
+        "english": [
+          "brother"
+        ],
+        "korean": [
+          "형제",
+          "남동생",
+          "형",
+          "형제, 남동생, 형"
+        ]
+      },
+      "speakText": "brother",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our class discussed how to use \"brother\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "family",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2413,
+      "word": "sister",
+      "forms": [
+        "sister"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈsɪstər",
+      "koreanGlosses": [
+        "여동생",
+        "언니",
+        "누나"
+      ],
+      "koreanDefinitions": [
+        "여동생, 언니, 누나"
+      ],
+      "englishHints": [
+        "1. sisters",
+        "The relationship between a woman and her sister.",
+        "2. sisterhood",
+        "The state of being in the same group or having a close relationship by interacting with each other."
+      ],
+      "matchedDictionaryForms": [
+        "sister"
+      ],
+      "searchKeywords": {
+        "english": [
+          "sister"
+        ],
+        "korean": [
+          "여동생",
+          "언니",
+          "누나",
+          "여동생, 언니, 누나"
+        ]
+      },
+      "speakText": "sister",
+      "partOfSpeech": "n",
+      "exampleSentence": "The lesson included the word \"sister\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "family",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1150,
+      "word": "friend",
+      "forms": [
+        "friend",
+        "friendship"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "frend",
+      "koreanGlosses": [
+        "친구",
+        "지지자",
+        "우정",
+        "친목"
+      ],
+      "koreanDefinitions": [
+        "친구, 지지자"
+      ],
+      "englishHints": [
+        "1. friend",
+        "A person that one is close to and in an amicable relationship with.",
+        "2. fellow; dude",
+        "(impolite form or affectionate) A person who is about the same age as or younger than one."
+      ],
+      "matchedDictionaryForms": [
+        "friend",
+        "friendship"
+      ],
+      "searchKeywords": {
+        "english": [
+          "friend",
+          "friendship"
+        ],
+        "korean": [
+          "친구",
+          "지지자",
+          "우정",
+          "친목",
+          "친구, 지지자"
+        ]
+      },
+      "speakText": "friend",
+      "partOfSpeech": "n",
+      "exampleSentence": "The friend helped the child cross the street.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "family",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1332,
+      "word": "home",
+      "forms": [
+        "home"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "hoʊm",
+      "koreanGlosses": [
+        "집",
+        "고향",
+        "집의",
+        "집으로"
+      ],
+      "koreanDefinitions": [
+        "집, 고향, 집의, 집으로"
+      ],
+      "englishHints": [
+        "home; home plate",
+        "In baseball, the place where the catcher is.",
+        "1. rural area; countryside",
+        "An underdeveloped, thinly populated area far from a city."
+      ],
+      "matchedDictionaryForms": [
+        "home"
+      ],
+      "searchKeywords": {
+        "english": [
+          "home"
+        ],
+        "korean": [
+          "집",
+          "고향",
+          "집의",
+          "집으로",
+          "집, 고향, 집의, 집으로"
+        ]
+      },
+      "speakText": "home",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"home\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "daily-life",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1114,
+      "word": "food",
+      "forms": [
+        "food"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "fuːd",
+      "koreanGlosses": [
+        "음식",
+        "식품"
+      ],
+      "koreanDefinitions": [
+        "음식, 식품"
+      ],
+      "englishHints": [
+        "food",
+        "Something eaten or drunk by people.",
+        "1. food",
+        "A dish such as steamed rice or soup that a person eats at a meal."
+      ],
+      "matchedDictionaryForms": [
+        "food"
+      ],
+      "searchKeywords": {
+        "english": [
+          "food"
+        ],
+        "korean": [
+          "음식",
+          "식품",
+          "음식, 식품"
+        ]
+      },
+      "speakText": "food",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher wrote \"food\" on the board.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "daily-life",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2910,
+      "word": "water",
+      "forms": [
+        "water"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈwɔːtər",
+      "koreanGlosses": [
+        "물",
+        "물을 주다"
+      ],
+      "koreanDefinitions": [
+        "물, 물을 주다"
+      ],
+      "englishHints": [
+        "drink; water; soda",
+        "Water or all kinds of liquid that one can drink like water.",
+        "water; moisture",
+        "Water in an object or substance."
+      ],
+      "matchedDictionaryForms": [
+        "water"
+      ],
+      "searchKeywords": {
+        "english": [
+          "water"
+        ],
+        "korean": [
+          "물",
+          "물을 주다",
+          "물, 물을 주다"
+        ]
+      },
+      "speakText": "water",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"water\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "daily-life",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1724,
+      "word": "morning",
+      "forms": [
+        "morning"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈmɔːrnɪŋ",
+      "koreanGlosses": [
+        "아침",
+        "오전"
+      ],
+      "koreanDefinitions": [
+        "아침, 오전"
+      ],
+      "englishHints": [
+        "1. morning",
+        "The time from morning to noon.",
+        "2. morning; a.m.",
+        "The time from 12 a.m. to 12 p.m."
+      ],
+      "matchedDictionaryForms": [
+        "morning"
+      ],
+      "searchKeywords": {
+        "english": [
+          "morning"
+        ],
+        "korean": [
+          "아침",
+          "오전",
+          "아침, 오전"
+        ]
+      },
+      "speakText": "morning",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"morning\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "daily-life",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 964,
+      "word": "evening",
+      "forms": [
+        "evening"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈiːvnɪŋ",
+      "koreanGlosses": [
+        "저녁",
+        "밤"
+      ],
+      "koreanDefinitions": [
+        "저녁, 밤"
+      ],
+      "englishHints": [
+        "1. evening",
+        "The period between the time when the sun starts setting and the time when the night falls.",
+        "2. dinner time",
+        "The time when dinner is eaten."
+      ],
+      "matchedDictionaryForms": [
+        "evening"
+      ],
+      "searchKeywords": {
+        "english": [
+          "evening"
+        ],
+        "korean": [
+          "저녁",
+          "밤",
+          "저녁, 밤"
+        ]
+      },
+      "speakText": "evening",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"evening\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "daily-life",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1217,
+      "word": "go",
+      "forms": [
+        "go"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ɡoʊ",
+      "koreanGlosses": [
+        "가다",
+        "진행되다",
+        "~하게 되다"
+      ],
+      "koreanDefinitions": [
+        "가다, 진행되다, ~하게 되다"
+      ],
+      "englishHints": [
+        "Go",
+        "In sports, the sound shouted to cheer an athlete or a team.",
+        "1. turn; go",
+        "The order of rotation."
+      ],
+      "matchedDictionaryForms": [
+        "go"
+      ],
+      "searchKeywords": {
+        "english": [
+          "go"
+        ],
+        "korean": [
+          "가다",
+          "진행되다",
+          "~하게 되다",
+          "가다, 진행되다, ~하게 되다"
+        ]
+      },
+      "speakText": "go",
+      "partOfSpeech": "n",
+      "exampleSentence": "We can go there by bus.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 531,
+      "word": "come",
+      "forms": [
+        "come"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "kʌm",
+      "koreanGlosses": [
+        "오다",
+        "도착하다"
+      ],
+      "koreanDefinitions": [
+        "오다, 도착하다"
+      ],
+      "englishHints": [
+        "1. come",
+        "For something to move from another place to here.",
+        "2. join",
+        "To belong to an organization for employment, study, etc."
+      ],
+      "matchedDictionaryForms": [
+        "come"
+      ],
+      "searchKeywords": {
+        "english": [
+          "come"
+        ],
+        "korean": [
+          "오다",
+          "도착하다",
+          "오다, 도착하다"
+        ]
+      },
+      "speakText": "come",
+      "partOfSpeech": "n",
+      "exampleSentence": "Spring will come soon.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2146,
+      "word": "read",
+      "forms": [
+        "read"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "riːd",
+      "koreanGlosses": [
+        "읽다",
+        "이해하다",
+        "읽기",
+        "독서"
+      ],
+      "koreanDefinitions": [
+        "읽다, 이해하다, 읽기, 독서"
+      ],
+      "englishHints": [
+        "1. count",
+        "To count the number or quantity of something.",
+        "2. reach; amount to",
+        "To reach a certain number."
+      ],
+      "matchedDictionaryForms": [
+        "read"
+      ],
+      "searchKeywords": {
+        "english": [
+          "read"
+        ],
+        "korean": [
+          "읽다",
+          "이해하다",
+          "읽기",
+          "독서",
+          "읽다, 이해하다, 읽기, 독서"
+        ]
+      },
+      "speakText": "read",
+      "partOfSpeech": "n",
+      "exampleSentence": "Please read the next sentence aloud.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2986,
+      "word": "write",
+      "forms": [
+        "write"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "raɪt",
+      "koreanGlosses": [
+        "쓰다",
+        "편지를 쓰다",
+        "저술하다"
+      ],
+      "koreanDefinitions": [
+        "쓰다, 편지를 쓰다, 저술하다"
+      ],
+      "englishHints": [
+        "1. write; write down",
+        "To write down words or letters.",
+        "2. take notes; jot down; note down",
+        "To take notes of the details of a lecture, speech, address, etc."
+      ],
+      "matchedDictionaryForms": [
+        "write"
+      ],
+      "searchKeywords": {
+        "english": [
+          "write"
+        ],
+        "korean": [
+          "쓰다",
+          "편지를 쓰다",
+          "저술하다",
+          "쓰다, 편지를 쓰다, 저술하다"
+        ]
+      },
+      "speakText": "write",
+      "partOfSpeech": "n",
+      "exampleSentence": "Please write your name here.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1583,
+      "word": "listen",
+      "forms": [
+        "listen"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈlɪsn",
+      "koreanGlosses": [
+        "듣다",
+        "경청하다",
+        "귀를 기울이다"
+      ],
+      "koreanDefinitions": [
+        "듣다, 경청하다, 귀를 기울이다"
+      ],
+      "englishHints": [
+        "listen",
+        "To listen to an opinion, report, broadcast, etc.",
+        "(modest) To listen."
+      ],
+      "matchedDictionaryForms": [
+        "listen"
+      ],
+      "searchKeywords": {
+        "english": [
+          "listen"
+        ],
+        "korean": [
+          "듣다",
+          "경청하다",
+          "귀를 기울이다",
+          "듣다, 경청하다, 귀를 기울이다"
+        ]
+      },
+      "speakText": "listen",
+      "partOfSpeech": "n",
+      "exampleSentence": "Please listen carefully to the announcement.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2482,
+      "word": "speak",
+      "forms": [
+        "speak"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "spiːk",
+      "koreanGlosses": [
+        "말하다",
+        "연설하다",
+        "(언어를) 사용하다"
+      ],
+      "koreanDefinitions": [
+        "말하다, 연설하다, (언어를) 사용하다"
+      ],
+      "englishHints": [
+        "1. tell; say; speak",
+        "To talk to someone about a certain fact, state, phenomenon, experience, thought, etc.",
+        "2. converse; have a talk; talk",
+        "To exchange words with someone."
+      ],
+      "matchedDictionaryForms": [
+        "speak"
+      ],
+      "searchKeywords": {
+        "english": [
+          "speak"
+        ],
+        "korean": [
+          "말하다",
+          "연설하다",
+          "(언어를) 사용하다",
+          "말하다, 연설하다, (언어를) 사용하다"
+        ]
+      },
+      "speakText": "speak",
+      "partOfSpeech": "n",
+      "exampleSentence": "Please speak the rule again.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1546,
+      "word": "learn",
+      "forms": [
+        "learn"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "lɜːrn",
+      "koreanGlosses": [
+        "배우다",
+        "습득하다",
+        "알게 되다"
+      ],
+      "koreanDefinitions": [
+        "배우다, 습득하다, 알게 되다"
+      ],
+      "englishHints": [
+        "study; learn",
+        "To learn by studying something.",
+        "To study a certain field systematically.",
+        "master; learn"
+      ],
+      "matchedDictionaryForms": [
+        "learn"
+      ],
+      "searchKeywords": {
+        "english": [
+          "learn"
+        ],
+        "korean": [
+          "배우다",
+          "습득하다",
+          "알게 되다",
+          "배우다, 습득하다, 알게 되다"
+        ]
+      },
+      "speakText": "learn",
+      "partOfSpeech": "n",
+      "exampleSentence": "The lesson compared \"learn\" with a related verb.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1980,
+      "word": "play",
+      "forms": [
+        "play"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "pleɪ",
+      "koreanGlosses": [
+        "놀다",
+        "연주하다",
+        "경기하다",
+        "놀이",
+        "연극",
+        "활동"
+      ],
+      "koreanDefinitions": [
+        "놀다, 연주하다, 경기하다, 놀이, 연극, 활동"
+      ],
+      "englishHints": [
+        "1. play",
+        "The script of a drama.",
+        "2. play; theater; drama",
+        "A work of art that expresses a theme through characters' acts or dialogue."
+      ],
+      "matchedDictionaryForms": [
+        "play"
+      ],
+      "searchKeywords": {
+        "english": [
+          "play"
+        ],
+        "korean": [
+          "놀다",
+          "연주하다",
+          "경기하다",
+          "놀이",
+          "연극",
+          "활동",
+          "놀다, 연주하다, 경기하다, 놀이, 연극, 활동"
+        ]
+      },
+      "speakText": "play",
+      "partOfSpeech": "n",
+      "exampleSentence": "We practiced using the verb \"play\" in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "action",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1281,
+      "word": "happy",
+      "forms": [
+        "happy"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈhæpi",
+      "koreanGlosses": [
+        "행복한",
+        "기쁜",
+        "만족스러운"
+      ],
+      "koreanDefinitions": [
+        "행복한, 기쁜, 만족스러운"
+      ],
+      "englishHints": [
+        "happy; joyful; merrily",
+        "Feeling good and joyful out of excitement.",
+        "happy; pleasant; joyful",
+        "Happy and pleasant."
+      ],
+      "matchedDictionaryForms": [
+        "happy"
+      ],
+      "searchKeywords": {
+        "english": [
+          "happy"
+        ],
+        "korean": [
+          "행복한",
+          "기쁜",
+          "만족스러운",
+          "행복한, 기쁜, 만족스러운"
+        ]
+      },
+      "speakText": "happy",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher used \"happy\" to describe something.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "state",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2286,
+      "word": "sad",
+      "forms": [
+        "sad"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "sæd",
+      "koreanGlosses": [
+        "슬픈",
+        "불행한",
+        "후회스러운"
+      ],
+      "koreanDefinitions": [
+        "슬픈, 불행한, 후회스러운"
+      ],
+      "englishHints": [
+        "distressed; sad; mournful",
+        "Feeling deep agony or sadness from a sorrow, worry, etc.",
+        "sad; sorrowful",
+        "Lonely and mournful."
+      ],
+      "matchedDictionaryForms": [
+        "sad"
+      ],
+      "searchKeywords": {
+        "english": [
+          "sad"
+        ],
+        "korean": [
+          "슬픈",
+          "불행한",
+          "후회스러운",
+          "슬픈, 불행한, 후회스러운"
+        ]
+      },
+      "speakText": "sad",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student wrote a sentence with the adjective \"sad\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "state",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2731,
+      "word": "tire",
+      "forms": [
+        "tire",
+        "tired"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈtaɪər",
+      "koreanGlosses": [
+        "피곤하게 하다",
+        "싫증 나게 하다",
+        "타이어",
+        "피곤한",
+        "지친",
+        "싫증 난"
+      ],
+      "koreanDefinitions": [
+        "피곤하게 하다, 싫증 나게 하다, 타이어"
+      ],
+      "englishHints": [
+        "tire",
+        "A rubber frame that is put around the outer rim of a wheel of a car or bicycle.",
+        "1. sloppy; soggy; saggy",
+        "Clothes or paper, etc., being wet or losing their firmness, drooping in an ugly and feeble manner."
+      ],
+      "matchedDictionaryForms": [
+        "tire",
+        "tired"
+      ],
+      "searchKeywords": {
+        "english": [
+          "tire",
+          "tired"
+        ],
+        "korean": [
+          "피곤하게 하다",
+          "싫증 나게 하다",
+          "타이어",
+          "피곤한",
+          "지친",
+          "싫증 난",
+          "피곤하게 하다, 싫증 나게 하다, 타이어"
+        ]
+      },
+      "speakText": "tired",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher showed us how \"tire\" works in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "state",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1357,
+      "word": "hunger",
+      "forms": [
+        "hunger",
+        "hungry"
+      ],
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 ** 표시가 있는 중학교·고등 공통과목 권장군",
+      "pronunciationIpa": "ˈhʌŋɡər",
+      "koreanGlosses": [
+        "굶주림",
+        "배고픔",
+        "갈망",
+        "배고픈",
+        "갈망하는"
+      ],
+      "koreanDefinitions": [
+        "굶주림, 배고픔, 갈망"
+      ],
+      "englishHints": [
+        "hunger; starvation",
+        "A state of feeling extremely hungry.",
+        "hunger",
+        "A hungry feeling."
+      ],
+      "matchedDictionaryForms": [
+        "hunger",
+        "hungry"
+      ],
+      "searchKeywords": {
+        "english": [
+          "hunger",
+          "hungry"
+        ],
+        "korean": [
+          "굶주림",
+          "배고픔",
+          "갈망",
+          "배고픈",
+          "갈망하는",
+          "굶주림, 배고픔, 갈망"
+        ]
+      },
+      "speakText": "hungry",
+      "partOfSpeech": "n",
+      "exampleSentence": "The lesson included the word \"hunger\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "state",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3511,
+      "word": "thirsty",
+      "forms": [
+        "thirsty"
+      ],
+      "speakText": "thirsty",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈθɜːr.sti",
+      "koreanGlosses": [
+        "목이 마른"
+      ],
+      "koreanDefinitions": [
+        "목이 마른"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "thirsty"
+        ],
+        "korean": [
+          "목이 마른"
+        ]
+      },
+      "exampleSentence": "I feel thirsty after running.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "state",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2147,
+      "word": "ready",
+      "forms": [
+        "ready"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈredi",
+      "koreanGlosses": [
+        "준비된",
+        "기꺼이 ~하는",
+        "준비시키다"
+      ],
+      "koreanDefinitions": [
+        "준비된, 기꺼이 ~하는, 준비시키다"
+      ],
+      "englishHints": [
+        "1. reserve; stock",
+        "To arrange or prepare something in advance in order to use it when in need.",
+        "2. prepare; ready",
+        "To prepare for something before actually carrying out it."
+      ],
+      "matchedDictionaryForms": [
+        "ready"
+      ],
+      "searchKeywords": {
+        "english": [
+          "ready"
+        ],
+        "korean": [
+          "준비된",
+          "기꺼이 ~하는",
+          "준비시키다",
+          "준비된, 기꺼이 ~하는, 준비시키다"
+        ]
+      },
+      "speakText": "ready",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our group checked the meaning of \"ready\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "state",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2313,
+      "word": "school",
+      "forms": [
+        "school"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "skuːl",
+      "koreanGlosses": [
+        "학교",
+        "학파",
+        "(물고기) 떼",
+        "교육하다"
+      ],
+      "koreanDefinitions": [
+        "학교, 학파, (물고기) 떼, 교육하다"
+      ],
+      "englishHints": [
+        "school; school of thought",
+        "A group of people who share a common or similar academic opinion or view.",
+        "school; campus",
+        "A school or campus at which one studies."
+      ],
+      "matchedDictionaryForms": [
+        "school"
+      ],
+      "searchKeywords": {
+        "english": [
+          "school"
+        ],
+        "korean": [
+          "학교",
+          "학파",
+          "(물고기) 떼",
+          "교육하다",
+          "학교, 학파, (물고기) 떼, 교육하다"
+        ]
+      },
+      "speakText": "school",
+      "partOfSpeech": "n",
+      "exampleSentence": "The school opens early every weekday.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "place",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1566,
+      "word": "library",
+      "forms": [
+        "library"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈlaɪbreri",
+      "koreanGlosses": [
+        "도서관",
+        "서재",
+        "장서"
+      ],
+      "koreanDefinitions": [
+        "도서관, 서재, 장서"
+      ],
+      "englishHints": [
+        "1. library",
+        "A place for collecting and then storing books.",
+        "2. paperback",
+        "A small, cheap book designed to make the book read widely."
+      ],
+      "matchedDictionaryForms": [
+        "library"
+      ],
+      "searchKeywords": {
+        "english": [
+          "library"
+        ],
+        "korean": [
+          "도서관",
+          "서재",
+          "장서",
+          "도서관, 서재, 장서"
+        ]
+      },
+      "speakText": "library",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"library\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "place",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1898,
+      "word": "park",
+      "forms": [
+        "park"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "pɑːrk",
+      "koreanGlosses": [
+        "공원",
+        "주차장",
+        "주차하다"
+      ],
+      "koreanDefinitions": [
+        "공원, 주차장, 주차하다"
+      ],
+      "englishHints": [
+        "park",
+        "A large place with grass, trees and flowers where people can play and rest.",
+        "To keep a car at a certain space."
+      ],
+      "matchedDictionaryForms": [
+        "park"
+      ],
+      "searchKeywords": {
+        "english": [
+          "park"
+        ],
+        "korean": [
+          "공원",
+          "주차장",
+          "주차하다",
+          "공원, 주차장, 주차하다"
+        ]
+      },
+      "speakText": "park",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher wrote \"park\" on the board.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "place",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2547,
+      "word": "store",
+      "forms": [
+        "store"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "stɔːr",
+      "koreanGlosses": [
+        "가게",
+        "상점",
+        "비축",
+        "저장하다"
+      ],
+      "koreanDefinitions": [
+        "가게, 상점, 비축, 저장하다"
+      ],
+      "englishHints": [
+        "shop; store; seller",
+        "A place where products are sold or a company selling them.",
+        "shop; store",
+        "A place where goods are sold."
+      ],
+      "matchedDictionaryForms": [
+        "store"
+      ],
+      "searchKeywords": {
+        "english": [
+          "store"
+        ],
+        "korean": [
+          "가게",
+          "상점",
+          "비축",
+          "저장하다",
+          "가게, 상점, 비축, 저장하다"
+        ]
+      },
+      "speakText": "store",
+      "partOfSpeech": "n",
+      "exampleSentence": "He spoke store in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "place",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2264,
+      "word": "room",
+      "forms": [
+        "room"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ruːm",
+      "koreanGlosses": [
+        "방",
+        "공간",
+        "여지"
+      ],
+      "koreanDefinitions": [
+        "방, 공간, 여지"
+      ],
+      "englishHints": [
+        "possibility; room",
+        "A method used to do a certain thing or its possibility of happening.",
+        "room",
+        "A bound noun that serves as a unit for counting the number of rooms."
+      ],
+      "matchedDictionaryForms": [
+        "room"
+      ],
+      "searchKeywords": {
+        "english": [
+          "room"
+        ],
+        "korean": [
+          "방",
+          "공간",
+          "여지",
+          "방, 공간, 여지"
+        ]
+      },
+      "speakText": "room",
+      "partOfSpeech": "n",
+      "exampleSentence": "The word \"room\" appeared in today's reading.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "place",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 371,
+      "word": "bus",
+      "forms": [
+        "bus"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "bʌs",
+      "koreanGlosses": [
+        "버스"
+      ],
+      "koreanDefinitions": [
+        "버스"
+      ],
+      "englishHints": [
+        "bus",
+        "A large vehicle designed to carry passengers along a fixed route for a fare."
+      ],
+      "matchedDictionaryForms": [
+        "bus"
+      ],
+      "searchKeywords": {
+        "english": [
+          "bus"
+        ],
+        "korean": [
+          "버스"
+        ]
+      },
+      "speakText": "bus",
+      "partOfSpeech": "n",
+      "exampleSentence": "We looked up the meaning of \"bus\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "transport",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2769,
+      "word": "train",
+      "forms": [
+        "train"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "treɪn",
+      "koreanGlosses": [
+        "기차",
+        "열차",
+        "훈련하다",
+        "교육하다"
+      ],
+      "koreanDefinitions": [
+        "기차, 열차, 훈련하다, 교육하다"
+      ],
+      "englishHints": [
+        "train; car",
+        "A bound noun that serves as a unit for counting the number of compartments in a subway or train.",
+        "train",
+        "The long, draped part of a skirt."
+      ],
+      "matchedDictionaryForms": [
+        "train"
+      ],
+      "searchKeywords": {
+        "english": [
+          "train"
+        ],
+        "korean": [
+          "기차",
+          "열차",
+          "훈련하다",
+          "교육하다",
+          "기차, 열차, 훈련하다, 교육하다"
+        ]
+      },
+      "speakText": "train",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our class discussed how to use \"train\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "transport",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 404,
+      "word": "car",
+      "forms": [
+        "car"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "kɑːr",
+      "koreanGlosses": [
+        "자동차"
+      ],
+      "koreanDefinitions": [
+        "자동차"
+      ],
+      "englishHints": [
+        "train; car",
+        "A bound noun that serves as a unit for counting the number of compartments in a subway or train.",
+        "1. box; partition; cell; car",
+        "A space in a regular size or form, in a bigger space or structure such as a building, train, bookshelf, etc., which is divided and enclosed to serve a certain purpose."
+      ],
+      "matchedDictionaryForms": [
+        "car"
+      ],
+      "searchKeywords": {
+        "english": [
+          "car"
+        ],
+        "korean": [
+          "자동차"
+        ]
+      },
+      "speakText": "car",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student used \"car\" in a sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "transport",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3512,
+      "word": "bicycle",
+      "forms": [
+        "bicycle"
+      ],
+      "speakText": "bicycle",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈbaɪ.sɪ.kəl",
+      "koreanGlosses": [
+        "자전거"
+      ],
+      "koreanDefinitions": [
+        "자전거"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "bicycle"
+        ],
+        "korean": [
+          "자전거"
+        ]
+      },
+      "exampleSentence": "I wear a helmet when I ride my bicycle.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "transport",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2898,
+      "word": "walk",
+      "forms": [
+        "walk"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "wɔːk",
+      "koreanGlosses": [
+        "걷다",
+        "산책",
+        "걸음"
+      ],
+      "koreanDefinitions": [
+        "걷다, 산책, 걸음"
+      ],
+      "englishHints": [
+        "walk",
+        "In baseball, the state in which the pitcher throws four non-strike balls to a hitter.",
+        "walk; stroll",
+        "An act of walking slowly around a nearby place for rest or health."
+      ],
+      "matchedDictionaryForms": [
+        "walk"
+      ],
+      "searchKeywords": {
+        "english": [
+          "walk"
+        ],
+        "korean": [
+          "걷다",
+          "산책",
+          "걸음",
+          "걷다, 산책, 걸음"
+        ]
+      },
+      "speakText": "walk",
+      "partOfSpeech": "n",
+      "exampleSentence": "We practiced using the verb \"walk\" in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "transport",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1808,
+      "word": "number",
+      "forms": [
+        "number"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈnʌmbər",
+      "koreanGlosses": [
+        "숫자",
+        "수",
+        "번호를 매기다"
+      ],
+      "koreanDefinitions": [
+        "숫자, 수, 번호를 매기다"
+      ],
+      "englishHints": [
+        "1. number",
+        "A number assigned to a room or house in a certain order.",
+        "2. number",
+        "In art, a number used to indicate the size of a work of art."
+      ],
+      "matchedDictionaryForms": [
+        "number"
+      ],
+      "searchKeywords": {
+        "english": [
+          "number"
+        ],
+        "korean": [
+          "숫자",
+          "수",
+          "번호를 매기다",
+          "숫자, 수, 번호를 매기다"
+        ]
+      },
+      "speakText": "number",
+      "partOfSpeech": "n",
+      "exampleSentence": "The word \"number\" appeared in today's reading.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "number",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1837,
+      "word": "one",
+      "forms": [
+        "one"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "wʌn",
+      "koreanGlosses": [
+        "하나",
+        "사람",
+        "것"
+      ],
+      "koreanDefinitions": [
+        "1, 하나, 사람, 것"
+      ],
+      "englishHints": [
+        "1. one",
+        "One.",
+        "2. one",
+        "One of many."
+      ],
+      "matchedDictionaryForms": [
+        "one"
+      ],
+      "searchKeywords": {
+        "english": [
+          "one"
+        ],
+        "korean": [
+          "하나",
+          "사람",
+          "것",
+          "1, 하나, 사람, 것"
+        ]
+      },
+      "speakText": "one",
+      "partOfSpeech": "n",
+      "exampleSentence": "We use \"one\" in a short sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "number",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2814,
+      "word": "two",
+      "forms": [
+        "two"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "tuː",
+      "koreanGlosses": [
+        "둘"
+      ],
+      "koreanDefinitions": [
+        "2, 둘"
+      ],
+      "englishHints": [
+        "1. two",
+        "Being the number two.",
+        "2. second",
+        "Being the second number in a sequence."
+      ],
+      "matchedDictionaryForms": [
+        "two"
+      ],
+      "searchKeywords": {
+        "english": [
+          "two"
+        ],
+        "korean": [
+          "둘",
+          "2, 둘"
+        ]
+      },
+      "speakText": "two",
+      "partOfSpeech": "n",
+      "exampleSentence": "We use \"two\" in a short sentence.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "number",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1083,
+      "word": "first",
+      "forms": [
+        "first"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "fɜːrst",
+      "koreanGlosses": [
+        "첫 번째의",
+        "처음으로"
+      ],
+      "koreanDefinitions": [
+        "첫 번째의, 처음으로"
+      ],
+      "englishHints": [
+        "1. first; in the first place; to begin with",
+        "First of all.",
+        "2. for the time being; for the present; for a while",
+        "For the moment."
+      ],
+      "matchedDictionaryForms": [
+        "first"
+      ],
+      "searchKeywords": {
+        "english": [
+          "first"
+        ],
+        "korean": [
+          "첫 번째의",
+          "처음으로",
+          "첫 번째의, 처음으로"
+        ]
+      },
+      "speakText": "first",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our group checked the meaning of \"first\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "number",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2162,
+      "word": "red",
+      "forms": [
+        "red"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "red",
+      "koreanGlosses": [
+        "빨간색",
+        "빨간",
+        "붉은"
+      ],
+      "koreanDefinitions": [
+        "빨간색, 빨간, 붉은"
+      ],
+      "englishHints": [
+        "red",
+        "The color of something being like that of blood or a ripe chili pepper.",
+        "Light red with a darkish hue.",
+        "1. red; red color"
+      ],
+      "matchedDictionaryForms": [
+        "red"
+      ],
+      "searchKeywords": {
+        "english": [
+          "red"
+        ],
+        "korean": [
+          "빨간색",
+          "빨간",
+          "붉은",
+          "빨간색, 빨간, 붉은"
+        ]
+      },
+      "speakText": "red",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher wrote \"red\" on the board.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "color",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 305,
+      "word": "blue",
+      "forms": [
+        "blue"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "bluː",
+      "koreanGlosses": [
+        "파란",
+        "우울한",
+        "파란색"
+      ],
+      "koreanDefinitions": [
+        "파란, 우울한, 파란색"
+      ],
+      "englishHints": [
+        "1. blue; green",
+        "Clear and vivid blue, like that of a clear fall sky, deep ocean, or fresh grass.",
+        "2. unripe",
+        "Grains, fruits, etc., being in an unripe state."
+      ],
+      "matchedDictionaryForms": [
+        "blue"
+      ],
+      "searchKeywords": {
+        "english": [
+          "blue"
+        ],
+        "korean": [
+          "파란",
+          "우울한",
+          "파란색",
+          "파란, 우울한, 파란색"
+        ]
+      },
+      "speakText": "blue",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher used \"blue\" to describe something.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "color",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1244,
+      "word": "green",
+      "forms": [
+        "green"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ɡriːn",
+      "koreanGlosses": [
+        "초록색의",
+        "친환경적인",
+        "초록색",
+        "잔디"
+      ],
+      "koreanDefinitions": [
+        "초록색의, 친환경적인, 초록색, 잔디"
+      ],
+      "englishHints": [
+        "1. blue; green",
+        "Clear and vivid blue, like that of a clear fall sky, deep ocean, or fresh grass.",
+        "2. unripe",
+        "Grains, fruits, etc., being in an unripe state."
+      ],
+      "matchedDictionaryForms": [
+        "green"
+      ],
+      "searchKeywords": {
+        "english": [
+          "green"
+        ],
+        "korean": [
+          "초록색의",
+          "친환경적인",
+          "초록색",
+          "잔디",
+          "초록색의, 친환경적인, 초록색, 잔디"
+        ]
+      },
+      "speakText": "green",
+      "partOfSpeech": "n",
+      "exampleSentence": "We practiced using the adjective \"green\" in class.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "color",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2990,
+      "word": "yellow",
+      "forms": [
+        "yellow"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈjeloʊ",
+      "koreanGlosses": [
+        "노란색",
+        "노란색의",
+        "겁이 많은"
+      ],
+      "koreanDefinitions": [
+        "노란색, 노란색의, 겁이 많은"
+      ],
+      "englishHints": [
+        "1. yellow",
+        "Having color like that of a banana or lemon.",
+        "2. sallow",
+        "Having a pale face with a yellowish complexion due to malnutrition and disease."
+      ],
+      "matchedDictionaryForms": [
+        "yellow"
+      ],
+      "searchKeywords": {
+        "english": [
+          "yellow"
+        ],
+        "korean": [
+          "노란색",
+          "노란색의",
+          "겁이 많은",
+          "노란색, 노란색의, 겁이 많은"
+        ]
+      },
+      "speakText": "yellow",
+      "partOfSpeech": "n",
+      "exampleSentence": "We compared \"yellow\" with a related word.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "color",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 290,
+      "word": "black",
+      "forms": [
+        "black"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "blæk",
+      "koreanGlosses": [
+        "검은",
+        "어두운",
+        "검은색"
+      ],
+      "koreanDefinitions": [
+        "검은, 어두운, 검은색"
+      ],
+      "englishHints": [
+        "1. coal black; jet black",
+        "Very dark",
+        "2. in crowds; in swarms",
+        "As numberless as grains of sand."
+      ],
+      "matchedDictionaryForms": [
+        "black"
+      ],
+      "searchKeywords": {
+        "english": [
+          "black"
+        ],
+        "korean": [
+          "검은",
+          "어두운",
+          "검은색",
+          "검은, 어두운, 검은색"
+        ]
+      },
+      "speakText": "black",
+      "partOfSpeech": "n",
+      "exampleSentence": "A student wrote a sentence with the adjective \"black\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "color",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2947,
+      "word": "white",
+      "forms": [
+        "white"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "waɪt",
+      "koreanGlosses": [
+        "흰색의",
+        "흰색",
+        "백인"
+      ],
+      "koreanDefinitions": [
+        "흰색의, 흰색, 백인"
+      ],
+      "englishHints": [
+        "white",
+        "Bright and clear like the color of snow or milk.",
+        "1. dimly white",
+        "Dimly and unclearly white."
+      ],
+      "matchedDictionaryForms": [
+        "white"
+      ],
+      "searchKeywords": {
+        "english": [
+          "white"
+        ],
+        "korean": [
+          "흰색의",
+          "흰색",
+          "백인",
+          "흰색의, 흰색, 백인"
+        ]
+      },
+      "speakText": "white",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our group checked the meaning of \"white\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "color",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 2919,
+      "word": "weather",
+      "forms": [
+        "weather"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "ˈweðər",
+      "koreanGlosses": [
+        "날씨",
+        "기상",
+        "(역경 등을) 무사히 넘기다"
+      ],
+      "koreanDefinitions": [
+        "날씨, 기상, (역경 등을) 무사히 넘기다"
+      ],
+      "englishHints": [
+        "1. (no equivalent expression)",
+        "The energy in the sky.",
+        "2. weather",
+        "Daily temperature or weather conditions such as rain, clouds, wind, fog, etc., in the atmosphere."
+      ],
+      "matchedDictionaryForms": [
+        "weather"
+      ],
+      "searchKeywords": {
+        "english": [
+          "weather"
+        ],
+        "korean": [
+          "날씨",
+          "기상",
+          "(역경 등을) 무사히 넘기다",
+          "날씨, 기상, (역경 등을) 무사히 넘기다"
+        ]
+      },
+      "speakText": "weather",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our group made a sentence with \"weather\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3513,
+      "word": "sunny",
+      "forms": [
+        "sunny"
+      ],
+      "speakText": "sunny",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈsʌn.i",
+      "koreanGlosses": [
+        "화창한"
+      ],
+      "koreanDefinitions": [
+        "화창한"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "sunny"
+        ],
+        "korean": [
+          "화창한"
+        ]
+      },
+      "exampleSentence": "It is sunny today.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3514,
+      "word": "rainy",
+      "forms": [
+        "rainy"
+      ],
+      "speakText": "rainy",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈreɪ.ni",
+      "koreanGlosses": [
+        "비가 오는"
+      ],
+      "koreanDefinitions": [
+        "비가 오는"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "rainy"
+        ],
+        "korean": [
+          "비가 오는"
+        ]
+      },
+      "exampleSentence": "The rainy day keeps us inside.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3515,
+      "word": "cloudy",
+      "forms": [
+        "cloudy"
+      ],
+      "speakText": "cloudy",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈklaʊ.di",
+      "koreanGlosses": [
+        "흐린"
+      ],
+      "koreanDefinitions": [
+        "흐린"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "cloudy"
+        ],
+        "korean": [
+          "흐린"
+        ]
+      },
+      "exampleSentence": "The sky is cloudy this morning.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 3516,
+      "word": "snowy",
+      "forms": [
+        "snowy"
+      ],
+      "speakText": "snowy",
+      "category": "middle",
+      "categoryLabel": "중학교 필수 영단어",
+      "categoryDescription": "학교생활과 일상 의사소통을 잇는 중등 기준선 어휘",
+      "partOfSpeech": "n",
+      "pronunciationIpa": "ˈsnoʊ.i",
+      "koreanGlosses": [
+        "눈이 오는"
+      ],
+      "koreanDefinitions": [
+        "눈이 오는"
+      ],
+      "englishHints": [],
+      "matchedDictionaryForms": [],
+      "searchKeywords": {
+        "english": [
+          "snowy"
+        ],
+        "korean": [
+          "눈이 오는"
+        ]
+      },
+      "exampleSentence": "We built a snowman on a snowy day.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 1345,
+      "word": "hot",
+      "forms": [
+        "hot"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "hɑːt",
+      "koreanGlosses": [
+        "뜨거운",
+        "더운",
+        "매운",
+        "열띤"
+      ],
+      "koreanDefinitions": [
+        "뜨거운, 더운, 매운, 열띤"
+      ],
+      "englishHints": [
+        "1. thirsty",
+        "Having a desire to drink water, an alcoholic drink, etc., due to one's thirst.",
+        "2. husky",
+        "One's voice sounding rough and hoarse."
+      ],
+      "matchedDictionaryForms": [
+        "hot"
+      ],
+      "searchKeywords": {
+        "english": [
+          "hot"
+        ],
+        "korean": [
+          "뜨거운",
+          "더운",
+          "매운",
+          "열띤",
+          "뜨거운, 더운, 매운, 열띤"
+        ]
+      },
+      "speakText": "hot",
+      "partOfSpeech": "n",
+      "exampleSentence": "The teacher used \"hot\" to describe something.",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    },
+    {
+      "id": 519,
+      "word": "cold",
+      "forms": [
+        "cold"
+      ],
+      "category": "elementary",
+      "categoryLabel": "초등학교 필수 영단어",
+      "categoryDescription": "공식 기본 어휘 목록에서 * 표시가 있는 초등 권장군",
+      "pronunciationIpa": "koʊld",
+      "koreanGlosses": [
+        "추운",
+        "냉담한",
+        "추위",
+        "감기"
+      ],
+      "koreanDefinitions": [
+        "추운, 냉담한, 추위, 감기"
+      ],
+      "englishHints": [
+        "cold; chilly",
+        "The weather such as temperature, wind, etc., being cold and chilly.",
+        "1. blue; green",
+        "Clear and vivid blue, like that of a clear fall sky, deep ocean, or fresh grass."
+      ],
+      "matchedDictionaryForms": [
+        "cold"
+      ],
+      "searchKeywords": {
+        "english": [
+          "cold"
+        ],
+        "korean": [
+          "추운",
+          "냉담한",
+          "추위",
+          "감기",
+          "추운, 냉담한, 추위, 감기"
+        ]
+      },
+      "speakText": "cold",
+      "partOfSpeech": "n",
+      "exampleSentence": "Our group checked the meaning of \"cold\".",
+      "schoolCoreLevels": [
+        "elementary",
+        "middle"
+      ],
+      "gradeRefs": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "domain": "weather",
+      "sourceTier": "school-core",
+      "evidenceClass": [
+        "school-core-policy"
+      ],
+      "sourceRefs": [
+        "school-core-policy-v1"
+      ],
+      "contentSourceRefs": {
+        "meaning": [
+          "krdict-reader"
+        ],
+        "pronunciation": [
+          "krdict-reader"
+        ],
+        "example": [
+          "krdict-reader"
+        ]
+      }
+    }
+  ]
+}

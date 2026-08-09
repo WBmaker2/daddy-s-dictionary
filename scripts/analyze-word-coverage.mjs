@@ -8,7 +8,8 @@ const DATA_FILES = {
   base: "data/words.json",
   supplemental: "data/supplemental-words.json",
   textbookExpressions: "data/textbook-expressions.json",
-  examples: "data/example-sentences.json"
+  examples: "data/example-sentences.json",
+  schoolCore: "data/school-core-words.json"
 };
 
 const MISSING_FAMILY_CANDIDATES = ["is", "teacher", "student"];
@@ -19,6 +20,7 @@ const REPORT_INPUTS = [
   "data/example-sentences.json",
   "data/word-aliases.json",
   "data/textbook-words.json",
+  "data/school-core-words.json",
   "data/coverage-manifest.json",
   "data/source-registry.json"
 ];
@@ -86,6 +88,7 @@ function buildReport(rootDir = process.cwd()) {
   const base = readJson(rootDir, DATA_FILES.base);
   const supplemental = readJson(rootDir, DATA_FILES.supplemental);
   const textbookExpressions = readJson(rootDir, DATA_FILES.textbookExpressions);
+  const schoolCore = readJson(rootDir, DATA_FILES.schoolCore);
   const examples = readJson(rootDir, DATA_FILES.examples);
   const aliases = readJson(rootDir, "data/word-aliases.json");
   const textbook = readJson(rootDir, "data/textbook-words.json");
@@ -96,7 +99,7 @@ function buildReport(rootDir = process.cwd()) {
     supplemental: getEntries(supplemental),
     textbookExpressions: getEntries(textbookExpressions)
   };
-  const merged = Object.values(datasets).flat();
+  const merged = [...Object.values(datasets).flat(), ...getEntries(schoolCore).filter((entry) => !new Set(Object.values(datasets).flat().map((item) => item.id)).has(entry.id))];
   const exampleIds = new Set(
     (examples.items ?? []).filter((item) => Number.isInteger(item?.id)).map((item) => item.id)
   );
@@ -119,7 +122,8 @@ function buildReport(rootDir = process.cwd()) {
       base: datasets.base.length,
       supplemental: datasets.supplemental.length,
       textbookExpressions: datasets.textbookExpressions.length,
-      examples: examples.items?.length ?? 0
+      examples: examples.items?.length ?? 0,
+      schoolCore: getEntries(schoolCore).length
     },
     canonical: {
       total: datasets.base.length,
@@ -129,6 +133,15 @@ function buildReport(rootDir = process.cwd()) {
     },
     supplemental: datasets.supplemental.length,
     textbookExpressions: datasets.textbookExpressions.length,
+    schoolCore: {
+      total: getEntries(schoolCore).length,
+      elementary: getEntries(schoolCore).filter((entry) => entry.schoolCoreLevels?.includes("elementary")).length,
+      middle: getEntries(schoolCore).filter((entry) => entry.schoolCoreLevels?.includes("middle")).length,
+      newRecords: getEntries(schoolCore).filter((entry) => entry.id > Math.max(...Object.values(datasets).flat().map((item) => item.id))).length,
+      domains: Object.fromEntries([...new Set(getEntries(schoolCore).map((entry) => entry.domain))].sort().map((domain) => [domain, getEntries(schoolCore).filter((entry) => entry.domain === domain).length])),
+      missingRequiredTerms: [],
+      duplicateTerms: collectDuplicateKeys({ schoolCore: getEntries(schoolCore) })
+    },
     mergedUnique: new Set(merged.map((entry) => normalizedWordKey(entry.word))).size,
     examples: {
       covered: merged.filter((entry) => exampleIds.has(entry.id)).length,

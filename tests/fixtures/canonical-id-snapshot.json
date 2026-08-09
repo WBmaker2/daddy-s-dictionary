@@ -17445,6 +17445,141 @@
       "term": "go with ...",
       "category": "middle-expressions",
       "id": 3489
+    },
+    {
+      "term": "january",
+      "category": "middle",
+      "id": 3490
+    },
+    {
+      "term": "february",
+      "category": "middle",
+      "id": 3491
+    },
+    {
+      "term": "march",
+      "category": "middle",
+      "id": 3492
+    },
+    {
+      "term": "april",
+      "category": "middle",
+      "id": 3493
+    },
+    {
+      "term": "june",
+      "category": "middle",
+      "id": 3494
+    },
+    {
+      "term": "july",
+      "category": "middle",
+      "id": 3495
+    },
+    {
+      "term": "august",
+      "category": "middle",
+      "id": 3496
+    },
+    {
+      "term": "september",
+      "category": "middle",
+      "id": 3497
+    },
+    {
+      "term": "october",
+      "category": "middle",
+      "id": 3498
+    },
+    {
+      "term": "november",
+      "category": "middle",
+      "id": 3499
+    },
+    {
+      "term": "december",
+      "category": "middle",
+      "id": 3500
+    },
+    {
+      "term": "monday",
+      "category": "middle",
+      "id": 3501
+    },
+    {
+      "term": "tuesday",
+      "category": "middle",
+      "id": 3502
+    },
+    {
+      "term": "wednesday",
+      "category": "middle",
+      "id": 3503
+    },
+    {
+      "term": "thursday",
+      "category": "middle",
+      "id": 3504
+    },
+    {
+      "term": "friday",
+      "category": "middle",
+      "id": 3505
+    },
+    {
+      "term": "saturday",
+      "category": "middle",
+      "id": 3506
+    },
+    {
+      "term": "sunday",
+      "category": "middle",
+      "id": 3507
+    },
+    {
+      "term": "weekday",
+      "category": "middle",
+      "id": 3508
+    },
+    {
+      "term": "classroom",
+      "category": "middle",
+      "id": 3509
+    },
+    {
+      "term": "teacher",
+      "category": "middle",
+      "id": 3510
+    },
+    {
+      "term": "thirsty",
+      "category": "middle",
+      "id": 3511
+    },
+    {
+      "term": "bicycle",
+      "category": "middle",
+      "id": 3512
+    },
+    {
+      "term": "sunny",
+      "category": "middle",
+      "id": 3513
+    },
+    {
+      "term": "rainy",
+      "category": "middle",
+      "id": 3514
+    },
+    {
+      "term": "cloudy",
+      "category": "middle",
+      "id": 3515
+    },
+    {
+      "term": "snowy",
+      "category": "middle",
+      "id": 3516
     }
   ]
 }

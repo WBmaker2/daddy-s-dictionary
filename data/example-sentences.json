@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-07-11T13:18:46.794Z",
+  "generatedAt": "2026-08-09T01:52:48.614Z",
   "stats": {
-    "total": 3489,
+    "total": 3516,
     "elementary": 800,
     "high": 1000,
-    "middle": 1200,
+    "middle": 1227,
     "supplemental": 407,
     "elementary-expressions": 50,
     "middle-expressions": 32
@@ -13965,6 +13965,114 @@
     {
       "id": 3489,
       "exampleSentence": "Go with the blue shirt."
+    },
+    {
+      "id": 3490,
+      "exampleSentence": "The teacher wrote \"january\" on the board."
+    },
+    {
+      "id": 3491,
+      "exampleSentence": "We looked up the meaning of \"february\"."
+    },
+    {
+      "id": 3492,
+      "exampleSentence": "A student used \"march\" in a sentence."
+    },
+    {
+      "id": 3493,
+      "exampleSentence": "The lesson included the word \"april\"."
+    },
+    {
+      "id": 3494,
+      "exampleSentence": "We compared \"june\" with a related word."
+    },
+    {
+      "id": 3495,
+      "exampleSentence": "Our group made a sentence with \"july\"."
+    },
+    {
+      "id": 3496,
+      "exampleSentence": "The word \"august\" appeared in today's reading."
+    },
+    {
+      "id": 3497,
+      "exampleSentence": "Our class discussed how to use \"september\"."
+    },
+    {
+      "id": 3498,
+      "exampleSentence": "The teacher wrote \"october\" on the board."
+    },
+    {
+      "id": 3499,
+      "exampleSentence": "We looked up the meaning of \"november\"."
+    },
+    {
+      "id": 3500,
+      "exampleSentence": "A student used \"december\" in a sentence."
+    },
+    {
+      "id": 3501,
+      "exampleSentence": "The lesson included the word \"monday\"."
+    },
+    {
+      "id": 3502,
+      "exampleSentence": "We compared \"tuesday\" with a related word."
+    },
+    {
+      "id": 3503,
+      "exampleSentence": "Our group made a sentence with \"wednesday\"."
+    },
+    {
+      "id": 3504,
+      "exampleSentence": "The word \"thursday\" appeared in today's reading."
+    },
+    {
+      "id": 3505,
+      "exampleSentence": "Our class discussed how to use \"friday\"."
+    },
+    {
+      "id": 3506,
+      "exampleSentence": "The teacher wrote \"saturday\" on the board."
+    },
+    {
+      "id": 3507,
+      "exampleSentence": "We looked up the meaning of \"sunday\"."
+    },
+    {
+      "id": 3508,
+      "exampleSentence": "A student used \"weekday\" in a sentence."
+    },
+    {
+      "id": 3509,
+      "exampleSentence": "The classroom opens early every weekday."
+    },
+    {
+      "id": 3510,
+      "exampleSentence": "We compared \"teacher\" with a related word."
+    },
+    {
+      "id": 3511,
+      "exampleSentence": "Our group made a sentence with \"thirsty\"."
+    },
+    {
+      "id": 3512,
+      "exampleSentence": "The word \"bicycle\" appeared in today's reading."
+    },
+    {
+      "id": 3513,
+      "exampleSentence": "The teacher used \"sunny\" to describe something."
+    },
+    {
+      "id": 3514,
+      "exampleSentence": "The teacher wrote \"rainy\" on the board."
+    },
+    {
+      "id": 3515,
+      "exampleSentence": "We looked up the meaning of \"cloudy\"."
+    },
+    {
+      "id": 3516,
+      "exampleSentence": "A student used \"snowy\" in a sentence."
     }
   ]
 }

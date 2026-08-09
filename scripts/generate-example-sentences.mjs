@@ -7,6 +7,7 @@ const WORDBOOK_PDF = path.join(ROOT, "curriculum-wordbook.pdf");
 const BASE_DATA_FILE = path.join(ROOT, "data", "words.json");
 const SUPPLEMENTAL_DATA_FILE = path.join(ROOT, "data", "supplemental-words.json");
 const TEXTBOOK_EXPRESSIONS_DATA_FILE = path.join(ROOT, "data", "textbook-expressions.json");
+const SCHOOL_CORE_DATA_FILE = path.join(ROOT, "data", "school-core-words.json");
 const OUTPUT_FILE = path.join(ROOT, "data", "example-sentences.json");
 
 const COMMON_ADVERBS = new Set([
@@ -824,7 +825,9 @@ async function main() {
   const basePayload = loadJson(BASE_DATA_FILE);
   const supplementalPayload = loadJson(SUPPLEMENTAL_DATA_FILE);
   const textbookExpressionsPayload = loadJson(TEXTBOOK_EXPRESSIONS_DATA_FILE);
-  const targets = [...basePayload.words, ...supplementalPayload.words, ...textbookExpressionsPayload.words];
+  const schoolCorePayload = fs.existsSync(SCHOOL_CORE_DATA_FILE) ? loadJson(SCHOOL_CORE_DATA_FILE) : { words: [] };
+  const existingIds = new Set([...basePayload.words, ...supplementalPayload.words, ...textbookExpressionsPayload.words].map((entry) => entry.id));
+  const targets = [...basePayload.words, ...supplementalPayload.words, ...textbookExpressionsPayload.words, ...schoolCorePayload.words.filter((entry) => !existingIds.has(entry.id))];
   const items = targets.map((entry) => ({
     id: entry.id,
     exampleSentence: buildExampleSentence(entry, wordbookIndex)
