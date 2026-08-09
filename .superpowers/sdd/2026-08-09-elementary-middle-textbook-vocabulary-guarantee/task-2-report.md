@@ -43,3 +43,10 @@ PASS. The approved `school-core-v1` inventory is now a deterministic searchable 
 - Added regression coverage for an existing school-core ID above the canonical max and for strict rejection of an unknown school-core content source ref.
 - Fix commit: `f608bda` (`fix: close Task 2 vocabulary data review findings`).
 - Tests: `node --test tests/school-core-generation.test.mjs tests/school-core-vocabulary.test.mjs tests/check-data-release.test.mjs tests/coverage-baseline.test.mjs tests/example-quality.test.mjs tests/textbook-import.test.mjs tests/check-data.test.mjs` -> 56 passed; `npm run check:data:partial` -> passed; `npm run check:data:strict` -> passed; analyzer -> no missing required terms; consecutive generator SHA-256 -> matched.
+
+## Follow-up Review Fix
+
+- Status: PASS. Existing canonical overlaps now preserve their existing `contentSourceRefs`; only newly created fallback records receive `school-core-authored-content-v1`.
+- Production output check: 63 existing overlaps have 0 authored fallback content refs; 27 new records have 27 authored content refs.
+- Fix commit: `58a262a` (`fix: preserve canonical vocabulary provenance`).
+- Tests: focused Task 2/data suite -> 57 passed; `npm run check:data:partial` -> passed; `npm run check:data:strict` -> passed; analyzer elementary/middle missing required terms -> `[]`/`[]`; consecutive generator SHA-256 -> matched.
