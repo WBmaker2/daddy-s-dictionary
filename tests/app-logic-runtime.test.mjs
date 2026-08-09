@@ -20,7 +20,11 @@ function createWord(overrides = {}) {
       english: [word.toLowerCase()],
       korean: [`뜻-${id}`]
     },
-    ...(overrides.schoolCoreLevels ? { schoolCoreLevels: overrides.schoolCoreLevels } : {})
+    ...(overrides.schoolCoreLevels ? { schoolCoreLevels: overrides.schoolCoreLevels } : {}),
+    ...(overrides.gradeRefs ? { gradeRefs: overrides.gradeRefs } : {}),
+    ...(overrides.domain ? { domain: overrides.domain } : {}),
+    ...(overrides.sourceRefs ? { sourceRefs: overrides.sourceRefs } : {}),
+    ...(overrides.contentSourceRefs ? { contentSourceRefs: overrides.contentSourceRefs } : {})
   };
 }
 
@@ -36,6 +40,16 @@ const SCHOOL_CORE_FILES = {
   schoolCoreWords: { path: "./data/school-core-words.json", optional: true },
   sourceRegistry: { path: "./data/source-registry.json", optional: true },
   coverageManifest: { path: "./data/coverage-manifest.json", optional: true }
+};
+
+const SCHOOL_CORE_SOURCE_REGISTRY = {
+  schemaVersion: 1,
+  sources: [{
+    registryId: "school-core-source",
+    licenseStatus: "verified",
+    approvedFor: ["word", "meaning", "pronunciation", "example"]
+  }],
+  artifacts: []
 };
 
 function createBaseDictionary() {
@@ -276,17 +290,26 @@ test("loadDictionaryData forwards custom paths and optional flags from the file 
 });
 
 test("school core is optional, keeps official stats unchanged, and exposes counts", async () => {
-  const core = { stats: { total: 1, elementary: 1, middle: 1 }, words: [createWord({
+  const core = { schemaVersion: 1, policyVersion: "school-core-v1", stats: { total: 1, elementary: 1, middle: 1 }, words: [createWord({
     id: 2,
     word: "january",
     category: "middle",
-    schoolCoreLevels: ["elementary", "middle"]
+    schoolCoreLevels: ["elementary", "middle"],
+    gradeRefs: ["3"],
+    domain: "calendar",
+    sourceRefs: ["school-core-source"],
+    contentSourceRefs: {
+      meaning: ["school-core-source"],
+      pronunciation: ["school-core-source"],
+      example: ["school-core-source"]
+    }
   })] };
   const result = await loadDictionaryData({
     files: SCHOOL_CORE_FILES,
     loadFile: async (path) => {
       if (path === "./data/words.json") return createBaseDictionary();
       if (path === "./data/school-core-words.json") return core;
+      if (path === "./data/source-registry.json") return SCHOOL_CORE_SOURCE_REGISTRY;
       return null;
     }
   });
@@ -312,4 +335,57 @@ test("malformed school core reports an optional error without breaking search da
   assert.equal(result.metadata.schoolCoreStatus, "unavailable");
   assert.equal(result.dictionary.words[0].word, "Apple");
   assert(reports.some((report) => report.path === "./data/school-core-words.json"));
+});
+
+test("school core with generic word shape but invalid policy fields is unavailable", async () => {
+  const reports = [];
+  const malformed = {
+    schemaVersion: 1,
+    policyVersion: "school-core-v1",
+    stats: { total: 1, elementary: 1, middle: 0 },
+    words: [createWord({
+      id: 2,
+      word: "january",
+      schoolCoreLevels: ["elementary"],
+      gradeRefs: ["3"],
+      domain: "not-approved",
+      sourceRefs: ["school-core-source"],
+      contentSourceRefs: {
+        meaning: ["school-core-source"],
+        pronunciation: ["school-core-source"],
+        example: ["school-core-source"]
+      }
+    })]
+  };
+  const result = await loadDictionaryData({
+    files: SCHOOL_CORE_FILES,
+    loadFile: async (path) => {
+      if (path === "./data/words.json") return createBaseDictionary();
+      if (path === "./data/school-core-words.json") return malformed;
+      if (path === "./data/source-registry.json") return SCHOOL_CORE_SOURCE_REGISTRY;
+      return null;
+    },
+    onOptionalError: (report) => reports.push(report)
+  });
+
+  assert.equal(result.metadata.schoolCoreStatus, "unavailable");
+  assert.equal(result.dictionary.words.length, 1);
+  assert(reports.some((report) => report.path === "./data/school-core-words.json"));
+});
+
+test("malformed supplied source registry is optional-invalid and keeps coverage unavailable", async () => {
+  const reports = [];
+  const result = await loadDictionaryData({
+    files: SCHOOL_CORE_FILES,
+    loadFile: async (path) => {
+      if (path === "./data/words.json") return createBaseDictionary();
+      if (path === "./data/source-registry.json") return { schemaVersion: 1, sources: [] };
+      if (path === "./data/coverage-manifest.json") return { schemaVersion: 1, scopes: [] };
+      return null;
+    },
+    onOptionalError: (report) => reports.push(report)
+  });
+
+  assert.equal(result.metadata.coverageStatus, "unavailable");
+  assert(reports.some((report) => report.path === "./data/source-registry.json"));
 });

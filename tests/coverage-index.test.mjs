@@ -27,8 +27,8 @@ const manifest = {
     gradeRefs: ["4"],
     publisher: "Test publisher",
     textbookRefs: ["Test book"],
-    artifacts: [{ artifactId: "artifact-1", scopeId: "grade-4", ...hashes }],
-    coverage: [{ artifactId: "artifact-1", scopeId: "grade-4", term: "January" }]
+    artifacts: [{ artifactId: "artifact-1", scopeId: "grade-4", registryId: source.registryId, ...hashes }],
+    coverage: [{ artifactId: "artifact-1", scopeId: "grade-4", term: "January", status: "verified", ...hashes }]
   }]
 };
 const word = { id: 3490, word: "january" };
@@ -42,6 +42,11 @@ test("coverage index returns verified evidence by canonical id and normalized te
 
 for (const [label, change] of [
   ["partial scope", (payload) => { payload.scopes[0].status = "partial"; }],
+  ["partial coverage record", (payload) => { payload.scopes[0].coverage[0].status = "partial"; }],
+  ["unknown coverage status", (payload) => { payload.scopes[0].coverage[0].status = "unknown"; }],
+  ["stale coverage status", (payload) => { payload.scopes[0].coverage[0].status = "stale"; }],
+  ["missing coverage hashes", (payload) => { delete payload.scopes[0].coverage[0].artifactSha256; delete payload.scopes[0].coverage[0].extractedInputSha256; }],
+  ["artifact source mismatch", (payload) => { payload.scopes[0].artifacts[0].registryId = "other-source"; }],
   ["unknown artifact", (payload) => { payload.scopes[0].coverage[0].artifactId = "unknown"; }],
   ["stale artifact hash", (payload) => { payload.scopes[0].artifacts[0].artifactSha256 = "c".repeat(64); }],
   ["unverified license", (payload, activeRegistry) => { activeRegistry.sources[0].licenseStatus = "unknown"; }]
@@ -60,4 +65,25 @@ test("coverage index does not mutate words", () => {
   const before = structuredClone(words);
   buildCoverageIndex({ manifest, registry, words });
   assert.deepEqual(words, before);
+});
+
+test("term-only lookup is safely ambiguous across verified scopes while canonical lookup aggregates", () => {
+  const secondManifest = structuredClone(manifest);
+  secondManifest.scopes[0].scopeId = "grade-5";
+  secondManifest.scopes[0].artifacts[0].artifactId = "artifact-2";
+  secondManifest.scopes[0].artifacts[0].scopeId = "grade-5";
+  secondManifest.scopes[0].coverage[0].artifactId = "artifact-2";
+  secondManifest.scopes[0].coverage[0].scopeId = "grade-5";
+  const index = buildCoverageIndex({
+    manifest: { schemaVersion: 1, scopes: [...manifest.scopes, secondManifest.scopes[0]] },
+    registry: {
+      ...registry,
+      artifacts: [...registry.artifacts, { ...registry.artifacts[0], artifactId: "artifact-2", scopeId: "grade-5" }]
+    },
+    words: [word]
+  });
+  assert.equal(index.valid, true);
+  assert.equal(findCoverageForWord(index, { id: 99, word: "JANUARY" }), null);
+  const canonical = findCoverageForWord(index, word);
+  assert.deepEqual(canonical.scopeIds, ["grade-4", "grade-5"]);
 });
