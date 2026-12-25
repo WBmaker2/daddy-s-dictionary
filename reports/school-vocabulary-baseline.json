@@ -66,14 +66,14 @@
       "id": "school-core-policy-v1",
       "registryId": "school-core-policy-v1",
       "name": "초·중등 기초 어휘 기준선 정책 v1",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-policy-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-policy-v1.md",
       "sourceClass": "product-policy"
     },
     {
       "id": "school-core-authored-content-v1",
       "registryId": "school-core-authored-content-v1",
       "name": "학교 기초 어휘 authored fallback content v1",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-authored-content-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-authored-content-v1.md",
       "sourceClass": "product-policy"
     }
   ],

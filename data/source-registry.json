@@ -47,7 +47,7 @@
       "publisher": "Hong's Vibe Coding Lab",
       "owner": "Hong's Vibe Coding Lab",
       "sourceClass": "product-policy",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-policy-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-policy-v1.md",
       "retrievalMethod": "checked-in-repository-record",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
       "licenseStatus": "verified",
@@ -66,7 +66,7 @@
       "publisher": "Hong's Vibe Coding Lab",
       "owner": "Hong's Vibe Coding Lab",
       "sourceClass": "product-policy",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-authored-content-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/school-core-authored-content-v1.md",
       "retrievalMethod": "checked-in-repository-record",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
       "licenseStatus": "verified",
@@ -104,7 +104,7 @@
       "publisher": "Hong's Vibe Coding Lab",
       "owner": "Hong's Vibe Coding Lab",
       "sourceClass": "product-policy",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/learning-extension-policy-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/learning-extension-policy-v1.md",
       "retrievalMethod": "checked-in-repository-record",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
       "licenseStatus": "verified",
@@ -123,7 +123,7 @@
       "publisher": "Hong's Vibe Coding Lab",
       "owner": "Hong's Vibe Coding Lab",
       "sourceClass": "product-policy",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md",
       "retrievalMethod": "checked-in-repository-record",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
       "licenseStatus": "verified",
@@ -142,7 +142,7 @@
       "publisher": "Hong's Vibe Coding Lab",
       "owner": "Hong's Vibe Coding Lab",
       "sourceClass": "product-policy",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md",
       "retrievalMethod": "checked-in-repository-record",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
       "licenseStatus": "verified",
@@ -161,7 +161,7 @@
       "publisher": "Hong's Vibe Coding Lab",
       "owner": "Hong's Vibe Coding Lab",
       "sourceClass": "product-policy",
-      "url": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md",
+      "url": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md",
       "retrievalMethod": "checked-in-repository-record",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
       "licenseStatus": "verified",
@@ -216,7 +216,7 @@
       "extractedInputSha256": "4936a028c701c9614a47252bbe74df98890ec68855e67f998150880551e4766f",
       "parserVersion": "learning-extension-generator-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/learning-extension-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/learning-extension-policy-v1.md"
     },
     {
       "artifactId": "subject-reading-candidates-v1",
@@ -227,7 +227,7 @@
       "extractedInputSha256": "52c3070279993b7a86428850801d176f180b0413fcb8b5f6fa5d7d1d464ae624",
       "parserVersion": "subject-reading-candidate-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
     },
     {
       "artifactId": "subject-reading-selected-candidates-v1",
@@ -238,7 +238,7 @@
       "extractedInputSha256": "52c3070279993b7a86428850801d176f180b0413fcb8b5f6fa5d7d1d464ae624",
       "parserVersion": "subject-reading-generator-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
     },
     {
       "artifactId": "subject-reading-content-seeds-v1",
@@ -249,7 +249,7 @@
       "extractedInputSha256": "d3b8369c90ed49d7006fd622189d43eb7976f38fc9d413b86d06422b5c41e48b",
       "parserVersion": "subject-reading-seed-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
     },
     {
       "artifactId": "subject-reading-output-v1",
@@ -260,7 +260,7 @@
       "extractedInputSha256": "d3b8369c90ed49d7006fd622189d43eb7976f38fc9d413b86d06422b5c41e48b",
       "parserVersion": "subject-reading-generator-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/subject-reading-policy-v1.md"
     },
     {
       "artifactId": "word-relations-seeds-v1",
@@ -271,7 +271,7 @@
       "extractedInputSha256": "7dd65f63f0306bdbe6d2562fc46daee1d241096c9cd0d9487d998f20c560db31",
       "parserVersion": "word-relations-seed-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md"
     },
     {
       "artifactId": "word-relations-output-v1",
@@ -282,7 +282,7 @@
       "extractedInputSha256": "7dd65f63f0306bdbe6d2562fc46daee1d241096c9cd0d9487d998f20c560db31",
       "parserVersion": "word-relations-generator-v1",
       "retrievedAt": "2026-08-09T00:00:00.000Z",
-      "sourceLink": "https://github.com/kimhongnyeon/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md"
+      "sourceLink": "https://github.com/WBmaker2/daddy-s-dictionary/blob/main/docs/source-evidence/word-relations-policy-v1.md"
     }
   ]
 }

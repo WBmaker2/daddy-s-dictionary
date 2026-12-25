@@ -7,7 +7,7 @@
 - Final provenance code/test follow-ups: `0425985`, `c172c0b`, `c75c38b`, `62c2306`
 - Final review P1/P2 follow-up code/test commit: `e618fe6`
 - Generator reproducibility P1 corrective code/test commit: `36ed9d2`
-- Repository: `/Users/kimhongnyeon/Dev/codex/daddy's-dictionary`
+- Repository: `~/Dev/codex/daddy's-dictionary`
 - Production textbook scope remains `unavailable`; no textbook terms or artifacts were added.
 - The user plan/spec, `.playwright-mcp/`, Task 6 screenshots, and the pre-existing Task 1 report edit were not staged.
 

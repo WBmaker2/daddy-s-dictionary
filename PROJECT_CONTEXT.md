@@ -2,7 +2,7 @@
 
 ## 한눈에 보기
 - 현재 버전: `v1.1.0`
-- 실제 작업 경로: `/Users/kimhongnyeon/Dev/codex/daddy's-dictionary`
+- 실제 작업 경로: `~/Dev/codex/daddy's-dictionary`
 - 원격 저장소: `https://github.com/WBmaker2/daddy-s-dictionary.git`
 - 운영 배포: `https://daddy-s-dictionary.pages.dev/`
 - 구조: 프레임워크 없는 정적 PWA (`index.html`, `styles.css`, `app.js`, 서비스워커)
