@@ -49,3 +49,6 @@ The inventory contains 90 required entries. It includes the complete 12-month, 7
 ### Fix commit
 
 The review fix is committed separately after the original Task 1 commit.
+
+- `170c594` - `feat: define elementary middle school core vocabulary`
+- `6b89d9b` - `fix: enforce school core policy invariants`
